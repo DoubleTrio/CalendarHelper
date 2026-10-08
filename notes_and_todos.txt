@@ -1,0 +1,2 @@
+- Make offline application if possible
+- 
