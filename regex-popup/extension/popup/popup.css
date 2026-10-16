@@ -1,0 +1,47 @@
+:root {
+  --ink: #14213d;
+  --muted: #53607a;
+  --panel: #eef2f7;
+  --line: #c5cfdd;
+  --accent: #0e7c7b;
+  --accent-ink: #ffffff;
+  --ask: #b45309;
+  --ask-bg: #fff3df;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+}
+* { box-sizing: border-box; }
+body { margin: 0; width: 360px; background: #fff; }
+main { padding: 14px; display: grid; gap: 10px; }
+.lead { font-weight: 600; font-size: 14px; }
+label { font-size: 12px; color: var(--muted); }
+.lead { color: var(--ink); }
+textarea, input[type="text"], input:not([type]), input[type="date"], input[type="time"] {
+  width: 100%; padding: 7px 8px; font: inherit; font-size: 14px; color: var(--ink);
+  border: 1px solid var(--line); border-radius: 4px; background: #fff;
+}
+textarea { resize: vertical; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.check { display: flex; gap: 6px; align-items: center; font-size: 12px; }
+button {
+  font: inherit; font-size: 14px; padding: 8px 12px; cursor: pointer;
+  border: 1px solid var(--ink); border-radius: 4px; background: #fff; color: var(--ink);
+}
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+button:disabled { opacity: .5; cursor: default; }
+#status { margin: 0; min-height: 1em; font-size: 13px; color: var(--muted); }
+#status[data-kind="error"] { color: var(--ask); }
+
+#draft { background: var(--panel); border-radius: 6px; padding: 12px; display: grid; gap: 10px; }
+.title { font-size: 17px; font-weight: 600; border-color: transparent; background: transparent; padding-left: 0; }
+.title:hover, .title:focus { border-color: var(--line); background: #fff; padding-left: 8px; }
+.row { display: flex; gap: 10px; align-items: end; }
+.row .field { flex: 1; }
+.allday { padding-bottom: 8px; white-space: nowrap; }
+.field { display: grid; gap: 3px; padding-left: 8px; border-left: 3px solid transparent; }
+.field.ask { border-left-color: var(--ask); }
+.field.note { border-left-color: var(--accent); }
+#flags { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 13px; }
+#flags li { padding: 6px 8px; border-radius: 4px; background: #fff; border-left: 3px solid var(--accent); }
+#flags li.ask { background: var(--ask-bg); border-left-color: var(--ask); }
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }

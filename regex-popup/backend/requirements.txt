@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+httpx>=0.27        # only for tests/test_api.py
+pytest>=8.0
+# Optional, for the normit experiments (check the repo for install steps):
+# git+https://github.com/clulab/normit.git

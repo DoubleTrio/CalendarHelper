@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Calendar Helper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <label for="input" class="lead">Describe the event, or paste a flyer</label>
+    <textarea id="input" rows="4"
+      placeholder="meeting next week on monday at 2"></textarea>
+    <label class="check"><input type="checkbox" id="flyer"> Text is from a flyer (read 7 to 11 as evening)</label>
+    <button id="parse" class="primary" type="button">Create draft</button>
+    <p id="status" role="status"></p>
+
+    <section id="draft" hidden>
+      <input id="title" class="title" aria-label="Title">
+
+      <div class="row">
+        <div class="field" data-field="date">
+          <label for="date">Date</label>
+          <input id="date" type="date">
+        </div>
+        <label class="check allday"><input type="checkbox" id="allDay"> All day</label>
+      </div>
+
+      <div class="row" id="times">
+        <div class="field" data-field="time">
+          <label for="startTime">Starts</label>
+          <input id="startTime" type="time">
+        </div>
+        <div class="field" data-field="time">
+          <label for="endTime">Ends</label>
+          <input id="endTime" type="time">
+        </div>
+      </div>
+
+      <div class="field"><label for="location">Location</label><input id="location"></div>
+      <div class="field"><label for="recurrence">Repeats (RRULE)</label><input id="recurrence" placeholder="none"></div>
+
+      <ul id="flags"></ul>
+
+      <div class="actions">
+        <button id="ics" class="primary" type="button">Download .ics</button>
+        <button id="gcal" type="button">Open in Google Calendar</button>
+      </div>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

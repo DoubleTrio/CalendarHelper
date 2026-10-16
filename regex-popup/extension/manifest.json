@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Calendar Helper",
+  "version": "0.1.0",
+  "description": "Turn typed text or event flyers into calendar events.",
+  "action": {
+    "default_title": "Calendar Helper",
+    "default_popup": "popup/popup.html"
+  },
+  "host_permissions": ["http://localhost:8000/*"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "calendar-helper@example.com",
+      "data_collection_permissions": { "required": ["websiteContent"] }
+    }
+  }
+}
