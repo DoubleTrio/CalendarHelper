@@ -45,17 +45,6 @@ Then run the backend, open the popup, type
    file, or the popup opens a Google Calendar template URL (no OAuth needed).
 
 ## Status
-
-| Piece | State |
-|---|---|
-| Rule-based date/time/recurrence baseline | Working, 18 tests |
-| `.ics` writer | Working (floating local times, no VTIMEZONE) |
-| Popup UI | Written; not yet loaded in a real browser |
-| FastAPI endpoints | Written; not yet run (fastapi wasn't installed where this was built) |
-| `normit_adapter.py` | Written from normit's README; not yet run against normit |
-| Flyer/image input | `/parse-image` returns 501; popup paste is wired |
-| LLM field extraction | Not started (plugs in at `extract.py`) |
-
 TODO: 
 - Need to add LLM for more exact parsing of times/title/description & ambiguity handling
 - Need to add image handling (right now only accepting text input)
