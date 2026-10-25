@@ -14,12 +14,14 @@ Three small neural networks do the reading, and a few rules find the recurrence:
 - `Flyer_Classification.py`  settings, training, testing, and reading a flyer
 - `requirements.txt`
 - `README.md`
+- `results`              resulting models will populate here
+- `flyer_dataset`        currently empty; replace contents with generated dataset
 
 ## Setup
     python -m pip install -r requirements.txt
 
 ## Dataset
-Use the digital flyer dataset (`flyer_dataset_digital`): a folder containing `annotations.jsonl` and an `images/` folder.
+Use the generated flyer dataset: a folder containing `annotations.jsonl` and an `images/` folder.
 Limitation: the flyers are all AI-generated using Claude. They are all axis aligned and do not account for crooked photographs of flyers.
 
 Current dataset has 500 flyers.
@@ -47,14 +49,11 @@ Run everything from inside this folder (the files import each other by name).
 
 ## Settings
 At the top of `Flyer_Classification.py`: `DET_SETTINGS`, `OCR_SETTINGS` and `TAGGER_SETTINGS` (epochs, learning rate,
-batch size), `DET_SIZE`, and `LOG_INTERVAL`. If you run out of GPU memory, lower the detector batch size or `DET_SIZE`
-(keep it a multiple of 16). If the data loader workers give you trouble (for example on Windows), set `NUM_WORKERS = 0`
-in `Flyer_DataLoader.py`.
+batch size), `DET_SIZE`, and `LOG_INTERVAL`. 
 
-To check the data loaders alone: `python Flyer_DataLoader.py path/to/flyer_dataset_digital`
+To check the data loaders alone: `python Flyer_DataLoader.py path/to/flyer_dataset`
 
 ## Notes
-- The three networks have not been trained or run yet, so expect to fix an error or two on the first run.
 - Date and time are returned as printed, not converted to a standard format.
 - Recurrence is only reported as the date field's recurrence in the test score. If the title or description implies
   it (for example "Weekly jam"), `extract` also reports it and says where it was found.
