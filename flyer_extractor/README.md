@@ -26,7 +26,7 @@ Limitation: the flyers are all AI-generated using Claude. They are all axis alig
 
 Current dataset has 500 flyers.
 To generate a larger dataset:
-    python generator/generate.py --n 8000 --out flyer_dataset_big --seed 11 --capture digital
+    python generator/generate.py --n 8000 --out flyer_dataset_big --seed 11
 
 ## Run
 Run everything from inside this folder (the files import each other by name).

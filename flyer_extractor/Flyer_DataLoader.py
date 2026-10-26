@@ -22,7 +22,7 @@ TAG_ID = {t: i for i, t in enumerate(TAGS)}
 # output name -> tag name (the dataset calls the date field 'day')
 OUTPUT_FIELDS = {'title': 'title', 'date': 'day', 'time': 'time', 'location': 'location', 'description': 'description'}
 
-GEO_DIM = 12           # number of position/size features given to the tagger for each line
+GEO_DIM = 13           # number of position/size/tilt features given to the tagger for each line
 MAX_CHARS = 96         # tagger only looks at the first 96 characters of a line
 IMG_H = 48             # every line crop is resized to this height before the recognizer
 MAX_W = 1600           # ... and to at most this width
@@ -32,15 +32,17 @@ NUM_WORKERS = 2        # set to 0 if the DataLoader workers give you trouble (e.
 
 
 # ----------------------------------------------------------------------------- reading the dataset
-def load_records(root, split=None):
+def load_records(roots, split=None):
+    # roots: one dataset folder or a list of folders
     recs = []
-    with open(os.path.join(root, 'annotations.jsonl'), encoding='utf-8') as f:
-        for line in f:
-            r = json.loads(line)
-            if split and r['split'] != split:
-                continue
-            r['path'] = os.path.join(root, r['image'])
-            recs.append(r)
+    for root in ([roots] if isinstance(roots, str) else roots):
+        with open(os.path.join(root, 'annotations.jsonl'), encoding='utf-8') as f:
+            for line in f:
+                r = json.loads(line)
+                if split and r['split'] != split:
+                    continue
+                r['path'] = os.path.join(root, r['image'])
+                recs.append(r)
     return recs
 
 
@@ -72,19 +74,128 @@ def group_lines(words):
     return [dict(label=c['label'], text=' '.join(c['words']), bbox=c['bbox']) for c in lines]
 
 
+def quad_from_bbox(b):
+    return np.array([[b[0], b[1]], [b[2], b[1]], [b[2], b[3]], [b[0], b[3]]], np.float32)
+
+
+def aabb(quad):
+    q = np.asarray(quad)
+    return [float(q[:, 0].min()), float(q[:, 1].min()), float(q[:, 0].max()), float(q[:, 1].max())]
+
+
+def _rect(c, u, v, w, h):
+    # rectangle with centre c, text direction u (unit), perpendicular v, width w, height h -> (tl, tr, br, bl)
+    return np.array([c - u * w / 2 - v * h / 2, c + u * w / 2 - v * h / 2, c + u * w / 2 + v * h / 2, c - u * w / 2 + v * h / 2], np.float32)
+
+
+def quad_axes(q):
+    q = np.asarray(q, np.float32)
+    c = q.mean(0)
+    w = float(np.linalg.norm(q[1] - q[0]))
+    h = float(np.linalg.norm(q[3] - q[0]))
+    u = (q[1] - q[0]) / max(w, 1e-6)
+    v = np.array([-u[1], u[0]], np.float32)
+    return c, u, v, w, h
+
+
+def canonical_from_box(box):
+    # a rotated rectangle found by the detector (4 points, any order) -> quad in reading direction
+    box = np.asarray(box, np.float32)
+    c = box.mean(0)
+    e1, e2 = box[1] - box[0], box[2] - box[1]
+    l1, l2 = float(np.linalg.norm(e1)), float(np.linalg.norm(e2))
+    if max(l1, l2) / max(min(l1, l2), 1e-6) >= 1.25:          # clearly longer one way: that is the text direction
+        u_vec, h = (e1, l2) if l1 >= l2 else (e2, l1)
+    else:                                                      # roughly square (a single letter): assume upright
+        u_vec, h = (e1, l2) if abs(e1[0]) >= abs(e2[0]) else (e2, l1)
+    w = float(np.linalg.norm(u_vec))
+    u = u_vec / max(w, 1e-6)
+    if u[0] < 0:
+        u = -u
+    v = np.array([-u[1], u[0]], np.float32)
+    return _rect(c, u, v, w, h)
+
+
+def line_quad(line):
+    # annotated line -> quad in reading direction.
+    # Curved words are boxed exactly the way the detector's output will be boxed at test time (minimum-area rectangle of the
+    # whole word), so training crops look like the crops the recogniser gets later.
+    cq = line.get('char_quads')
+    if cq:
+        pts = np.concatenate([np.array(q, np.float32) for q in cq])
+        return canonical_from_box(cv2.boxPoints(cv2.minAreaRect(pts)))
+    if line.get('quad'):
+        return np.array(line['quad'], np.float32)
+    return quad_from_bbox(line['bbox'])
+
+
+def get_lines(rec):
+    # lines of a flyer: [{label, text, quad, bbox, curved, glyphs}]. New datasets list them; old ones are rebuilt from words.
+    if 'lines' in rec:
+        out = []
+        for l in rec['lines']:
+            q = line_quad(l)
+            out.append(dict(label=l['label'], text=l['text'], quad=q, bbox=aabb(q), curved=bool(l.get('curved')), glyphs=l.get('char_quads')))
+        return out
+    return [dict(label=l['label'], text=l['text'], quad=quad_from_bbox(l['bbox']), bbox=[float(v) for v in l['bbox']], curved=False, glyphs=None)
+            for l in group_lines(rec['words'])]
+
+
 def order_lines(lines):
-    # reading order: top to bottom, left to right inside a row
-    ls = sorted(lines, key=lambda l: (l['bbox'][1] + l['bbox'][3]) / 2)
-    rows, out = [], []
-    for l in ls:
-        cy, h = (l['bbox'][1] + l['bbox'][3]) / 2, l['bbox'][3] - l['bbox'][1]
+    # reading order. Lines are first chained left-to-right *along their own direction* (so the words of an arched title
+    # stay together and in order), then the chains are read top to bottom (chains on the same row: left to right).
+    n = len(lines)
+    if n <= 1:
+        return list(lines)
+    info = []
+    for l in lines:
+        c, u, v, w, h = quad_axes(l['quad'])
+        h = max(h, 1e-6)
+        info.append((c, w, h, math.atan2(u[1], u[0]), w >= 1.4 * h))     # (centre, width, height, direction, is the direction trustworthy?)
+    cands = []
+    for i in range(n):
+        ci, wi, hi, ti0, ri = info[i]
+        for j in range(n):
+            if i == j:
+                continue
+            cj, wj, hj, tj0, rj = info[j]
+            # a single letter's direction is a guess (its box is nearly square): borrow the neighbour's
+            ti = ti0 if ri else (tj0 if rj else 0.0)
+            tj = tj0 if rj else (ti0 if ri else 0.0)
+            dvec = cj - ci
+            dist = float(np.linalg.norm(dvec))
+            gap = dist - (wi + wj) / 2
+            sc = max(hi, hj)                                  # tiny marks (a dash, a dot) are judged against their big neighbour
+            tiny = min(wi, wj) < 1.2 * sc and min(hi, hj) < 0.6 * sc
+            if gap < -0.35 * sc or gap > 1.6 * sc or (abs(math.log(hj / hi)) > 0.9 and not tiny) or abs(ti - tj) > 1.1:
+                continue
+            ui, vi = np.array([math.cos(ti), math.sin(ti)]), np.array([-math.sin(ti), math.cos(ti)])
+            td = math.atan2(dvec[1], dvec[0])
+            off = (td - (ti + tj) / 2 + math.pi) % (2 * math.pi) - math.pi      # travelling direction vs the words' own directions
+            perp = abs(float(dvec @ vi))                   # sideways offset from word i's own line; a turn in direction explains part of it
+            if abs(off) > 0.45 or float(dvec @ ui) <= 0 or perp > 0.75 * max(hi, hj) + 1.2 * dist * abs(math.sin((tj - ti) / 2)):
+                continue
+            score = abs(gap) / sc + 3.0 * abs(off) + 0.3 * perp / max(hi, hj)      # prefer the neighbour straight ahead along the line
+            cands.append((score, i, j))
+    cands.sort()
+    nxt, prv = {}, {}
+    for score, i, j in cands:
+        if i not in nxt and j not in prv:
+            nxt[i], prv[j] = j, i
+    chains = []
+    for hd in [i for i in range(n) if i not in prv]:
+        ch = [hd]
+        while ch[-1] in nxt and len(ch) <= n:
+            ch.append(nxt[ch[-1]])
+        chains.append(ch)
+    keyed = sorted(((float(np.mean([info[k][0][1] for k in ch])), float(info[ch[0]][0][0]), info[ch[0]][2], ch) for ch in chains), key=lambda t: t[0])
+    rows = []
+    for cy, x, h, ch in keyed:
         if rows and abs(cy - rows[-1][0]) < 0.4 * h:
-            rows[-1][1].append(l)
+            rows[-1][1].append((x, ch))
         else:
-            rows.append([cy, [l]])
-    for _, r in rows:
-        out += sorted(r, key=lambda l: l['bbox'][0])
-    return out
+            rows.append([cy, [(x, ch)]])
+    return [lines[k] for _, r in rows for _, ch in sorted(r, key=lambda t: t[0]) for k in ch]
 
 
 # ----------------------------------------------------------------------------- helpers for each model
@@ -101,42 +212,77 @@ def letterbox(img, size, factor=1.0):
     return out, s
 
 
+def shrink_quad(q, vshrink, trim_left, trim_right=None):
+    # same quad, thinner (vshrink x height); each end trimmed by trim x height (negative = extended)
+    trim_right = trim_left if trim_right is None else trim_right
+    c, u, v, w, h = quad_axes(q)
+    w2 = max(w - (trim_left + trim_right) * h, 1.0)
+    c2 = c + u * (trim_left - trim_right) * h / 2
+    return _rect(c2, u, v, w2, max(h * vshrink, 1.0))
+
+
+def mask_polys(line):
+    g = line.get('glyphs')
+    if g:        # curved word: one thin quad per letter; each letter is stretched to meet its neighbours => a band along the curve
+        qs = [np.array(q, np.float32) for q in g]
+        ax = [quad_axes(q) for q in qs]
+        gaps = []
+        for k in range(len(qs) - 1):
+            (ca, _, _, wa, ha), (cb, _, _, wb, hb) = ax[k], ax[k + 1]
+            gaps.append(max(float(np.linalg.norm(cb - ca)) - (wa + wb) / 2, 0.0))
+        out = []
+        for k, q in enumerate(qs):
+            h = max(ax[k][4], 1e-6)
+            left = MASK_HSHRINK if k == 0 else -(gaps[k - 1] / 2 / h + 0.03)
+            right = MASK_HSHRINK if k == len(qs) - 1 else -(gaps[k] / 2 / h + 0.03)
+            out.append(shrink_quad(q, MASK_VSHRINK, left, right))
+        return out
+    return [shrink_quad(line['quad'], MASK_VSHRINK, MASK_HSHRINK)]
+
+
 def build_det_mask(lines, s, size):
-    # detector target: 1 inside (a slightly shrunk version of) every text line, 0 elsewhere
+    # detector target: 1 inside (a thinned version of) every text line, 0 elsewhere. Works for tilted and curved lines.
     m = np.zeros((size, size), np.uint8)
     for l in lines:
-        x0, y0, x1, y1 = [v * s for v in l['bbox']]
-        h = y1 - y0
-        cy = (y0 + y1) / 2
-        hh = max(h * MASK_VSHRINK / 2, 1.0)
-        cv2.rectangle(m, (int(round(x0 + MASK_HSHRINK * h)), int(round(cy - hh))),
-                      (int(round(x1 - MASK_HSHRINK * h)), int(round(cy + hh))), 1, -1)
+        for poly in mask_polys(l):
+            cv2.fillPoly(m, [np.round(poly * s).astype(np.int32)], 1)
     return m
 
 
 def mask_to_lines(binary, s, orig_wh, min_area=12):
-    # detector output -> one box per connected blob, back in original image coordinates
-    n, _, stats, _ = cv2.connectedComponentsWithStats(binary.astype(np.uint8), connectivity=4)
-    W, H = orig_wh
+    # detector output -> one (possibly tilted) quad per connected blob, in original image coordinates
+    n, labels, stats, _ = cv2.connectedComponentsWithStats(binary.astype(np.uint8), connectivity=4)
     out = []
     for i in range(1, n):
         x, y, w, h, area = stats[i]
         if area < min_area or h < 2 or w < 3:
             continue
-        cy, hh = y + h / 2, h / MASK_VSHRINK / 2
-        pad = MASK_HSHRINK * (2 * hh)
-        box = [(x - pad) / s, (cy - hh) / s, (x + w + pad) / s, (cy + hh) / s]
-        out.append(dict(bbox=[max(0, box[0]), max(0, box[1]), min(W, box[2]), min(H, box[3])]))
+        ys, xs = np.nonzero(labels[y:y + h, x:x + w] == i)
+        pts = np.stack([xs + x, ys + y], 1).astype(np.float32)
+        q = canonical_from_box(cv2.boxPoints(cv2.minAreaRect(pts)))
+        c, u, v, qw, qh = quad_axes(q)
+        # thickness of the band (twice the biggest distance to the edge) = 0.7 x letter height; a curved word's rectangle is taller than that
+        thick = 2.0 * float(cv2.distanceTransform((labels[y:y + h, x:x + w] == i).astype(np.uint8), cv2.DIST_L2, 3).max())
+        thick = min(max(thick, 2.0), qh)
+        h_true = qh + thick / MASK_VSHRINK - thick                  # rectangle height once the thinning is undone
+        w_true = qw + 2 * MASK_HSHRINK * (thick / MASK_VSHRINK)
+        quad = _rect(c, u, v, w_true, h_true) / s
+        out.append(dict(quad=quad, bbox=aabb(quad)))
     return out
 
 
-def crop_line(img, bbox, vpad=0.25, hpad=0.35):
-    H, W = img.shape[:2]
-    x0, y0, x1, y1 = bbox
-    h = y1 - y0
-    x0, x1 = int(max(0, x0 - hpad * h)), int(min(W, x1 + hpad * h))
-    y0, y1 = int(max(0, y0 - vpad * h)), int(min(H, y1 + vpad * h))
-    return img[y0:max(y1, y0 + 1), x0:max(x1, x0 + 1)]
+def crop_quad(img, quad, vpad=0.25, hpad=0.35, jitter=None):
+    # cut a (possibly tilted) text line out of the image and straighten it: returns an upright RGB crop
+    c, u, v, w, h = quad_axes(quad)
+    if jitter:                                         # training: imitate an imperfect detector
+        c = c + u * random.uniform(-jitter, jitter) * h + v * random.uniform(-jitter, jitter) * h
+        w, h = w * random.uniform(1 - jitter, 1 + jitter), h * random.uniform(1 - jitter, 1 + jitter)
+    w2, h2 = max(w + 2 * hpad * h, 4.0), max(h * (1 + 2 * vpad), 4.0)
+    src = _rect(c, u, v, w2, h2).astype(np.float32)
+    ow, oh = int(round(w2)), int(round(h2))
+    dst = np.array([[0, 0], [ow, 0], [ow, oh], [0, oh]], np.float32)
+    return cv2.warpPerspective(img, cv2.getPerspectiveTransform(src, dst), (max(ow, 2), max(oh, 2)), flags=cv2.INTER_LINEAR,
+                               borderMode=cv2.BORDER_REPLICATE)
 
 
 def crop_to_tensor(crop):
@@ -158,16 +304,18 @@ def pad_crops(tensors):
 
 
 def geo_features(lines, W, H):
-    # size/position of each line (lines must already be in reading order) ==> (n, GEO_DIM)
-    u = math.sqrt(W * H)
+    # size/position/tilt of each line (lines must already be in reading order) ==> (n, GEO_DIM)
+    u_ = math.sqrt(W * H)
     n = len(lines)
-    hs = np.array([l['bbox'][3] - l['bbox'][1] for l in lines], float)
-    mh, med = hs.max(), np.median(hs)
+    axes = [quad_axes(l['quad']) for l in lines]
+    hs = np.array([a[4] for a in axes], float)
+    mh, med = max(hs.max(), 1e-6), max(np.median(hs), 1e-6)
     feats = []
-    for i, l in enumerate(lines):
-        x0, y0, x1, y1 = l['bbox']
-        feats.append([(x0 + x1) / 2 / W, (y0 + y1) / 2 / H, x0 / W, x1 / W, y0 / H, (x1 - x0) / W, hs[i] / u * 10,
-                      hs[i] / mh, hs[i] / med / 2, i / max(1, n - 1), n / 30, float(W > H)])
+    for i, (l, (c, u, v, w, h)) in enumerate(zip(lines, axes)):
+        x0, y0, x1, y1 = aabb(l['quad'])
+        angle = float(np.clip(math.atan2(u[1], u[0]) / 0.6, -1.5, 1.5))
+        feats.append([(x0 + x1) / 2 / W, (y0 + y1) / 2 / H, x0 / W, x1 / W, y0 / H, w / W, h / u_ * 10,
+                      h / mh, h / med / 2, i / max(1, n - 1), n / 30, float(W > H), angle])
     return np.array(feats, np.float32)
 
 
@@ -266,7 +414,7 @@ class DetDS(Dataset):
 
     def __getitem__(self, i):
         r = self.recs[i]
-        img, lines = read_rgb(r['path']), group_lines(r['words'])
+        img, lines = read_rgb(r['path']), get_lines(r)
         x, s = letterbox(img, self.size, random.uniform(0.7, 1.0) if self.train else 1.0)
         mask = build_det_mask(lines, s, self.size)
         if self.train:
@@ -279,21 +427,18 @@ class LineDS(Dataset):
     # one text line -> (crop tensor, character ids, text)
     def __init__(self, recs, charset, train):
         self.cs, self.train = charset, train
-        self.items = [(r['path'], l['bbox'], l['text']) for r in recs for l in group_lines(r['words'])]
+        self.items = [(r['path'], l['quad'], l['text']) for r in recs for l in get_lines(r)]
 
     def __len__(self):
         return len(self.items)
 
     def __getitem__(self, i):
-        path, bb, text = self.items[i]
+        path, quad, text = self.items[i]
         img = read_cached(path)
-        if self.train:    # imitate an imperfect detector: random padding and small shifts
-            h = bb[3] - bb[1]
-            jit = lambda: random.uniform(-0.04, 0.04) * h
-            bb = [bb[0] + jit(), bb[1] + jit(), bb[2] + jit(), bb[3] + jit()]
-            crop = color_aug(crop_line(img, bb, random.uniform(0.1, 0.45), random.uniform(0.1, 0.6)))
+        if self.train:    # imitate an imperfect detector: random padding, small shifts and size changes
+            crop = color_aug(crop_quad(img, quad, random.uniform(0.1, 0.45), random.uniform(0.1, 0.6), jitter=0.05))
         else:
-            crop = crop_line(img, bb)
+            crop = crop_quad(img, quad)
         return crop_to_tensor(crop), self.cs.encode(text), text
 
 
@@ -314,7 +459,8 @@ def make_junk_lines(W, H):
         h = random.uniform(0.01, 0.1) * H
         w = h * 0.7 * n * random.uniform(0.6, 1.4)
         x0, y0 = random.uniform(0, max(1, W - w)), random.uniform(0, max(1, H - h))
-        out.append(dict(label='other', text=''.join(random.choice(JUNK_CHARS) for _ in range(n)), bbox=[x0, y0, x0 + w, y0 + h]))
+        out.append(dict(label='other', text=''.join(random.choice(JUNK_CHARS) for _ in range(n)), quad=quad_from_bbox([x0, y0, x0 + w, y0 + h]),
+                        bbox=[x0, y0, x0 + w, y0 + h], curved=False, glyphs=None))
     return out
 
 
@@ -328,7 +474,7 @@ class TaggerDS(Dataset):
 
     def get_sample(self, i):
         r = self.recs[i]
-        lines = group_lines(r['words'])
+        lines = get_lines(r)
         if self.train and random.random() < 0.7:
             lines = lines + make_junk_lines(r['width'], r['height'])   # so the tagger learns to ignore detector junk
         lines = order_lines(lines)
@@ -365,7 +511,7 @@ def collate_flyers(batch):
 
 # ----------------------------------------------------------------------------- the one class main() uses
 class FlyerDataLoader:
-    def __init__(self, data_path, batch_size_det=8, batch_size_ocr=32, batch_size_tagger=16, det_size=768):
+    def __init__(self, data_path, batch_size_det=4, batch_size_ocr=32, batch_size_tagger=16, det_size=1024):
         # train on the train+val flyers, test on the test flyers (no model selection on the test set)
         self.train_recs = load_records(data_path, 'train') + load_records(data_path, 'val')
         self.test_recs = load_records(data_path, 'test')
@@ -389,9 +535,8 @@ class FlyerDataLoader:
 
 
 def main_test_DataLoader():
-    # quick look at what each loader gives (like main_test_DataLoader in the MNIST project)
     import sys
-    data_path = sys.argv[1] if len(sys.argv) > 1 else 'flyer_dataset'
+    data_path = sys.argv[1:] if len(sys.argv) > 1 else ['flyer_dataset']
     loaders = FlyerDataLoader(data_path)
     print('train flyers:', len(loaders.train_recs), ' test flyers:', len(loaders.test_recs), ' charset size:', len(loaders.charset))
     x, y = next(iter(loaders.det_train_loader))

@@ -3,6 +3,7 @@
 #
 #   python Flyer_Classification.py                       ==> trains all three models, tests them, prints the results
 #   python Flyer_Classification.py train tagger          ==> retrains only some models (any of: det ocr tagger), needs results/ from a full run
+#   python Flyer_Classification.py test                  ==> NO training: tests the saved models in results/ on the test flyers
 #   python Flyer_Classification.py extract flyer.png     ==> reads a flyer with the trained models (needs results/*.pt)
 #
 # Set DATA_PATH below to the dataset folder (the one with annotations.jsonl and images/).
@@ -17,7 +18,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 import torch.optim as optim
 
-from Flyer_DataLoader import (FlyerDataLoader, Charset, MAX_CHARS, OUTPUT_FIELDS, TAGS, assemble, cer, crop_line, crop_to_tensor,
+from Flyer_DataLoader import (FlyerDataLoader, Charset, MAX_CHARS, OUTPUT_FIELDS, TAGS, assemble, cer, crop_quad, crop_to_tensor,
                               geo_features, letterbox, mask_to_lines, order_lines, pad_crops, read_rgb)
 from Flyer_Net import LineDetector, LineRecognizer, LineTagger
 
@@ -25,7 +26,7 @@ from Flyer_Net import LineDetector, LineRecognizer, LineTagger
 DATA_PATH = 'flyer_dataset'
 RESULTS_DIR = 'results'
 DET_SIZE = 768                       # flyers are shrunk to fit a 768x768 square for the detector
-DET_SETTINGS = dict(epochs=40, lr=2e-3, batch=8)
+DET_SETTINGS = dict(epochs=60, lr=2e-3, batch=8)
 OCR_SETTINGS = dict(epochs=40, lr=1.5e-3, batch=32)
 TAGGER_SETTINGS = dict(epochs=60, lr=2e-3, batch=16)
 LOG_INTERVAL = 20                    # print the training loss every 20 batches
@@ -292,7 +293,7 @@ class FlyerExtractor:
         # step 2: read each line
         texts, confidences = [], []
         if lines:
-            crops = [crop_to_tensor(crop_line(img, l['bbox'])) for l in lines]
+            crops = [crop_to_tensor(crop_quad(img, l['quad'])) for l in lines]      # straighten each (possibly tilted/curved) line
             for k in range(0, len(crops), 32):
                 batch, lens = pad_crops(crops[k:k + 32])
                 best, idx = self.recognizer(batch.to(DEVICE)).exp().max(-1)       # (time steps, batch)
@@ -418,6 +419,14 @@ def main():
         extractor = FlyerExtractor()
         for path in sys.argv[2:]:
             print_extraction(path, extractor(path))
+        return
+
+    if len(sys.argv) > 1 and sys.argv[1] == 'test':          # no training: test the saved models in results/ on the test flyers
+        data_loaders = FlyerDataLoader(DATA_PATH, DET_SETTINGS['batch'], OCR_SETTINGS['batch'], TAGGER_SETTINGS['batch'], DET_SIZE)
+        extractor = test_pipeline(data_loaders)
+        print('\nExample extractions:')
+        for r in data_loaders.test_recs[:3]:
+            print_extraction(r['path'], extractor(r['path']))
         return
 
     stages = sys.argv[2:] if len(sys.argv) > 1 and sys.argv[1] == 'train' and len(sys.argv) > 2 else ['det', 'ocr', 'tagger']
