@@ -1,0 +1,237 @@
+{
+ "images": 500,
+ "event_categories": 52,
+ "unique_titles": 500,
+ "unique_descriptions": 500,
+ "unique_locations": 500,
+ "mean_pairwise_desc_jaccard": 0.052,
+ "max_pairwise_desc_jaccard_sampled": 0.5,
+ "category_counts": [
+  [
+   "indie_concert",
+   21
+  ],
+  [
+   "classical",
+   18
+  ],
+  [
+   "art_exhibit",
+   17
+  ],
+  [
+   "theatre_play",
+   16
+  ],
+  [
+   "fun_run",
+   16
+  ],
+  [
+   "reunion_party",
+   16
+  ],
+  [
+   "sports_tournament",
+   14
+  ],
+  [
+   "dance_class",
+   14
+  ],
+  [
+   "lecture",
+   14
+  ],
+  [
+   "esports",
+   13
+  ],
+  [
+   "birthday_party",
+   13
+  ],
+  [
+   "jazz_night",
+   13
+  ],
+  [
+   "tech_meetup",
+   12
+  ],
+  [
+   "dance_party",
+   12
+  ],
+  [
+   "kids_event",
+   12
+  ],
+  [
+   "outdoor_group",
+   12
+  ],
+  [
+   "farmers_market",
+   12
+  ],
+  [
+   "food_festival",
+   11
+  ],
+  [
+   "standup",
+   11
+  ],
+  [
+   "author_event",
+   11
+  ],
+  [
+   "film_screening",
+   11
+  ],
+  [
+   "open_mic",
+   10
+  ],
+  [
+   "charity_gala",
+   10
+  ],
+  [
+   "craft_fair",
+   9
+  ],
+  [
+   "expo_show",
+   9
+  ],
+  [
+   "maker_workshop",
+   8
+  ],
+  [
+   "bake_sale",
+   8
+  ],
+  [
+   "school_event",
+   8
+  ],
+  [
+   "yoga_wellness",
+   8
+  ],
+  [
+   "cooking_class",
+   8
+  ],
+  [
+   "language_exchange",
+   8
+  ],
+  [
+   "cultural_festival",
+   7
+  ],
+  [
+   "fashion_show",
+   7
+  ],
+  [
+   "recital",
+   7
+  ],
+  [
+   "career_fair",
+   7
+  ],
+  [
+   "book_club",
+   7
+  ],
+  [
+   "garden_workshop",
+   7
+  ],
+  [
+   "tasting",
+   7
+  ],
+  [
+   "holiday_event",
+   7
+  ],
+  [
+   "cleanup",
+   6
+  ],
+  [
+   "town_hall",
+   6
+  ],
+  [
+   "webinar",
+   6
+  ],
+  [
+   "astronomy",
+   6
+  ],
+  [
+   "game_night",
+   6
+  ],
+  [
+   "car_show",
+   6
+  ],
+  [
+   "karaoke",
+   5
+  ],
+  [
+   "history_tour",
+   5
+  ],
+  [
+   "health_clinic",
+   5
+  ],
+  [
+   "pet_event",
+   5
+  ],
+  [
+   "photo_walk",
+   5
+  ],
+  [
+   "fair_rodeo",
+   4
+  ],
+  [
+   "sale",
+   4
+  ]
+ ],
+ "layout_counts": {
+  "stack": 97,
+  "split": 75,
+  "banner": 65,
+  "ticket": 45,
+  "datebadge": 61,
+  "poster": 70,
+  "columns": 45,
+  "frame": 42
+ },
+ "capture_counts": {
+  "clean": 500
+ },
+ "split_counts": {
+  "train": 403,
+  "val": 51,
+  "test": 46
+ }
+}
