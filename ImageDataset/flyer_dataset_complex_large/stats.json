@@ -1,0 +1,44 @@
+{
+ "images": 1000,
+ "event_categories": 52,
+ "unique_titles": 1000,
+ "unique_locations": 1000,
+ "excluded_earlier_titles": 812,
+ "with_description": 674,
+ "without_description": 326,
+ "with_curved_text": 333,
+ "with_rotated_text": 162,
+ "templates": {
+  "speakers": 84,
+  "arch": 167,
+  "invite": 84,
+  "poster": 84,
+  "retro": 83,
+  "stamp": 166,
+  "collage": 83,
+  "split": 83,
+  "ribbon": 83,
+  "typeposter": 83
+ },
+ "rejected_while_generating": {
+  "duplicate": 23235,
+  "text overlap [arch description/other]": 73,
+  "missing field": 32,
+  "text overlap [retro other/description]": 15,
+  "text overlap [arch other/title]": 16,
+  "text overlap [retro location/other]": 14,
+  "text overlap [arch location/other]": 26,
+  "text overlap [stamp description/contact]": 9,
+  "text off canvas [split location]": 8,
+  "text off canvas [split contact]": 1,
+  "exception: ValueError('ribbon too tall')": 5,
+  "text off canvas [split time]": 9,
+  "text overlap [typeposter location/contact]": 1,
+  "text overlap [poster day/other]": 1
+ },
+ "split": {
+  "train": 815,
+  "val": 89,
+  "test": 96
+ }
+}

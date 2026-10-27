@@ -26,8 +26,8 @@ from Flyer_Net import LineDetector, LineRecognizer, LineTagger
 DATA_PATH = 'flyer_dataset'
 RESULTS_DIR = 'results'
 DET_SIZE = 768                       # flyers are shrunk to fit a 768x768 square for the detector
-DET_SETTINGS = dict(epochs=60, lr=2e-3, batch=8)
-OCR_SETTINGS = dict(epochs=40, lr=1.5e-3, batch=32)
+DET_SETTINGS = dict(epochs=50, lr=2e-3, batch=8)
+OCR_SETTINGS = dict(epochs=35, lr=1.5e-3, batch=32)
 TAGGER_SETTINGS = dict(epochs=60, lr=2e-3, batch=16)
 LOG_INTERVAL = 20                    # print the training loss every 20 batches
 SEED = 1
