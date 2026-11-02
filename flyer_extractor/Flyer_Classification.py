@@ -5,9 +5,11 @@
 #   python Flyer_Classification.py train tagger          ==> retrains only some models (any of: det ocr tagger), needs results/ from a full run
 #   python Flyer_Classification.py test                  ==> NO training: tests the saved models in results/ on the test flyers
 #   python Flyer_Classification.py extract flyer.png     ==> reads a flyer with the trained models (needs results/*.pt)
+#   python Flyer_Classification.py extract flyer.png --json out.json   ==> same, and also saves the result to a JSON file
 #
 # Set DATA_PATH below to the dataset folder (the one with annotations.jsonl and images/).
 
+import json
 import os
 import re
 import sys
@@ -341,6 +343,25 @@ def print_extraction(path, result):
         print('  Recurrence:   none')
 
 
+def extraction_to_dict(path, result, debug=False):
+    # the result as plain data for a JSON file / for another program. debug=True also keeps the tagged lines and the dropped detections
+    out = dict(image=path, title=result['title'], date=result['date'], time=result['time'], location=result['location'],
+               description=result['description'], recurrence=dict(result['recurrence']))
+    if debug:
+        out['lines'] = result['lines']
+        out['dropped'] = result['dropped']
+    return out
+
+
+def save_extraction_json(json_path, outputs):
+    # one flyer -> a JSON object; several flyers -> a JSON list of objects
+    folder = os.path.dirname(os.path.abspath(json_path))
+    os.makedirs(folder, exist_ok=True)
+    with open(json_path, 'w', encoding='utf-8') as f:
+        json.dump(outputs[0] if len(outputs) == 1 else outputs, f, indent=2, ensure_ascii=False)
+    print('Saved extraction to', os.path.abspath(json_path))
+
+
 # =============================================================================================
 # TESTING THE WHOLE PIPELINE (detector -> recognizer -> tagger) ON THE TEST FLYERS
 # =============================================================================================
@@ -416,9 +437,23 @@ def check_forward_pass(data_loaders):
 
 def main():
     if len(sys.argv) > 1 and sys.argv[1] == 'extract':
+        args = sys.argv[2:]
+        json_path, debug = None, False
+        if '--debug' in args:                                  # also keep the tagged lines in the JSON
+            debug = True
+            args.remove('--debug')
+        if '--json' in args:                                   # --json out.json  (or just --json => extraction.json)
+            i = args.index('--json')
+            json_path = args[i + 1] if i + 1 < len(args) else 'extraction.json'
+            del args[i:i + 2]
         extractor = FlyerExtractor()
-        for path in sys.argv[2:]:
-            print_extraction(path, extractor(path))
+        outputs = []
+        for path in args:
+            result = extractor(path)
+            print_extraction(path, result)
+            outputs.append(extraction_to_dict(path, result, debug))
+        if json_path and outputs:
+            save_extraction_json(json_path, outputs)
         return
 
     if len(sys.argv) > 1 and sys.argv[1] == 'test':          # no training: test the saved models in results/ on the test flyers
