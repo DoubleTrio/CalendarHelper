@@ -6,6 +6,7 @@
 #   python Flyer_Classification.py test                  ==> NO training: tests the saved models in results/ on the test flyers
 #   python Flyer_Classification.py extract flyer.png     ==> reads a flyer with the trained models (needs results/*.pt)
 #   python Flyer_Classification.py extract flyer.png --json out.json   ==> same, and also saves the result to a JSON file
+#   python Flyer_Classification.py extract flyer.png --ics event.ics   ==> same, and also saves a calendar invite (can be combined with --json)
 #
 # Set DATA_PATH below to the dataset folder (the one with annotations.jsonl and images/).
 
@@ -22,6 +23,7 @@ import torch.optim as optim
 
 from Flyer_DataLoader import (FlyerDataLoader, Charset, MAX_CHARS, OUTPUT_FIELDS, TAGS, assemble, cer, crop_quad, crop_to_tensor,
                               geo_features, letterbox, mask_to_lines, order_lines, pad_crops, read_rgb)
+from Flyer_Calendar import build_ics, normalize_calendar      # date/time -> calendar values, ICS file (no torch needed)
 from Flyer_Net import LineDetector, LineRecognizer, LineTagger
 
 # SETTINGS
@@ -341,12 +343,18 @@ def print_extraction(path, result):
         print('  Recurrence:   {} {} (matched {!r} in the {})'.format(r['frequency'], r['weekday'] or '', r['evidence'], r['source']))
     else:
         print('  Recurrence:   none')
+    c = normalize_calendar(result['date'], result['time'], result['recurrence'])
+    print('  Calendar:     {} {}{} -> {} {}{}'.format(c['start_date'], c['start_time'] or '', ' (all day)' if c['all_day'] else '', c['end_date'], c['end_time'] or '',
+                                                  '   repeat ' + c['rrule'] if c['rrule'] else ''))
+    for w in c['warnings']:
+        print('                 note:', w)
 
 
 def extraction_to_dict(path, result, debug=False):
     # the result as plain data for a JSON file / for another program. debug=True also keeps the tagged lines and the dropped detections
     out = dict(image=path, title=result['title'], date=result['date'], time=result['time'], location=result['location'],
-               description=result['description'], recurrence=dict(result['recurrence']))
+               description=result['description'], recurrence=dict(result['recurrence']),
+               calendar=normalize_calendar(result['date'], result['time'], result['recurrence']))     # standardised dates/times for a calendar
     if debug:
         out['lines'] = result['lines']
         out['dropped'] = result['dropped']
@@ -438,13 +446,17 @@ def check_forward_pass(data_loaders):
 def main():
     if len(sys.argv) > 1 and sys.argv[1] == 'extract':
         args = sys.argv[2:]
-        json_path, debug = None, False
+        json_path, ics_path, debug = None, None, False
         if '--debug' in args:                                  # also keep the tagged lines in the JSON
             debug = True
             args.remove('--debug')
         if '--json' in args:                                   # --json out.json  (or just --json => extraction.json)
             i = args.index('--json')
             json_path = args[i + 1] if i + 1 < len(args) else 'extraction.json'
+            del args[i:i + 2]
+        if '--ics' in args:                                    # --ics event.ics  (or just --ics => event.ics)
+            i = args.index('--ics')
+            ics_path = args[i + 1] if i + 1 < len(args) else 'event.ics'
             del args[i:i + 2]
         extractor = FlyerExtractor()
         outputs = []
@@ -454,6 +466,15 @@ def main():
             outputs.append(extraction_to_dict(path, result, debug))
         if json_path and outputs:
             save_extraction_json(json_path, outputs)
+        if ics_path and outputs:
+            text = build_ics(outputs)
+            if text is None:
+                print('No calendar file written: no date could be read from the flyer(s).')
+            else:
+                os.makedirs(os.path.dirname(os.path.abspath(ics_path)), exist_ok=True)
+                with open(ics_path, 'w', encoding='utf-8', newline='') as f:        # newline='' keeps the CRLF line ends the ICS format requires
+                    f.write(text)
+                print('Saved calendar invite to', os.path.abspath(ics_path))
         return
 
     if len(sys.argv) > 1 and sys.argv[1] == 'test':          # no training: test the saved models in results/ on the test flyers
