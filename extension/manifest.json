@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Calendar Assistant",
+  "version": "1.0",
+  "description": "Extracts events and adds them to Google Calendar.",
+  "background": {
+    "scripts": [
+      "shared/messageTypes.js",
+      "build/axios.min.js",
+      "api/backend.js",
+      "api/googleCalendar.js",
+      "background/image-upload.js",
+      "background/background.js"
+    ]
+  },
+  "action": {
+    "default_popup": "popup/index.html"
+  },
+  "icons": {
+    "48": "assets/icons/icon.png"
+  },
+  "permissions": [
+    "menus",
+    "identity",
+    "storage"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "https://www.googleapis.com/*",
+    "https://accounts.google.com/*"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "calendar-assistant@example.com",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

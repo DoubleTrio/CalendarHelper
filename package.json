@@ -1,0 +1,36 @@
+{
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "esbuild": "^0.25.0",
+    "jsdom": "^26.1.0",
+    "tailwindcss": "^4.3.3"
+  },
+  "name": "calendarhelper",
+  "version": "1.0.0",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.21.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "scripts": {
+    "build": "npm run build:css && npm run build:popup",
+    "build:css": "tailwindcss -i ./extension/popup/styles.css -o ./extension/build/style.css",
+    "build:popup": "node scripts/build-popup.mjs",
+    "dev": "node scripts/build-popup.mjs --watch",
+    "dev:css": "npm run build:css -- --watch",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DoubleTrio/CalendarHelper.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DoubleTrio/CalendarHelper/issues"
+  },
+  "homepage": "https://github.com/DoubleTrio/CalendarHelper#readme"
+}

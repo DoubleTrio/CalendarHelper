@@ -1,3 +1,7 @@
+# Earlier normit experiment notes
+
+Run these commands from `backend/`. These notes are separate from the FastAPI setup. The current `test.py` is a Gemini experiment, not a normit example: it also needs `google-genai` and `GEMINI_API_KEY`, and running it sends a real model request.
+
 ## MacOS
 
 ```
