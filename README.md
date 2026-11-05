@@ -1,10 +1,8 @@
 # CalendarHelper
 
-Firefox extension with a React popup and a local FastAPI backend.
+Firefox extension with a React popup and a FastAPI backend.
 
 ## Build and load the extension
-
-Use a current Node.js LTS release. From the repository root:
 
 ```sh
 npm ci
@@ -48,7 +46,6 @@ extension/
   build/                 Generated popup bundle, source maps, and CSS (ignored)
 backend/                 FastAPI, Python experiments, and datasets
 scripts/                 JavaScript build tooling
-docs/                    Partner setup guide and project notes
 ```
 
 Run npm commands from the repository root and Python server commands from `backend/`.
