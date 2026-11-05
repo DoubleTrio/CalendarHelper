@@ -59,3 +59,12 @@ async function uploadImage(blob, filename) {
         throw new Error("Cannot reach the backend.");
     }
 }
+
+// Text that is sent by the context menu or the popup textbox
+async function uploadAudio() {
+    try {
+        await backendApi.post("/audio", { text, ...getEventContext() });
+    } catch (error) {
+        throw new Error("Cannot reach the backend.");
+    }
+}

@@ -29,6 +29,9 @@ export function CalendarControls({ snapshot, refresh }) {
         <Button id="connect-btn" disabled={busy} onClick={() => run(MESSAGE_TYPES.CONNECT_GOOGLE)}>
             Connect Google Calendar
         </Button>
+        <Button id="audio-btn" disabled={busy} onClick={() => run(MESSAGE_TYPES.CONNECT_GOOGLE)}>
+            Send Audio Test Btn Placeholder
+        </Button>
         {connection?.connected && <Button id="test-event-btn" disabled={busy} onClick={() => run(MESSAGE_TYPES.ADD_TESTING_EVENT)}>
             Add Testing Calendar — tomorrow at 2 p.m.
         </Button>}
