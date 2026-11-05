@@ -10,8 +10,6 @@ let activeEvent = null;
 /** @type {Promise<{ok: boolean, message: string}> | null} */
 let activeText = null;
 
-// A token stays in extension session storage, not on disk or in the popup.
-// Treat it as expired slightly early to avoid sending a nearly expired token.
 /** @returns {Promise<{accessToken: string, expiresAt: number} | null>} */
 async function getSession() {
     const { calendarSession } = await browser.storage.session.get("calendarSession");
@@ -23,18 +21,16 @@ async function getSession() {
     return calendarSession;
 }
 
-// Background ownership allows sign-in to continue when the toolbar popup closes.
 async function connectGoogle() {
     const subdomain = new URL(browser.identity.getRedirectURL()).hostname.split(".")[0];
     // Example: subdomain "example123" -> http://127.0.0.1/mozoauth2/example123
-    // Register this exact URI with Google; Firefox intercepts it without a server.
+    // Register the exact URI with Google
     const redirectURI = `http://127.0.0.1/mozoauth2/${subdomain}`;
     const state = crypto.randomUUID();
     const params = new URLSearchParams({
         client_id: CLIENT_ID,
         redirect_uri: redirectURI,
-        // Google's browser token flow returns an access token directly. Unlike
-        // the previous response_type: "code", it needs no server-side exchange.
+        // Google's browser token flow returns an access token directly. Unlike the previous response_type: "code", it needs no server-side exchange.
         response_type: "token",
         scope: CALENDAR_SCOPE,
         state
@@ -51,16 +47,11 @@ async function connectGoogle() {
             url: `https://accounts.google.com/o/oauth2/v2/auth?${params}`,
             interactive: true
         });
-        // Never log result: its fragment contains the access token.
         const callback = new URL(result);
         if (callback.origin !== new URL(redirectURI).origin ||
             callback.pathname !== new URL(redirectURI).pathname) {
             throw new Error("Unexpected authorization redirect");
         }
-        // Token flow fields are in the fragment (#), not the query (?).
-        // Hardcoded parsing example with fake credentials:
-        // const fields = new URLSearchParams("state=demo&access_token=fake&expires_in=3600&token_type=Bearer");
-        // fields.get("access_token") === "fake"
         const fields = new URLSearchParams(callback.hash.slice(1));
         const returnedState = fields.get("state") || callback.searchParams.get("state");
         if (returnedState !== state) throw new Error("OAuth state mismatch");
@@ -95,8 +86,7 @@ async function connectGoogle() {
     }
 }
 
-// Calendar-day arithmetic keeps tomorrow at 2 p.m. across daylight saving changes.
-// Example (America/Chicago): Oct 27 -> Oct 28, 14:00–15:00 local time.
+// Send a random event!
 /** @param {Date} [now] @param {number} [hour] @param {string} [title] @returns {{summary: string, start: {dateTime: string}, end: {dateTime: string}}} */
 function buildTestingEvent(now = new Date(), hour = 14, title = "Testing Calendar") {
     const start = new Date(now);
@@ -116,7 +106,7 @@ async function sendTypedText(text) {
     let result;
     try {
         await postTextToBackend(text);
-        result = { ok: true, message: "Text sent to backend. Check the server terminal." };
+        result = { ok: true, message: "Text sent to backend!" };
     } catch (error) {
         result = { ok: false, message: error.message };
     }
@@ -126,7 +116,6 @@ async function sendTypedText(text) {
 }
 
 // With selectionText, first send the highlighted text to the local backend.
-// The Google token is sent only to Google; the backend gets { text: "..." }.
 /** @param {string | undefined} [selectionText] */
 async function addTestingEvent(selectionText) {
     try {
@@ -137,7 +126,7 @@ async function addTestingEvent(selectionText) {
         });
         if (selectionText !== undefined) {
             await postTextToBackend(selectionText);
-            console.log("[Calendar background] Backend accepted the selection (text omitted).");
+            console.log("[Calendar background] Backend got text!).");
         }
         // Popup keeps its existing 2 p.m. test; the context menu uses noon.
         const event = selectionText === undefined
@@ -200,8 +189,7 @@ browser.runtime.onMessage.addListener(
 );
 
 
-// Firefox persists menu registrations across background-page restarts.
-// Create on installation/reload, rather than every time the background wakes up.
+// Add to the context menu
 browser.runtime.onInstalled.addListener(async () => {
     // Updates/reloads can retain an existing menu with this ID.
     await browser.menus.removeAll();
@@ -218,8 +206,6 @@ browser.runtime.onInstalled.addListener(async () => {
     });
 });
 
-// Check the real session when opening the menu, including token expiry.
-// No text is sent anywhere until the user clicks our item.
 browser.menus.onShown.addListener(async () => {
     try {
         const connected = !!await getSession();
@@ -235,8 +221,6 @@ browser.menus.onShown.addListener(async () => {
 
 browser.menus.onClicked.addListener(info => {
     if (info.menuItemId !== SELECTION_MENU_ID || activeAuth || activeEvent) return;
-    // Example info.selectionText: "Movie night tomorrow at 7 p.m."
-    // For now it is printed by FastAPI; event timing is deliberately hardcoded.
     activeEvent = addTestingEvent(info.selectionText || "").finally(() => { activeEvent = null; });
     return activeEvent;
 });

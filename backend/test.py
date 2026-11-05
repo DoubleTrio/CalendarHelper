@@ -15,7 +15,7 @@ start = time.time()
 
 try:
     response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
+        model="gemini-3.1-flash-lite", # Using this model is fine for testing for now...
         contents="9 + 10",
         config=types.GenerateContentConfig(
             thinking_config=types.ThinkingConfig(

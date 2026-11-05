@@ -1,6 +1,5 @@
 # Run the backend
 
-From the repository root:
 
 **macOS / Linux**
 

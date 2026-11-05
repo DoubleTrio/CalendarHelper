@@ -1,4 +1,4 @@
-"""Run: python -m unittest backend.test_images (from repository root)."""
+"""Run: python -m unittest test_images (from backend/)."""
 import asyncio
 import contextlib
 import io
@@ -7,7 +7,8 @@ import unittest
 
 from PIL import Image
 
-from backend.main import app, MAX_IMAGE_BYTES
+from main import app
+from backend.commands import MAX_IMAGE_BYTES
 
 
 def image_bytes(format="PNG", size=(12, 8)):
@@ -16,12 +17,22 @@ def image_bytes(format="PNG", size=(12, 8)):
     return output.getvalue()
 
 
-async def upload(data, filename="attachment.png", content_type="image/png"):
+async def upload(data, filename="attachment.png", content_type="image/png", context=None):
     boundary = "test-image-boundary"
     body = (
         f'--{boundary}\r\nContent-Disposition: form-data; name="image"; filename="{filename}"\r\n'
         f'Content-Type: {content_type}\r\n\r\n'
     ).encode() + data + f'\r\n--{boundary}--\r\n'.encode()
+    if context is None:
+        context = {"referenceTime": "2026-11-05T20:00:00Z", "timeZone": "America/Chicago"}
+    closing = f'--{boundary}--\r\n'.encode()
+    body = body[:-len(closing)]
+    for name, value in context.items():
+        body += (
+            f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n'
+            f'{value}\r\n'
+        ).encode()
+    body += closing
     messages = []
 
     async def receive():
@@ -52,6 +63,27 @@ class ImageUploadTests(unittest.TestCase):
                 self.assertEqual(result["format"], format)
                 self.assertEqual((result["width"], result["height"]), (12, 8))
                 self.assertIn("Image received", output.getvalue())
+
+    def test_image_context_is_received_and_logged(self):
+        output = io.StringIO()
+        with contextlib.redirect_stdout(output):
+            status, _ = asyncio.run(upload(image_bytes()))
+        self.assertEqual(status, 200)
+        self.assertIn("2026-11-05T20:00:00+00:00", output.getvalue())
+        self.assertIn("America/Chicago", output.getvalue())
+
+    def test_invalid_or_missing_context_returns_422(self):
+        for context in [
+            {},
+            {"referenceTime": "2026-11-05T20:00:00Z"},
+            {"referenceTime": "2026-11-05T20:00:00", "timeZone": "America/Chicago"},
+            {"referenceTime": "not-a-date", "timeZone": "America/Chicago"},
+            {"referenceTime": "2026-11-05T20:00:00Z", "timeZone": "not-a-zone"},
+        ]:
+            with self.subTest(context=context):
+                status, result = asyncio.run(upload(image_bytes(), context=context))
+                self.assertEqual(status, 422)
+                self.assertIn("detail", result)
 
     def test_fake_image_and_empty_upload(self):
         self.assertEqual(asyncio.run(upload(b"not an image"))[0], 415)
