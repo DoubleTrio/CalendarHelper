@@ -1,0 +1,18 @@
+
+Override the clarification policy for this request: do not ask questions.
+Return clarifications: [] and never use needs_clarification.
+Make the most plausible interpretation and use ready when an event is proposed.
+List only unusual assumptions beyond the built-in defaults. Preserve explicit past times. For ambiguous
+AM/PM prefer the reading supported by the activity, not simply a future time.
+For a nonexistent spring-forward time, shift the requested wall-clock time
+forward by the size of the DST gap, preserving its minutes, and record that repair.
+For example March 8, 2026 02:30 America/Chicago becomes 03:30 -05:00; a
+30-minute event ends 04:00 -05:00. Do not output nonexistent 02:30 or a stale
+-06:00 offset. For a duplicated fall-back time choose the first occurrence and
+record that choice. These repairs are guesses for no-clarifications mode only.
+For ambiguous numeric dates, use month/day/year as the no-clarifications
+fallback and record that assumption (timezone does not prove the user's locale).
+For invalid dates or other time repairs, any repair must be explicitly marked
+as an assumption, never presented as the original requested date/time. If no
+coherent event can be proposed, return events: [], status: ready, and
+explain the unresolved issue in assumptions; the caller will report an extraction error. Do not fabricate a valid timestamp.

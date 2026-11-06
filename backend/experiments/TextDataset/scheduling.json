@@ -1,0 +1,1500 @@
+[
+  {
+    "id": "schedule-001",
+    "text": "Food meetings every week on Tuesday at 2pm",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "weekly",
+      "missing_duration"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Food meetings",
+          "start": {
+            "dateTime": "2026-11-10T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-10T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=TU"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-002",
+    "text": "Lunch tomorrow at noon for 30 minutes",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "tomorrow"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Lunch",
+          "start": {
+            "dateTime": "2026-11-07T12:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T12:30:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-003",
+    "text": "Study in 8 hours for 2 hours",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "elapsed_hours"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Study",
+          "start": {
+            "dateTime": "2026-11-06T18:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-06T20:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-004",
+    "text": "Call in 8 hours for 30 minutes",
+    "context": {
+      "referenceTime": "2026-11-07T03:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "elapsed_hours",
+      "midnight"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Call",
+          "start": {
+            "dateTime": "2026-11-07T05:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T05:30:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-005",
+    "text": "Dentist today from 3pm to 4pm",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "today"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Dentist",
+          "start": {
+            "dateTime": "2026-11-06T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-06T16:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-006",
+    "text": "Breakfast today from 8am to 9am",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "past_explicit"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Breakfast",
+          "start": {
+            "dateTime": "2026-11-06T08:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-06T09:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-007",
+    "text": "Review the day after tomorrow from 10am to 11am",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "relative_days"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Review",
+          "start": {
+            "dateTime": "2026-11-08T10:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-08T11:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-008",
+    "text": "Demo in two weeks at 9am for an hour",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "relative_weeks"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Demo",
+          "start": {
+            "dateTime": "2026-11-20T09:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-20T10:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-009",
+    "text": "Budget review next Monday from 2pm to 3pm",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "weekday"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Budget review",
+          "start": {
+            "dateTime": "2026-11-09T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-09T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-010",
+    "text": "Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "absolute",
+      "location"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Workshop",
+          "start": {
+            "dateTime": "2026-11-20T13:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-20T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "location": "Library Room 4"
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-011",
+    "text": "Party December 31, 2026 at 11pm until January 1, 2027 at 1am",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "year_boundary",
+      "overnight"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Party",
+          "start": {
+            "dateTime": "2026-12-31T23:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2027-01-01T01:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-012",
+    "text": "Day off tomorrow, all day",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "all_day",
+      "tomorrow"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Day off",
+          "start": {
+            "date": "2026-11-07"
+          },
+          "end": {
+            "date": "2026-11-08"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-013",
+    "text": "Conference all day November 12 through November 14, 2026, inclusive",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "all_day",
+      "inclusive_range"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Conference",
+          "start": {
+            "date": "2026-11-12"
+          },
+          "end": {
+            "date": "2026-11-15"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-014",
+    "text": "Standup every weekday at 9am for 15 minutes starting November 9, 2026",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "recurrence",
+      "weekdays"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Standup",
+          "start": {
+            "dateTime": "2026-11-09T09:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-09T09:15:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-015",
+    "text": "Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "recurrence",
+      "count",
+      "biweekly"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Training",
+          "start": {
+            "dateTime": "2026-11-10T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-10T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=TU;COUNT=4"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-016",
+    "text": "Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "recurrence",
+      "ordinal_weekday"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Planning",
+          "start": {
+            "dateTime": "2026-12-07T10:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-12-07T11:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=MONTHLY;BYDAY=1MO"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-017",
+    "text": "Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "recurrence",
+      "last_weekday"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Report review",
+          "start": {
+            "dateTime": "2026-11-27T12:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-27T12:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=MONTHLY;BYDAY=-1FR"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-018",
+    "text": "Exercise every day at 7am for 30 minutes starting tomorrow for 3 days",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "recurrence",
+      "relative_start"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Exercise",
+          "start": {
+            "dateTime": "2026-11-07T07:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T07:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=DAILY;COUNT=3"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-019",
+    "text": "Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "recurrence",
+      "until"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Office hours",
+          "start": {
+            "dateTime": "2026-11-10T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-10T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20261119T200000Z"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-020",
+    "text": "Call tomorrow from 9am to 10am",
+    "context": {
+      "referenceTime": "2026-11-05T23:30:00Z",
+      "timeZone": "Asia/Tokyo"
+    },
+    "tags": [
+      "timezone",
+      "local_date"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Call",
+          "start": {
+            "dateTime": "2026-11-07T09:00:00+09:00",
+            "timeZone": "Asia/Tokyo"
+          },
+          "end": {
+            "dateTime": "2026-11-07T10:00:00+09:00",
+            "timeZone": "Asia/Tokyo"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-021",
+    "text": "Call tomorrow from 9am to 10am",
+    "context": {
+      "referenceTime": "2026-11-05T23:30:00Z",
+      "timeZone": "America/Los_Angeles"
+    },
+    "tags": [
+      "timezone",
+      "local_date"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Call",
+          "start": {
+            "dateTime": "2026-11-06T09:00:00-08:00",
+            "timeZone": "America/Los_Angeles"
+          },
+          "end": {
+            "dateTime": "2026-11-06T10:00:00-08:00",
+            "timeZone": "America/Los_Angeles"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-022",
+    "text": "Check in tomorrow at 10am for an hour",
+    "context": {
+      "referenceTime": "2026-03-07T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "dst",
+      "calendar_day"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Check in",
+          "start": {
+            "dateTime": "2026-03-08T10:00:00-05:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-03-08T11:00:00-05:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-023",
+    "text": "Check in in 24 hours for an hour",
+    "context": {
+      "referenceTime": "2026-03-07T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "dst",
+      "elapsed_hours"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Check in",
+          "start": {
+            "dateTime": "2026-03-08T11:00:00-05:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-03-08T12:00:00-05:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-024",
+    "text": "Check in in 8 hours for 30 minutes",
+    "context": {
+      "referenceTime": "2026-11-01T04:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "dst",
+      "elapsed_hours",
+      "fall_back"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Check in",
+          "start": {
+            "dateTime": "2026-11-01T06:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-01T06:30:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-025",
+    "text": "Leap day celebration February 29, 2028 from noon to 1pm",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "leap_year"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Leap day celebration",
+          "start": {
+            "dateTime": "2028-02-29T12:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2028-02-29T13:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-026",
+    "text": "Meet tomorrow afternoon",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "afternoon",
+      "best_guess"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Meeting",
+          "start": {
+            "dateTime": "2026-11-07T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T16:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": [],
+      "temporalWindow": {
+        "start": "2026-11-07T12:00:00-06:00",
+        "end": "2026-11-07T18:00:00-06:00",
+        "timeZone": "America/Chicago"
+      }
+    }
+  },
+  {
+    "id": "schedule-027",
+    "text": "Team meeting Tuesday at 2",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "ambiguous_time",
+      "best_guess"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Team meeting",
+          "start": {
+            "dateTime": "2026-11-10T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-10T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-028",
+    "text": "Dinner on 03/04/2027 at 7pm",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "ambiguous_date"
+    ],
+    "expected": {
+      "status": "needs_clarification",
+      "events": [],
+      "assumptions": [],
+      "clarifications": [
+        "Does 03/04 mean March 4 or April 3?"
+      ]
+    }
+  },
+  {
+    "id": "schedule-029",
+    "text": "Call November 1, 2026 at 1:30am for 15 minutes",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "dst",
+      "ambiguous_local_time"
+    ],
+    "expected": {
+      "status": "needs_clarification",
+      "events": [],
+      "assumptions": [],
+      "clarifications": [
+        "Do you mean the first 1:30 a.m. (UTC-05:00) or the second (UTC-06:00)?"
+      ]
+    }
+  },
+  {
+    "id": "schedule-030",
+    "text": "Call March 8, 2026 at 2:30am for 30 minutes",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "dst",
+      "nonexistent_local_time"
+    ],
+    "expected": {
+      "status": "needs_clarification",
+      "events": [],
+      "assumptions": [],
+      "clarifications": [
+        "2:30 a.m. does not exist in America/Chicago on this date. What time should be used?"
+      ]
+    }
+  },
+  {
+    "id": "schedule-031",
+    "text": "Team meeting February 29, 2027 at noon",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "invalid_date"
+    ],
+    "expected": {
+      "status": "needs_clarification",
+      "events": [],
+      "assumptions": [],
+      "clarifications": [
+        "2027 is not a leap year. What date did you mean?"
+      ]
+    }
+  },
+  {
+    "id": "schedule-032",
+    "text": "Meeting tomorrow from 3pm to 2pm",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "reversed_range"
+    ],
+    "expected": {
+      "status": "needs_clarification",
+      "events": [],
+      "assumptions": [],
+      "clarifications": [
+        "Does the meeting end the next day, or is one of the times incorrect?"
+      ]
+    }
+  },
+  {
+    "text": "remember to bring food to timmy at 2 tomorrow",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "informal",
+      "tomorrow",
+      "ambiguous_time"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Bring food to Timmy",
+          "start": {
+            "dateTime": "2026-11-07T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-033"
+  },
+  {
+    "text": "pick up groceries at HEB in 2 hours",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "informal",
+      "elapsed_hours"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Pick up groceries",
+          "start": {
+            "dateTime": "2026-11-06T12:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-06T13:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "location": "HEB"
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-034"
+  },
+  {
+    "text": "hey can you remind me to drop the library books off tomorrow morning",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "morning",
+      "informal"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Drop off library books",
+          "start": {
+            "dateTime": "2026-11-07T09:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T10:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": [],
+      "temporalWindow": {
+        "start": "2026-11-07T06:00:00-06:00",
+        "end": "2026-11-07T12:00:00-06:00",
+        "timeZone": "America/Chicago"
+      }
+    },
+    "id": "schedule-035"
+  },
+  {
+    "text": "gotta finish the slides with Maya tomorrow evening",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "evening",
+      "informal"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Finish slides with Maya",
+          "start": {
+            "dateTime": "2026-11-07T21:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T22:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": [],
+      "temporalWindow": {
+        "start": "2026-11-07T18:00:00-06:00",
+        "end": "2026-11-08T00:00:00-06:00",
+        "timeZone": "America/Chicago"
+      }
+    },
+    "id": "schedule-036"
+  },
+  {
+    "text": "wake me for the meteor shower on November 8 at night",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "night",
+      "best_guess"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Meteor shower",
+          "start": {
+            "dateTime": "2026-11-08T03:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-08T04:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [
+        "Use Normit night, 00:00\u201306:00 on November 8, and propose 03:00; ordinary night can mean the following night."
+      ],
+      "clarifications": [],
+      "temporalWindow": {
+        "start": "2026-11-08T00:00:00-06:00",
+        "end": "2026-11-08T06:00:00-06:00",
+        "timeZone": "America/Chicago"
+      }
+    },
+    "id": "schedule-037"
+  },
+  {
+    "text": "lunch with sam tmrw at noon at HEB, just half an hour",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "noon",
+      "abbreviation"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Lunch with Sam",
+          "start": {
+            "dateTime": "2026-11-07T12:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T12:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "location": "HEB"
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-038"
+  },
+  {
+    "text": "put laundry in the dryer in 90 minutes please",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "relative_minutes",
+      "informal"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Put laundry in dryer",
+          "start": {
+            "dateTime": "2026-11-06T11:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-06T12:30:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-039"
+  },
+  {
+    "text": "in an hour and a half go pick up my prescription at CVS",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "relative_minutes",
+      "location"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Pick up prescription",
+          "start": {
+            "dateTime": "2026-11-06T11:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-06T12:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "location": "CVS"
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-040"
+  },
+  {
+    "text": "tmrw 8am coffee with Jo before class, 20 mins",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "abbreviation",
+      "duration"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Coffee with Jo",
+          "start": {
+            "dateTime": "2026-11-07T08:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T08:20:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-041"
+  },
+  {
+    "text": "swing by HEB for snacks the day after tomorrow at 4 in the afternoon",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "relative_days",
+      "afternoon",
+      "location"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Buy snacks",
+          "start": {
+            "dateTime": "2026-11-08T16:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-08T17:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "location": "HEB"
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-042"
+  },
+  {
+    "text": "every other friday starting nov 13 2026, take the recycling out at 8am",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "every_other",
+      "informal"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Take recycling out",
+          "start": {
+            "dateTime": "2026-11-13T08:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-13T09:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=FR"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-043"
+  },
+  {
+    "text": "last day of each month: send rent receipt to Alex at 6pm, start this month",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "last_day",
+      "recurrence"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Send rent receipt to Alex",
+          "start": {
+            "dateTime": "2026-11-30T18:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-30T19:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=MONTHLY;BYMONTHDAY=-1"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-044"
+  },
+  {
+    "text": "quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "recurrence",
+      "informal"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Check in with Alex",
+          "start": {
+            "dateTime": "2026-11-10T10:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-10T10:15:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=TU,TH"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-045"
+  },
+  {
+    "text": "first Saturday in December, help mom move from 9am to noon",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "ordinal_weekday",
+      "month"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Help Mom move",
+          "start": {
+            "dateTime": "2026-12-05T09:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-12-05T12:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-046"
+  },
+  {
+    "text": "three days before Christmas 2026 at 5pm, buy wrapping paper",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "before",
+      "anchored_relative"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Buy wrapping paper",
+          "start": {
+            "dateTime": "2026-12-22T17:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-12-22T18:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-047"
+  },
+  {
+    "text": "two days after Thanksgiving 2026 at 10am, return the folding chairs",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "after",
+      "holiday"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Return folding chairs",
+          "start": {
+            "dateTime": "2026-11-28T10:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-28T11:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [
+        "Thanksgiving means the U.S. holiday, November 26, 2026."
+      ],
+      "clarifications": []
+    },
+    "id": "schedule-048"
+  },
+  {
+    "text": "remind me in 8 hours to check on the bread",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "elapsed_hours",
+      "informal"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Check on bread",
+          "start": {
+            "dateTime": "2026-11-06T18:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-06T19:00:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-049"
+  },
+  {
+    "text": "at midnight tonight, back up the laptop for 30 minutes",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "midnight",
+      "relative_days"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Back up laptop",
+          "start": {
+            "dateTime": "2026-11-07T00:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T00:30:00-06:00",
+            "timeZone": "America/Chicago"
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    },
+    "id": "schedule-050"
+  }
+]

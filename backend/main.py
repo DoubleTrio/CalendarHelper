@@ -2,7 +2,7 @@ from fastapi import Depends, FastAPI, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 
 from context import EventContext, image_context
-from models import TextRequest
+from models import SchedulingResult, TextRequest
 from commands import handle_image, handle_text
 
 # TODO: Add authentication and rate limiting before deployment.
@@ -19,8 +19,8 @@ app.add_middleware(
 )
 
 
-@app.post("/text")
-async def receive_text(request: TextRequest):
+@app.post("/text", response_model=SchedulingResult, response_model_exclude_none=True)
+async def receive_text(request: TextRequest) -> dict:
     return await handle_text(request.text, request)
 
 

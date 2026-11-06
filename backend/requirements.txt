@@ -7,3 +7,5 @@ google-genai
 torch>=2.0
 numpy
 opencv-python
+requests
+python-dotenv

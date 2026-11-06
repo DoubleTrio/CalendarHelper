@@ -44,7 +44,8 @@ extension/
   popup/                 React components, HTML shell, and Tailwind source
   assets/icons/          Extension icons
   build/                 Generated popup bundle, source maps, and CSS (ignored)
-backend/                 FastAPI, Python experiments, and datasets
+backend/                 FastAPI endpoints, scheduling client, and prompts
+backend/experiments/     Test scripts, evaluations, and text/image datasets
 scripts/                 JavaScript build tooling
 ```
 

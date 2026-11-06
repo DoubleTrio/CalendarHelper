@@ -6,9 +6,9 @@ import types
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-import backend.ImageDataset.flyer_dataset_complex_large.generator.content as C
-import backend.ImageDataset.flyer_dataset_complex_large.generator.engine as E
-import backend.ImageDataset.flyer_dataset_complex_large.generator.render as R
+import backend.experiments.ImageDataset.flyer_dataset_complex_large.generator.content as C
+import backend.experiments.ImageDataset.flyer_dataset_complex_large.generator.engine as E
+import backend.experiments.ImageDataset.flyer_dataset_complex_large.generator.render as R
 
 SERIF_B = ["liberation/LiberationSerif-Bold.ttf", "dejavu/DejaVuSerif-Bold.ttf", "crosextra/Caladea-Bold.ttf", "freefont/FreeSerifBold.ttf",
            "dejavu/DejaVuSerifCondensed-Bold.ttf"]

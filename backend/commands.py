@@ -1,11 +1,14 @@
 import io
+import os
 import warnings
 
+import requests
 from fastapi import HTTPException, UploadFile
 from PIL import Image, UnidentifiedImageError
 from starlette.concurrency import run_in_threadpool
 
 from context import EventContext
+from scheduling import DEFAULT_MODEL, schedule
 
 
 MAX_IMAGE_BYTES = 10 * 1024 * 1024
@@ -52,8 +55,15 @@ async def handle_image(image: UploadFile, context: EventContext) -> dict:
         await image.close()
 
 
-# TODO: LLM handles text
-async def handle_text(text: str, context: EventContext):
-    print("[CLIPCAL] Text:", text, flush=True)
-    print("[CLIPCAL] Reference time:", context.referenceTime.isoformat(), flush=True)
-    print("[CLIPCAL] Timezone:", context.timeZone, flush=True)
+async def handle_text(text: str, context: EventContext) -> dict:
+    # requests is synchronous; keep the network call off FastAPI's event loop.
+    try:
+        result = await run_in_threadpool(
+            schedule, text, context, os.environ.get("TAMUS_AI_CHAT_MODEL", DEFAULT_MODEL)
+        )
+        return result["expected"]
+    except requests.Timeout as error:
+        raise HTTPException(504, "Scheduling service timed out") from error
+    except (requests.RequestException, RuntimeError, ValueError, KeyError, IndexError, TypeError) as error:
+        # Do not expose provider response bodies or credentials to the frontend.
+        raise HTTPException(502, "Could not generate a valid schedule") from error

@@ -1,4 +1,4 @@
-"""Run: python -m unittest test_images (from backend/)."""
+"""Run: python -m unittest experiments.test_images (from backend/)."""
 import asyncio
 import contextlib
 import io
@@ -8,7 +8,7 @@ import unittest
 from PIL import Image
 
 from main import app
-from backend.commands import MAX_IMAGE_BYTES
+from commands import MAX_IMAGE_BYTES
 
 
 def image_bytes(format="PNG", size=(12, 8)):
