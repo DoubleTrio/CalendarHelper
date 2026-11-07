@@ -52,8 +52,3 @@ At the top of `Flyer_Classification.py`: `DET_SETTINGS`, `OCR_SETTINGS` and `TAG
 batch size), `DET_SIZE`, and `LOG_INTERVAL`. 
 
 To check the data loaders alone: `python Flyer_DataLoader.py path/to/flyer_dataset`
-
-## Notes
-- Date and time are returned as printed, not converted to a standard format.
-- Recurrence is only reported as the date field's recurrence in the test score. If the title or description implies
-  it (for example "Weekly jam"), `extract` also reports it and says where it was found.
