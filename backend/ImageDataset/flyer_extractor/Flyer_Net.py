@@ -11,7 +11,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from backend.ImageDataset.flyer_extractor.Flyer_DataLoader import GEO_DIM, TAGS
+from Flyer_DataLoader import GEO_DIM, TAGS
 
 
 def conv_bn_relu(in_ch, out_ch, k=3):
