@@ -16,6 +16,7 @@ import re
 import sys
 import time
 
+import numpy as np
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
@@ -287,8 +288,9 @@ class FlyerExtractor:
             m.eval()
 
     @torch.no_grad()
-    def __call__(self, path):
-        img = read_rgb(path)
+    def __call__(self, path_or_image):
+        # a file path, or an RGB uint8 numpy array (height, width, 3) that is already in memory (what the backend passes in)
+        img = path_or_image if isinstance(path_or_image, np.ndarray) else read_rgb(path_or_image)
         H, W = img.shape[:2]
         # step 1: find the text lines
         canvas, s = letterbox(img, self.det_size)

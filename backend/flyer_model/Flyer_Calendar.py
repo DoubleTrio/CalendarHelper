@@ -1,4 +1,5 @@
-# Turns the extracted flyer text into standardized values for calendar event
+# Turns the extracted flyer text ("SAT 14 MAR", "7-10 PM", "Every Friday") into values a calendar file needs
+# (2027-03-14, 19:00, 22:00, an ICS repeat rule). Pure regex/rules, no PyTorch, so it can be tested on its own:
 #
 #   python Flyer_Calendar.py            ==> runs a few examples
 #
@@ -76,7 +77,7 @@ def parse_date(text, ref=None):
         return d_
 
     # ranges:  "mar 27 - 29",  "apr 30 - may 2",  "27-29 mar"
-    m = re.search(_MONTH + r'\.?\s+(\d{1,2})(?:,?\s+(\d{4}))?\s*-\s*(?:' + _MONTH + r'\.?\s+)?(\d{1,2})(?!\s*(?::|[ap]\.?m))(?:,?\s+(\d{4}))?', t)
+    m = re.search(_MONTH + r'\.?\s+(\d{1,2})(?:,?\s+(\d{4}))?\s*-\s*(?:' + _MONTH + r'\.?\s+)?(\d{1,2})(?!\d|\s*(?::|[ap]\.?m))(?:,?\s+(\d{4}))?', t)
     if m:
         m1, d1, y1, m2, d2, y2 = m.groups()
         yr = int(y1 or y2) if (y1 or y2) else None
@@ -163,6 +164,10 @@ def _clean_time_text(text):
     return t
 
 
+def _valid_tok(h, mi, a):
+    return mi <= 59 and ((1 <= h <= 12) if a else (0 <= h <= 23))
+
+
 def parse_time(text):
     """text -> dict(start 'HH:MM'|None, end, doors, all_day, end_next_day, warnings)"""
     out = dict(start=None, end=None, doors=None, all_day=False, end_next_day=False, warnings=[])
@@ -185,9 +190,14 @@ def parse_time(text):
     if rng:
         h1, m1, a1 = int(rng.group(1)), int(rng.group(2) or 0), rng.group(3)
         end_tok = (int(rng.group(4)), int(rng.group(5) or 0), rng.group(6)) if rng.group(4) is not None else None
-        toks = ((h1, m1, a1), end_tok)
-    elif single:
-        toks = ((int(single.group(1)), int(single.group(2) or 0), single.group(3)), None)
+        if _valid_tok(h1, m1, a1) and (end_tok is None or _valid_tok(*end_tok)):
+            toks = ((h1, m1, a1), end_tok)
+    if toks is None:
+        for single in re.finditer(r'(?<![\d:/.])' + _TOK + r'(?![\d:/])', t):           # first number that can really be a time
+            tok = (int(single.group(1)), int(single.group(2) or 0), single.group(3))
+            if _valid_tok(*tok):
+                toks = (tok, None)
+                break
     if toks is None and '_doors' in out:
         toks = (out['_doors'], None)
         out['warnings'].append('only a door time was found: used it as the start')
@@ -337,6 +347,7 @@ def normalize_calendar(date_text, time_text, recurrence=None, ref=None):
     tm = parse_time(time_text) if time_text else parse_time('')
     if not tm['start'] and not tm['all_day'] and date_text:     # the time sometimes sits in the date line ("THURSDAY, OCT 8TH - 7 P.M.")
         rest = re.sub(_WEEKDAY, ' ', low)
+        rest = re.sub(_MONTH + r'\.?\s+\d{1,2}(?:st|nd|rd|th)?\s*-\s*(?:' + _MONTH + r'\.?\s+)?\d{1,2}(?:st|nd|rd|th)?(?!\d|\s*(?::|[ap]\.?m))(?:,?\s+\d{4})?|\d{1,2}\s*-\s*\d{1,2}\s+' + _MONTH + r'\.?(?:,?\s+\d{4})?', ' ', rest)
         rest = re.sub(_MONTH + r'\.?\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s+\d{4})?|\d{1,2}(?:st|nd|rd|th)?\s+(?:of\s+)?' + _MONTH + r'\.?(?:,?\s+\d{4})?|\d{1,4}[/.\-]\d{1,2}(?:[/.\-]\d{2,4})?', ' ', rest)
         tm = parse_time(rest)
     cal['warnings'] += tm['warnings']
@@ -435,4 +446,3 @@ if __name__ == '__main__':
                        ('Sat-Mon, Mar 27-29', '11 AM', None), ('Friday 24 December', '9:00 - END', None), ('SAT 14 MAR', '11:30 PM', None), ('SAT 14 MAR', '', None)]:
         c = normalize_calendar(d_, t_, r_, ref)
         print(repr(d_), repr(t_), '->', {k: v for k, v in c.items() if k not in ('multi_day', 'warnings') and v not in (None, False)}, c['warnings'])
-
