@@ -9,6 +9,34 @@ const MAX_IMAGE_BYTES = 10 * 1024 * 1024;
  * @property {"PNG" | "JPEG" | "WEBP"} format
  * @property {number} width
  * @property {number} height
+ * @property {FlyerEvent} [event] 
+ */
+
+/**
+ * The calendar-ready part of a flyer event (dates/times are the user's local time, 24-hour).
+ * @typedef {Object} FlyerCalendar
+ * @property {string|null} start_date "YYYY-MM-DD", null if no date could be read
+ * @property {string|null} end_date   "YYYY-MM-DD" where the FIRST block ends (all-day spans: the last day)
+ * @property {string|null} last_date  "YYYY-MM-DD" last day of a multi-day event, otherwise the same as start_date
+ * @property {string|null} start_time "HH:MM", null for all-day events
+ * @property {string|null} end_time   "HH:MM"
+ * @property {boolean} end_time_guessed true if the flyer had no end time (the server assumes 1 hour)
+ * @property {boolean} all_day
+ * @property {boolean} multi_day
+ * @property {string|null} rrule      iCalendar repeat rule without the "RRULE:" prefix, e.g. "FREQ=WEEKLY;BYDAY=TH"
+ * @property {string[]} warnings      guesses the server made; show them to the user
+ */
+
+/**
+ * @typedef {Object} FlyerEvent
+ * @property {string} title
+ * @property {string} date        date text exactly as printed on the flyer
+ * @property {string} time        time text exactly as printed on the flyer
+ * @property {string} location
+ * @property {string} description  empty string if the flyer has none
+ * @property {{is_recurring: boolean, frequency: string|null, weekday: string|null, evidence: string|null, source: string|null}} recurrence
+ * @property {FlyerCalendar} calendar
+ * @property {string} timeZone    IANA time zone the times belong to
  */
 
 /** @returns {{referenceTime: string, timeZone: string}} */
