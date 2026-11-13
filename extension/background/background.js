@@ -102,57 +102,88 @@ function buildTestingEvent(now = new Date(), hour = 14, title = "Testing Calenda
     };
 }
 
+// Recheck the session for every event: parsing can outlive the original token.
+async function insertCalendarEvent(event) {
+    const session = await getSession();
+    if (!session) throw new Error("Please connect Google Calendar again.");
+    const response = await createGoogleCalendarEvent(session.accessToken, event);
+    if (response.status === 401) {
+        await browser.storage.session.remove("calendarSession");
+        await browser.storage.local.set({
+            authStatus: { pending: false, message: "Google session expired. Please reconnect." }
+        });
+        throw new Error("Google session expired. Please reconnect.");
+    }
+}
+
+async function createEventsFromText(text) {
+    if (!await getSession()) throw new Error("Please connect Google Calendar first.");
+    const schedule = await postTextToBackend(text);
+    if (schedule?.status === "needs_clarification") {
+        throw new Error(schedule.clarifications?.join(" ") || "Please provide more scheduling details.");
+    }
+    if (schedule?.status !== "ready" || !Array.isArray(schedule.events) || !schedule.events.length) {
+        throw new Error("The backend did not return any calendar events.");
+    }
+    // Validate the full batch before sending any event to Google.
+    const events = schedule.events.map(event => {
+        if (!event?.summary || !event.start || !event.end ||
+            !(event.start.dateTime || event.start.date) || !(event.end.dateTime || event.end.date)) {
+            throw new Error("The backend returned an incomplete calendar event.");
+        }
+        const { summary, start, end, description, location, recurrence } = event;
+        return { summary, start, end, ...(description ? { description } : {}),
+            ...(location ? { location } : {}), ...(recurrence ? { recurrence } : {}) };
+    });
+    let added = 0;
+    try {
+        for (const event of events) {
+            await insertCalendarEvent(event);
+            added++;
+        }
+    } catch (error) {
+        // Never retry the batch automatically: earlier events may already exist.
+        throw new Error(`${added} of ${events.length} events added. ${error.message}`);
+    }
+    return events.length === 1
+        ? `Added “${events[0].summary}” to Google Calendar.`
+        : `Added ${events.length} events to Google Calendar.`;
+}
+
 async function sendTypedText(text) {
     let result;
+    await browser.storage.local.set({ textStatus: { pending: true, message: "Creating calendar events..." } });
     try {
-        await postTextToBackend(text);
-        result = { ok: true, message: "Text sent to backend!" };
+        result = { ok: true, pending: false, message: await createEventsFromText(text) };
     } catch (error) {
-        result = { ok: false, message: error.message };
+        result = { ok: false, pending: false, message: error.message };
     }
-    // Keep the result if the popup closes. Never persist the typed text here.
     await browser.storage.local.set({ textStatus: result });
     return result;
 }
 
-// With selectionText, first send the highlighted text to the local backend.
-/** @param {string | undefined} [selectionText] */
-async function addTestingEvent(selectionText) {
+async function addSelectedText(text) {
+    await browser.storage.local.set({ eventStatus: { pending: true, message: "Creating calendar events..." } });
     try {
-        const session = await getSession();
-        if (!session) throw new Error("Please connect Google Calendar again.");
-        await browser.storage.local.set({
-            eventStatus: { pending: true, message: "Adding testing event..." }
-        });
-        if (selectionText !== undefined) {
-            await postTextToBackend(selectionText);
-            console.log("[Calendar background] Backend got text!).");
-        }
-        // Popup keeps its existing 2 p.m. test; the context menu uses noon.
-        const event = selectionText === undefined
-            ? buildTestingEvent()
-            : buildTestingEvent(new Date(), 12, "Test Event");
-        // Recheck after the backend request in case the session expired while waiting.
-        if (!await getSession()) throw new Error("Please reconnect Google Calendar.");
-        console.log("[Calendar background] Creating event:", event.summary);
-        const response = await createGoogleCalendarEvent(session.accessToken, event);
-        if (response.status === 401) {
-            await browser.storage.session.remove("calendarSession");
-            await browser.storage.local.set({
-                authStatus: { pending: false, message: "Google session expired. Please reconnect." }
-            });
-            throw new Error("Google session expired. Please reconnect.");
-        }
+        const message = await createEventsFromText(text);
+        await browser.storage.local.set({ eventStatus: { pending: false, message } });
+    } catch (error) {
+        await browser.storage.local.set({ eventStatus: { pending: false, message: `Could not add event: ${error.message}` } });
+    }
+}
+
+// Keep the explicit testing button separate from text scheduling.
+async function addTestingEvent() {
+    try {
+        await browser.storage.local.set({ eventStatus: { pending: true, message: "Adding testing event..." } });
+        const event = buildTestingEvent();
+        await insertCalendarEvent(event);
         const when = new Date(event.start.dateTime).toLocaleString();
         await browser.storage.local.set({
             eventStatus: { pending: false, message: `Added “${event.summary}” for ${when} (one hour).` }
         });
-        console.log("[Calendar background] Testing event created.");
     } catch (error) {
-        console.log("[Calendar background] Could not create the testing event.");
-        await browser.storage.local.set({
-            eventStatus: { pending: false, message: `Could not add event: ${error.message}` }
-        });
+        await browser.storage.local.set({ eventStatus: { pending: false, message: `Could not add event: ${error.message}` } });
     }
 }
 
@@ -163,7 +194,7 @@ browser.runtime.onMessage.addListener(
     message => {
         console.log("[Background] Message type:", message.type);
         if (message.type === MESSAGE_TYPES.SEND_TEXT) {
-            if (activeText) return Promise.resolve({ ok: false, message: "A text request is already running." });
+            if (activeText || activeEvent || activeAuth) return Promise.resolve({ ok: false, message: "A calendar request is already running." });
             activeText = sendTypedText(message.text).finally(() => { activeText = null; });
             return activeText;
         }
@@ -172,16 +203,16 @@ browser.runtime.onMessage.addListener(
                 connected: !!session,
                 expiresAt: session?.expiresAt || 0,
                 authPending: !!activeAuth,
-                eventPending: !!activeEvent
+                eventPending: !!activeEvent || !!activeText
             }));
         }
         if (message.type === MESSAGE_TYPES.CONNECT_GOOGLE) {
-            if (activeEvent) return activeEvent;
+            if (activeEvent || activeText) return activeEvent || activeText;
             if (!activeAuth) activeAuth = connectGoogle().finally(() => { activeAuth = null; });
             return activeAuth;
         }
         if (message.type === MESSAGE_TYPES.ADD_TESTING_EVENT) {
-            if (activeAuth) return activeAuth;
+            if (activeAuth || activeText) return activeAuth || activeText;
             if (!activeEvent) activeEvent = addTestingEvent().finally(() => { activeEvent = null; });
             return activeEvent;
         }
@@ -211,7 +242,7 @@ browser.menus.onShown.addListener(async () => {
         const connected = !!await getSession();
         await browser.menus.update(SELECTION_MENU_ID, {
             visible: connected,
-            enabled: connected && !activeAuth && !activeEvent
+            enabled: connected && !activeAuth && !activeEvent && !activeText
         });
         await browser.menus.refresh();
     } catch (error) {
@@ -220,7 +251,7 @@ browser.menus.onShown.addListener(async () => {
 });
 
 browser.menus.onClicked.addListener(info => {
-    if (info.menuItemId !== SELECTION_MENU_ID || activeAuth || activeEvent) return;
-    activeEvent = addTestingEvent(info.selectionText || "").finally(() => { activeEvent = null; });
+    if (info.menuItemId !== SELECTION_MENU_ID || activeAuth || activeEvent || activeText) return;
+    activeEvent = addSelectedText(info.selectionText || "").finally(() => { activeEvent = null; });
     return activeEvent;
 });

@@ -3,8 +3,11 @@ const GOOGLE_CALENDAR_EVENTS_URL = "https://www.googleapis.com/calendar/v3/calen
 /**
  * @typedef {Object} CalendarEventInput
  * @property {string} summary
- * @property {{dateTime: string}} start
- * @property {{dateTime: string}} end
+ * @property {{dateTime?: string, date?: string, timeZone?: string}} start
+ * @property {{dateTime?: string, date?: string, timeZone?: string}} end
+ * @property {string} [location]
+ * @property {string} [description]
+ * @property {string[]} [recurrence]
  */
 
 // 'primary' selects the calendar belonging to the account represented by the token.

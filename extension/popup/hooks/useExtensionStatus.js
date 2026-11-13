@@ -8,7 +8,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
  * @property {DisplayStatus | null} [authStatus]
  * @property {DisplayStatus | null} [eventStatus]
  * @property {DisplayStatus | null} [imageStatus]
- * @property {{ok: boolean, message: string} | null} [textStatus]
+ * @property {{ok?: boolean, pending?: boolean, message: string} | null} [textStatus]
  * @property {{connected: boolean, expiresAt: number, authPending: boolean, eventPending: boolean}} connection
  * @property {{pending: boolean}} imageState
  */
