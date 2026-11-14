@@ -28,7 +28,8 @@ from Flyer_Calendar import build_ics, normalize_calendar      # date/time -> cal
 from Flyer_Net import LineDetector, LineRecognizer, LineTagger
 
 # SETTINGS
-DATA_PATH = 'flyer_dataset'
+# DATA_PATH = 'flyer_dataset'
+DATA_PATH = 'C:\\Users\\katie\\Desktop\\VIZA_669\\CalendarHelper\\backend\\ImageDataset\\flyer_dataset_complex_large'
 RESULTS_DIR = 'results'
 DET_SIZE = 768                       # flyers are shrunk to fit a 768x768 square for the detector
 DET_SETTINGS = dict(epochs=50, lr=2e-3, batch=8)
