@@ -25,7 +25,16 @@
           },
           "recurrence": [
             "RRULE:FREQ=WEEKLY;BYDAY=TU"
-          ]
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -54,6 +63,15 @@
           "end": {
             "dateTime": "2026-11-07T12:30:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -83,6 +101,15 @@
           "end": {
             "dateTime": "2026-11-06T20:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -113,6 +140,15 @@
           "end": {
             "dateTime": "2026-11-07T05:30:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -142,6 +178,15 @@
           "end": {
             "dateTime": "2026-11-06T16:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -171,6 +216,15 @@
           "end": {
             "dateTime": "2026-11-06T09:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -200,6 +254,15 @@
           "end": {
             "dateTime": "2026-11-08T11:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -229,6 +292,15 @@
           "end": {
             "dateTime": "2026-11-20T10:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -258,6 +330,15 @@
           "end": {
             "dateTime": "2026-11-09T15:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -289,7 +370,16 @@
             "dateTime": "2026-11-20T15:00:00-06:00",
             "timeZone": "America/Chicago"
           },
-          "location": "Library Room 4"
+          "location": "Library Room 4",
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -319,6 +409,15 @@
           "end": {
             "dateTime": "2027-01-01T01:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -347,6 +446,15 @@
           },
           "end": {
             "date": "2026-11-08"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -375,6 +483,15 @@
           },
           "end": {
             "date": "2026-11-15"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -408,7 +525,16 @@
           },
           "recurrence": [
             "RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR"
-          ]
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -442,7 +568,16 @@
           },
           "recurrence": [
             "RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=TU;COUNT=4"
-          ]
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -475,7 +610,16 @@
           },
           "recurrence": [
             "RRULE:FREQ=MONTHLY;BYDAY=1MO"
-          ]
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -508,7 +652,16 @@
           },
           "recurrence": [
             "RRULE:FREQ=MONTHLY;BYDAY=-1FR"
-          ]
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -541,7 +694,16 @@
           },
           "recurrence": [
             "RRULE:FREQ=DAILY;COUNT=3"
-          ]
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -574,7 +736,16 @@
           },
           "recurrence": [
             "RRULE:FREQ=WEEKLY;BYDAY=TU,TH;UNTIL=20261119T200000Z"
-          ]
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -604,6 +775,15 @@
           "end": {
             "dateTime": "2026-11-07T10:00:00+09:00",
             "timeZone": "Asia/Tokyo"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -634,6 +814,15 @@
           "end": {
             "dateTime": "2026-11-06T10:00:00-08:00",
             "timeZone": "America/Los_Angeles"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -664,6 +853,15 @@
           "end": {
             "dateTime": "2026-03-08T11:00:00-05:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -694,6 +892,15 @@
           "end": {
             "dateTime": "2026-03-08T12:00:00-05:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -725,6 +932,15 @@
           "end": {
             "dateTime": "2026-11-01T06:30:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -754,6 +970,15 @@
           "end": {
             "dateTime": "2028-02-29T13:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -784,6 +1009,15 @@
           "end": {
             "dateTime": "2026-11-07T16:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -819,6 +1053,15 @@
           "end": {
             "dateTime": "2026-11-10T15:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -946,6 +1189,15 @@
           "end": {
             "dateTime": "2026-11-07T15:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -977,7 +1229,16 @@
             "dateTime": "2026-11-06T13:00:00-06:00",
             "timeZone": "America/Chicago"
           },
-          "location": "HEB"
+          "location": "HEB",
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -1007,6 +1268,15 @@
           "end": {
             "dateTime": "2026-11-07T10:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -1042,6 +1312,15 @@
           "end": {
             "dateTime": "2026-11-07T22:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -1071,22 +1350,29 @@
         {
           "summary": "Meteor shower",
           "start": {
-            "dateTime": "2026-11-08T03:00:00-06:00",
+            "dateTime": "2026-11-08T21:00:00-06:00",
             "timeZone": "America/Chicago"
           },
           "end": {
-            "dateTime": "2026-11-08T04:00:00-06:00",
+            "dateTime": "2026-11-08T22:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
-      "assumptions": [
-        "Use Normit night, 00:00\u201306:00 on November 8, and propose 03:00; ordinary night can mean the following night."
-      ],
+      "assumptions": [],
       "clarifications": [],
       "temporalWindow": {
-        "start": "2026-11-08T00:00:00-06:00",
-        "end": "2026-11-08T06:00:00-06:00",
+        "start": "2026-11-08T20:00:00-06:00",
+        "end": "2026-11-09T00:00:00-06:00",
         "timeZone": "America/Chicago"
       }
     },
@@ -1115,7 +1401,16 @@
             "dateTime": "2026-11-07T12:30:00-06:00",
             "timeZone": "America/Chicago"
           },
-          "location": "HEB"
+          "location": "HEB",
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -1145,6 +1440,15 @@
           "end": {
             "dateTime": "2026-11-06T12:30:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -1176,7 +1480,16 @@
             "dateTime": "2026-11-06T12:30:00-06:00",
             "timeZone": "America/Chicago"
           },
-          "location": "CVS"
+          "location": "CVS",
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -1206,6 +1519,15 @@
           "end": {
             "dateTime": "2026-11-07T08:20:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -1238,7 +1560,16 @@
             "dateTime": "2026-11-08T17:00:00-06:00",
             "timeZone": "America/Chicago"
           },
-          "location": "HEB"
+          "location": "HEB",
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -1271,7 +1602,16 @@
           },
           "recurrence": [
             "RRULE:FREQ=WEEKLY;INTERVAL=2;BYDAY=FR"
-          ]
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -1304,7 +1644,16 @@
           },
           "recurrence": [
             "RRULE:FREQ=MONTHLY;BYMONTHDAY=-1"
-          ]
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -1337,7 +1686,16 @@
           },
           "recurrence": [
             "RRULE:FREQ=WEEKLY;BYDAY=TU,TH"
-          ]
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
         }
       ],
       "assumptions": [],
@@ -1367,6 +1725,15 @@
           "end": {
             "dateTime": "2026-12-05T12:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -1397,6 +1764,15 @@
           "end": {
             "dateTime": "2026-12-22T18:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -1427,6 +1803,15 @@
           "end": {
             "dateTime": "2026-11-28T11:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -1459,6 +1844,15 @@
           "end": {
             "dateTime": "2026-11-06T19:00:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -1489,6 +1883,15 @@
           "end": {
             "dateTime": "2026-11-07T00:30:00-06:00",
             "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
           }
         }
       ],
@@ -1496,5 +1899,501 @@
       "clarifications": []
     },
     "id": "schedule-050"
+  },
+  {
+    "id": "schedule-051",
+    "text": "Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "explicit_reminders"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Dentist",
+          "start": {
+            "dateTime": "2026-11-07T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-052",
+    "text": "Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "explicit_reminders"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Dentist",
+          "start": {
+            "dateTime": "2026-11-07T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 120
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-053",
+    "text": "Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "explicit_reminders"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Dentist",
+          "start": {
+            "dateTime": "2026-11-07T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-07T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "email",
+                "minutes": 1440
+              },
+              {
+                "method": "popup",
+                "minutes": 10
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-054",
+    "text": "Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",
+    "context": {
+      "referenceTime": "2026-11-16T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "multiple_events",
+      "explicit_reminders"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Dentist",
+          "start": {
+            "dateTime": "2026-11-17T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-17T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 60
+              }
+            ]
+          }
+        },
+        {
+          "summary": "Dinner",
+          "start": {
+            "dateTime": "2026-11-17T19:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-17T20:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-055",
+    "text": "Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",
+    "context": {
+      "referenceTime": "2026-11-16T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "multiple_events",
+      "shared_date",
+      "different_durations"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Coffee with Jo",
+          "start": {
+            "dateTime": "2026-11-17T09:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-17T09:20:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        },
+        {
+          "summary": "Lunch",
+          "start": {
+            "dateTime": "2026-11-17T12:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-17T12:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        },
+        {
+          "summary": "Dinner",
+          "start": {
+            "dateTime": "2026-11-17T19:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-17T20:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-056",
+    "text": "Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.",
+    "context": {
+      "referenceTime": "2026-11-16T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "multiple_events",
+      "elapsed_hours",
+      "different_dates",
+      "explicit_reminders"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Pick up groceries",
+          "start": {
+            "dateTime": "2026-11-16T12:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-16T12:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        },
+        {
+          "summary": "Call Mom",
+          "start": {
+            "dateTime": "2026-11-17T18:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-17T18:20:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 10
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-057",
+    "text": "Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",
+    "context": {
+      "referenceTime": "2026-11-16T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "multiple_events",
+      "all_day",
+      "different_dates"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Workshop",
+          "start": {
+            "dateTime": "2026-11-20T13:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-20T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        },
+        {
+          "summary": "Day off",
+          "start": {
+            "date": "2026-11-21"
+          },
+          "end": {
+            "date": "2026-11-22"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-058",
+    "text": "Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",
+    "context": {
+      "referenceTime": "2026-11-16T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "multiple_events",
+      "recurrence",
+      "one_off",
+      "explicit_reminders"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Standup",
+          "start": {
+            "dateTime": "2026-11-17T09:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-17T09:15:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 10
+              }
+            ]
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=TU"
+          ]
+        },
+        {
+          "summary": "Lunch with Maya",
+          "start": {
+            "dateTime": "2026-11-18T12:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-18T13:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-059",
+    "text": "Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",
+    "context": {
+      "referenceTime": "2026-11-16T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "multiple_events",
+      "explicit_reminders",
+      "no_notifications",
+      "email"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Dentist",
+          "start": {
+            "dateTime": "2026-11-17T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-17T14:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": []
+          }
+        },
+        {
+          "summary": "Dinner",
+          "start": {
+            "dateTime": "2026-11-17T19:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-17T20:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "email",
+                "minutes": 1440
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
   }
 ]

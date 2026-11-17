@@ -8,6 +8,7 @@ const GOOGLE_CALENDAR_EVENTS_URL = "https://www.googleapis.com/calendar/v3/calen
  * @property {string} [location]
  * @property {string} [description]
  * @property {string[]} [recurrence]
+ * @property {{useDefault: false, overrides: {method: "popup" | "email", minutes: number}[]}} [reminders]
  */
 
 // 'primary' selects the calendar belonging to the account represented by the token.

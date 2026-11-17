@@ -17,6 +17,31 @@ these keys (no Markdown):
 }
 For all-day events replace dateTime/timeZone with date (YYYY-MM-DD).
 Optional event keys: location, description, recurrence (array of RRULE strings).
+Every event MUST include a reminders object. Never return useDefault: true.
+Use these notification rules in order:
+1. Explicit "no notifications" / "no reminders":
+   "reminders": {"useDefault": false, "overrides": []}
+2. Explicit notification lead time before the event: convert it to whole minutes.
+   "Notify me 2 hours before" -> popup, minutes 120.
+   "Email me a day before" -> email, minutes 1440.
+   Explicit settings REPLACE the 30-minute default; do not add an extra reminder.
+3. Only an explicit "notify me at the start" / "when it starts" requests minutes 0.
+4. Otherwise always return exactly:
+   "reminders": {"useDefault": false, "overrides": [{"method": "popup", "minutes": 30}]}
+
+EVENT TIME IS SEPARATE FROM NOTIFICATION LEAD TIME:
+"Remind me IN 8 HOURS to check on the bread" schedules the event 8 elapsed hours
+from referenceTime. It does NOT request a zero-minute notification. Its reminder
+is the default popup 30 minutes BEFORE that start, unless a separate lead time is
+specified. The words "remind me" alone do not override the default.
+"Check in in 24 hours for an hour" likewise uses a 30-minute popup, never
+{"useDefault": true}. "Dentist tomorrow at 2pm, notify me 10 minutes before"
+keeps the event at 2pm and uses minutes 10, not 30 or 0.
+Do not reinterpret an event duration ("for 30 minutes") as reminder timing.
+Use popup unless the user explicitly requests email. Support up to 5 overrides,
+with integer minutes from 0 to 40320. Ask for clarification if an explicit timing
+cannot be represented; do not silently clamp it. Apply explicit reminder settings
+only to the intended event; other events get the 30-minute default.
 Include expected.temporalWindow whenever a broad time-of-day phrase (morning,
 afternoon, evening, night) supplies the time without an explicit clock time:
 {start: ISO datetime, end: ISO datetime, timeZone: IANA zone}.
@@ -25,6 +50,74 @@ omit it just because a default clock time was chosen. If an explicit clock time
 is supplied (such as 4 in the afternoon), no broad temporalWindow is needed.
 Do not return placeholder fields, nulls, IDs, Google-generated metadata, or email
 addresses inferred from names. Multiple requested events may produce multiple events.
+
+
+MULTIPLE-EVENT EXAMPLE
+Keep separate activities as separate events, in the order they appear in the
+request. Here "tomorrow" also applies to dinner. Each event gets the default
+one-hour duration; the dentist's explicit reminder does not apply to dinner.
+Input:
+{
+  "text": "Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",
+  "context": {
+    "referenceTime": "2026-11-16T16:00:00Z",
+    "timeZone": "America/Chicago"
+  }
+}
+Output:
+{
+  "tags": [
+    "multiple_events",
+    "explicit_reminders"
+  ],
+  "expected": {
+    "status": "ready",
+    "events": [
+      {
+        "summary": "Dentist",
+        "start": {
+          "dateTime": "2026-11-17T14:00:00-06:00",
+          "timeZone": "America/Chicago"
+        },
+        "end": {
+          "dateTime": "2026-11-17T15:00:00-06:00",
+          "timeZone": "America/Chicago"
+        },
+        "reminders": {
+          "useDefault": false,
+          "overrides": [
+            {
+              "method": "popup",
+              "minutes": 60
+            }
+          ]
+        }
+      },
+      {
+        "summary": "Dinner",
+        "start": {
+          "dateTime": "2026-11-17T19:00:00-06:00",
+          "timeZone": "America/Chicago"
+        },
+        "end": {
+          "dateTime": "2026-11-17T20:00:00-06:00",
+          "timeZone": "America/Chicago"
+        },
+        "reminders": {
+          "useDefault": false,
+          "overrides": [
+            {
+              "method": "popup",
+              "minutes": 30
+            }
+          ]
+        }
+      }
+    ],
+    "assumptions": [],
+    "clarifications": []
+  }
+}
 
 TEMPORAL INPUT CONTRACT
 The extension supplies:
@@ -97,7 +190,7 @@ including for ready results and when no-clarifications mode is enabled.
 Before returning, check these keys, timezone conversions, and recurrence format.
 Do not execute generated code.
 Built-in defaults: missing duration is 60 elapsed minutes. Morning defaults to
-09:00, afternoon to 15:00, evening to 21:00, and meteorological night to 03:00.
+09:00, afternoon to 15:00, evening to 21:00, and everyday "at night" to 21:00 on the named date.
 Infer missing AM/PM from activity context (e.g. food delivery or team meeting at
 2 means 14:00), not from whether a candidate time has passed. These defaults
 produce status ready and do not need assumptions. Keep optional assumptions only
@@ -114,7 +207,7 @@ Each record has:
 - `tags`: coverage categories for selecting test cases.
 - `expected`: `status`, `events`, optional nonstandard `assumptions`, and clarification questions.
 
-`ready` examples contain minimal Google event bodies: `summary`, `start`, `end`, optional `location`, and optional `recurrence`. All-day events use `date`; timed events use `dateTime` with an offset and `timeZone`. The recurrence describes the series, while start/end describe its first occurrence. Do not include Google-generated IDs or metadata in extraction targets.
+`ready` examples contain minimal Google event bodies: `summary`, `start`, `end`, optional `location`, `recurrence`, and explicit `reminders`. All-day events use `date`; timed events use `dateTime` with an offset and `timeZone`. The recurrence describes the series, while start/end describe its first occurrence. Do not include Google-generated IDs or metadata in extraction targets.
 
 ## Interpretation policy
 
@@ -126,10 +219,10 @@ These are dataset conventions, not universal interpretations of natural language
 - Missing durations default to 60 elapsed minutes. This is a built-in scheduling policy; no separate assumption or review status is required.
 - A recurrence without an explicit start begins at its next future occurrence; without an explicit end it continues indefinitely. Explicit recurrence start dates anchor the series, including every-other-week rules. Weekly wall-clock times remain local across DST.
 - Event ends are exclusive. An all-day event covering November 12–14 ends on November 15. Recurrence UNTIL is inclusive and uses UTC for timed events in this dataset.
-- Broad time-of-day expressions preserve a separate `expected.temporalWindow` with exclusive end. Normit defines morning as 06:00–12:00, afternoon as 12:00–18:00, evening as 18:00–00:00, and night as 00:00–06:00. Our scheduling policy proposes the midpoint: 09:00, 15:00, 21:00, or 03:00 respectively. These midpoint choices are our defaults, not Normit predictions. Noon schedules at 12:00; Normit's one-minute noon interval does not set the event duration.
+- Broad time-of-day expressions preserve a separate `expected.temporalWindow` with exclusive end. Morning uses 06:00–12:00 (default 09:00), afternoon 12:00–18:00 (default 15:00), evening 18:00–00:00 (default 21:00), and everyday “at night” 20:00–00:00 (default 21:00). Night is anchored to the named date and ends at midnight on the following date. These are application defaults inspired by Normit, not a requirement to use its meteorological definition. Noon schedules at 12:00.
 - Best guesses use `status: ready` under application defaults. Missing AM/PM uses activity context: daytime meetings and food deliveries at 2 default to 14:00. Never select PM solely because AM has passed. Routine defaults need no assumption entry; optional assumptions describe unusual interpretations. The answer key represents application policy, not a uniquely implied reading.
 - `temporalWindow` is extraction metadata outside the Google event body. The event occupies its default or stated duration, not the entire broad window. For a recurring event, the window would describe only its first occurrence.
-- “Night” in everyday language can differ from Normit's meteorological definition. The night example records that unusual interpretation in assumptions; it is not a universal reading of the phrase.
+- “November 8 at night” means November 8 at 21:00, not November 8 at 03:00. Explicit clock times such as “November 8 at 2 a.m.” override the broad defaults; do not shift them to the evening.
 - Ambiguous numeric dates, invalid dates, reversed ranges, nonexistent local times, and duplicated DST times still use `needs_clarification` with no event to submit. A safe unique instant cannot be determined for those examples.
 - Titles are concise human-authored labels. Evaluate temporal fields separately from harmless title paraphrases. Clarification wording can vary; evaluate whether the missing information was requested rather than exact string equality.
 
@@ -137,7 +230,7 @@ When `--no-clarifications` is enabled, the prompt requests best guesses with `re
 
 ## Natural language coverage
 
-Examples include polite requests, reminders, abbreviations such as “tmrw”, errands with locations, relative minutes/hours, anchored phrases such as “three days before Christmas”, first/last calendar occurrences, and multi-weekday or every-other-week recurrences. A reminder request here becomes a calendar event; it does not imply a notification configuration. People mentioned in text remain in the title, without fabricated attendee emails.
+Examples include polite requests, reminders, abbreviations such as “tmrw”, errands with locations, relative minutes/hours, anchored phrases such as “three days before Christmas”, first/last calendar occurrences, and multi-weekday or every-other-week recurrences. A reminder request becomes a calendar event; use a 30-minute popup by default, replacing it with explicit timing or an explicit request for no notifications. People mentioned in text remain in the title, without fabricated attendee emails.
 
 Read the JSON in Python:
 
@@ -198,10 +291,13 @@ FINAL POLICY CHECK (normal mode; only explicit no-clarifications mode overrides)
 - Chicago's 2026 spring DST change is March 8: at 02:00 the clock jumps to 03:00.
   March 8 at 10:00 is -05:00, not -06:00. For a local 10:00 tomorrow request,
   preserve 10:00 even if the reference day was -06:00; 24 elapsed hours differs.
-- Use the documented meteorological meanings exactly: night on date D is D
-  00:00–06:00 and defaults to D 03:00, not the evening of D nor the following day.
-  Keep that temporalWindow even if everyday usage could mean something else.
+- For everyday “at night” on date D, use D 20:00 through midnight beginning
+  D+1, with a default event start of D 21:00. Preserve this temporalWindow.
+  Do not substitute Normit meteorological night or move the event to D 03:00.
 - For timed recurrence through an inclusive end date, canonicalize UNTIL to the
   START instant of the last included occurrence, converted to UTC. Do not use its
   end instant or end-of-day. In Chicago, 14:00 in November is 20:00Z.
-
+- Final notification check: every event has reminders.useDefault = false.
+  If no explicit lead time, explicit at-start notification, or explicit opt-out
+  was requested, overrides MUST be [{"method":"popup","minutes":30}].
+  An "in N hours" event start does not change this default.

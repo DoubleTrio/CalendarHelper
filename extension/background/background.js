@@ -125,15 +125,17 @@ async function createEventsFromText(text) {
     if (schedule?.status !== "ready" || !Array.isArray(schedule.events) || !schedule.events.length) {
         throw new Error("The backend did not return any calendar events.");
     }
-    // Validate the full batch before sending any event to Google.
+
+    // Multiple events from one text prompt is possible!
     const events = schedule.events.map(event => {
         if (!event?.summary || !event.start || !event.end ||
             !(event.start.dateTime || event.start.date) || !(event.end.dateTime || event.end.date)) {
             throw new Error("The backend returned an incomplete calendar event.");
         }
-        const { summary, start, end, description, location, recurrence } = event;
+        const { summary, start, end, description, location, recurrence, reminders } = event;
         return { summary, start, end, ...(description ? { description } : {}),
-            ...(location ? { location } : {}), ...(recurrence ? { recurrence } : {}) };
+            ...(location ? { location } : {}), ...(recurrence ? { recurrence } : {}),
+            ...(reminders ? { reminders } : {}) };
     });
     let added = 0;
     try {

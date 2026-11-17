@@ -46,7 +46,7 @@ def compare_results(actual: dict, expected: dict, *, compare_titles: bool = Fals
     wanted_events = expected.get("events", [])
     check("events.length", len(got_events), len(wanted_events))
     for index, (got, wanted) in enumerate(zip(got_events, wanted_events)):
-        fields = ["start", "end", "location"]
+        fields = ["start", "end", "location", "reminders"]
         if compare_titles:
             fields.append("summary")
         for field in fields:

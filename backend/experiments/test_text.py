@@ -68,3 +68,40 @@ class TextSchedulingTests(unittest.TestCase):
         with patch("scheduling.send_request") as provider:
             self.assertEqual(self.client.post("/text", json=data).status_code, 422)
             provider.assert_not_called()
+
+    def test_explicit_reminders_survive_endpoint_validation(self):
+        for row in self.rows:
+            if "explicit_reminders" not in row.get("tags", []):
+                continue
+            with self.subTest(row=row["id"]), patch("scheduling.send_request", return_value=self.completion(row["expected"])):
+                response = self.client.post("/text", json={"text": row["text"], **row["context"]})
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.json()["events"][0]["reminders"], row["expected"]["events"][0]["reminders"])
+
+    def test_reminder_limits_reject_invalid_model_output(self):
+        from models import EventReminders
+        from pydantic import ValidationError
+        for minutes in (-1, 40321, 1.5, True):
+            with self.subTest(minutes=minutes), self.assertRaises(ValidationError):
+                EventReminders(useDefault=False, overrides=[{"method": "popup", "minutes": minutes}])
+        with self.assertRaises(ValidationError):
+            EventReminders(useDefault=False, overrides=[{"method": "popup", "minutes": 30}] * 6)
+
+    def test_default_notification_when_model_omits_reminders(self):
+        from copy import deepcopy
+        result = deepcopy(self.example["expected"])
+        result["events"][0].pop("reminders", None)
+        with patch("scheduling.send_request", return_value=self.completion(result)):
+            response = self.client.post("/text", json=self.request())
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.json()["events"][0]["reminders"], {
+            "useDefault": False, "overrides": [{"method": "popup", "minutes": 30}]
+        })
+
+    def test_explicit_no_notifications_overrides_default(self):
+        from models import EventReminders
+        reminder = EventReminders(useDefault=False, overrides=[])
+        event = self.example["expected"]["events"][0].copy()
+        event["reminders"] = reminder.model_dump()
+        result = SchedulingResult(status="ready", events=[event], clarifications=[])
+        self.assertEqual(result.events[0].reminders.overrides, [])

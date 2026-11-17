@@ -33,6 +33,16 @@ class EventBoundary(BaseModel):
         return self
 
 
+class ReminderOverride(BaseModel):
+    method: Literal["popup", "email"]
+    minutes: int = Field(strict=True, ge=0, le=40320)
+
+
+class EventReminders(BaseModel):
+    useDefault: Literal[False]
+    overrides: list[ReminderOverride] = Field(max_length=5)
+
+
 class CalendarEvent(BaseModel):
     summary: str = Field(min_length=1)
     start: EventBoundary
@@ -40,6 +50,9 @@ class CalendarEvent(BaseModel):
     location: Optional[str] = None
     description: Optional[str] = None
     recurrence: Optional[list[str]] = None
+    reminders: EventReminders = Field(default_factory=lambda: EventReminders(
+        useDefault=False, overrides=[ReminderOverride(method="popup", minutes=30)]
+    ))
 
     @model_validator(mode="after")
     def require_positive_duration(self):
