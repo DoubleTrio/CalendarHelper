@@ -8,12 +8,14 @@ from unittest.mock import patch
 import requests
 from fastapi.testclient import TestClient
 
-from main import app
+from main import app, limiter
 from models import SchedulingResult
 
 
 class TextSchedulingTests(unittest.TestCase):
     def setUp(self):
+        limiter.reset()
+        self.addCleanup(limiter.reset)
         self.client = TestClient(app)
         rows = json.loads((Path(__file__).parent / "TextDataset" / "scheduling.json").read_text())
         self.example = rows[33]
@@ -120,3 +122,31 @@ class TextSchedulingTests(unittest.TestCase):
         from pydantic import ValidationError
         with self.assertRaises(ValidationError):
             SchedulingResult(status='no_event', events=self.example['expected']['events'], clarifications=[])
+
+    def test_event_count_cap_allows_ten_and_rejects_eleven(self):
+        from pydantic import ValidationError
+        event = self.example["expected"]["events"][0]
+        SchedulingResult(status="ready", events=[event] * 10, clarifications=[])
+        with self.assertRaises(ValidationError):
+            SchedulingResult(status="ready", events=[event] * 11, clarifications=[])
+        oversized = {"status": "ready", "events": [event] * 11, "clarifications": []}
+        with patch("scheduling.send_request", return_value=self.completion(oversized)):
+            response = self.client.post("/text", json=self.request())
+        self.assertEqual(response.status_code, 502)
+
+    def test_rate_limit_blocks_before_llm_call_and_is_per_ip(self):
+        with patch("scheduling.send_request", return_value=self.completion(self.example["expected"])) as provider:
+            for _ in range(10):
+                self.assertEqual(self.client.post("/text", json=self.request()).status_code, 200)
+            blocked = self.client.post("/text", json=self.request())
+            self.assertEqual(blocked.status_code, 429)
+            self.assertEqual(provider.call_count, 10)
+            other_client = TestClient(app, client=("198.51.100.2", 1234))
+            self.assertEqual(other_client.post("/text", json=self.request()).status_code, 200)
+            self.assertEqual(provider.call_count, 11)
+        preflight = self.client.options("/text", headers={
+            "Origin": "moz-extension://11111111-2222-4333-8444-555555555555",
+            "Access-Control-Request-Method": "POST",
+            "Access-Control-Request-Headers": "Content-Type",
+        })
+        self.assertEqual(preflight.status_code, 200)

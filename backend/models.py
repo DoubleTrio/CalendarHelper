@@ -6,6 +6,8 @@ from pydantic import AwareDatetime, BaseModel, ConfigDict, Field, field_validato
 from context import EventContext
 from statuses import SchedulingStatus
 
+MAX_EVENTS_PER_REQUEST = 10
+
 
 class TextRequest(EventContext):
     model_config = ConfigDict(extra="forbid")
@@ -74,7 +76,7 @@ class TemporalWindow(BaseModel):
 
 class SchedulingResult(BaseModel):
     status: SchedulingStatus
-    events: list[CalendarEvent]
+    events: list[CalendarEvent] = Field(max_length=MAX_EVENTS_PER_REQUEST)
     assumptions: list[str] = Field(default_factory=list)
     clarifications: list[str]
     temporalWindow: Optional[TemporalWindow] = None

@@ -62,6 +62,9 @@ omit it just because a default clock time was chosen. If an explicit clock time
 is supplied (such as 4 in the afternoon), no broad temporalWindow is needed.
 Do not return placeholder fields, nulls, IDs, Google-generated metadata, or email
 addresses inferred from names. Multiple requested events may produce multiple events.
+Return at most 10 events per request. If more than 10 separate events are requested,
+return needs_clarification with events: [] and ask the user to split the request.
+Never silently truncate the requested events. Backend validation enforces this cap.
 
 
 MULTIPLE-EVENT EXAMPLE

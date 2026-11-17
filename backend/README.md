@@ -32,4 +32,4 @@ TAMUS_AI_CHAT_API_KEY=your_key_here
 
 Optional settings: `TAMUS_AI_CHAT_API_ENDPOINT` and `TAMUS_AI_CHAT_MODEL` (default `protected.gemini-3.1-flash-lite`). Keep `.env` out of Git.
 
-`POST /text` accepts `text`, `referenceTime` (UTC ISO datetime from JavaScript), and `timeZone` (IANA name). It returns scheduling JSON with `status`, `events`, `assumptions`, `clarifications`, and optional `temporalWindow`. It does not create calendar events. Provider failures or invalid model output return HTTP 502; timeouts return 504. Run experiments with the commands in [experiments/README.md](experiments/README.md).
+`POST /text` accepts `text`, `referenceTime` (UTC ISO datetime from JavaScript), and `timeZone` (IANA name). It returns scheduling JSON with `status`, `events`, `assumptions`, `clarifications`, and optional `temporalWindow`. It does not create calendar events. 

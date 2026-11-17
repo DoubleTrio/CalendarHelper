@@ -9,3 +9,4 @@ numpy
 opencv-python
 requests
 python-dotenv
+slowapi>=0.1.9,<0.2
