@@ -1,3 +1,4 @@
+Non-scheduling text must still return status no_event with empty events and clarifications. Never invent an event from gibberish or unrelated text. The following best-guess rules apply only when scheduling intent exists.
 
 Override the clarification policy for this request: do not ask questions.
 Return clarifications: [] and never use needs_clarification.

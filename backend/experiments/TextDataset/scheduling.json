@@ -2395,5 +2395,56 @@
       "assumptions": [],
       "clarifications": []
     }
+  },
+  {
+    "id": "schedule-060",
+    "text": "asdf qwer zxcv",
+    "context": {
+      "referenceTime": "2026-11-17T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "no_event"
+    ],
+    "expected": {
+      "status": "no_event",
+      "events": [],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-061",
+    "text": "The sky is blue and bananas are yellow.",
+    "context": {
+      "referenceTime": "2026-11-17T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "no_event"
+    ],
+    "expected": {
+      "status": "no_event",
+      "events": [],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-062",
+    "text": "What day is tomorrow?",
+    "context": {
+      "referenceTime": "2026-11-17T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "no_event"
+    ],
+    "expected": {
+      "status": "no_event",
+      "events": [],
+      "assumptions": [],
+      "clarifications": []
+    }
   }
 ]

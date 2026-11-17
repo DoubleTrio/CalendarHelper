@@ -105,3 +105,18 @@ class TextSchedulingTests(unittest.TestCase):
         event["reminders"] = reminder.model_dump()
         result = SchedulingResult(status="ready", events=[event], clarifications=[])
         self.assertEqual(result.events[0].reminders.overrides, [])
+
+    def test_non_scheduling_text_returns_no_events(self):
+        for row in self.rows:
+            if row['expected']['status'] != 'no_event':
+                continue
+            with self.subTest(row=row['id']), patch('scheduling.send_request', return_value=self.completion(row['expected'])):
+                response = self.client.post('/text', json={'text': row['text'], **row['context']})
+            self.assertEqual(response.status_code, 200)
+            self.assertEqual(response.json()['status'], 'no_event')
+            self.assertEqual(response.json()['events'], [])
+
+    def test_no_event_cannot_contain_calendar_events(self):
+        from pydantic import ValidationError
+        with self.assertRaises(ValidationError):
+            SchedulingResult(status='no_event', events=self.example['expected']['events'], clarifications=[])

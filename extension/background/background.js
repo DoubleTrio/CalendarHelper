@@ -119,10 +119,13 @@ async function insertCalendarEvent(event) {
 async function createEventsFromText(text) {
     if (!await getSession()) throw new Error("Please connect Google Calendar first.");
     const schedule = await postTextToBackend(text);
-    if (schedule?.status === "needs_clarification") {
+    if (schedule?.status === SCHEDULING_STATUS.NO_EVENT) {
+        return "No scheduling event found. Nothing was added to your calendar.";
+    }
+    if (schedule?.status === SCHEDULING_STATUS.NEEDS_CLARIFICATION) {
         throw new Error(schedule.clarifications?.join(" ") || "Please provide more scheduling details.");
     }
-    if (schedule?.status !== "ready" || !Array.isArray(schedule.events) || !schedule.events.length) {
+    if (schedule?.status !== SCHEDULING_STATUS.READY || !Array.isArray(schedule.events) || !schedule.events.length) {
         throw new Error("The backend did not return any calendar events.");
     }
 

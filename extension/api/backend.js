@@ -21,7 +21,7 @@ function getEventContext() {
 
 // Text that is sent by the context menu or the popup textbox
 /**
- * @typedef {{status: "ready" | "needs_clarification", events: CalendarEventInput[], clarifications: string[], assumptions?: string[]}} SchedulingResponse
+ * @typedef {{status: typeof SCHEDULING_STATUS[keyof typeof SCHEDULING_STATUS], events: CalendarEventInput[], clarifications: string[], assumptions?: string[]}} SchedulingResponse
  */
 /** @param {string} text @returns {Promise<SchedulingResponse>} */
 async function postTextToBackend(text) {

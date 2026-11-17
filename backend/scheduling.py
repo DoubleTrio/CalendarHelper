@@ -11,9 +11,10 @@ from dotenv import load_dotenv
 
 from context import EventContext
 from models import SchedulingResult
+from statuses import SchedulingStatus
 
 BACKEND_DIR = Path(__file__).parent
-# Environment variables take priority over the local development file.
+
 load_dotenv(BACKEND_DIR / ".env")
 SYSTEM_PROMPT = (BACKEND_DIR / "prompts" / "scheduling.txt").read_text()
 NO_CLARIFICATIONS_PROMPT = (BACKEND_DIR / "prompts" / "no_clarifications.txt").read_text()
@@ -75,7 +76,7 @@ def schedule(text: str, context: EventContext, model: str, *, no_clarifications:
     completion = send_request("/api/chat/completions", payload)
     result = json.loads(completion["choices"][0]["message"]["content"])
     expected = SchedulingResult.model_validate(result["expected"]).model_dump(mode="json", exclude_none=True)
-    if no_clarifications and (expected["clarifications"] or expected["status"] == "needs_clarification"):
+    if no_clarifications and (expected["clarifications"] or expected["status"] == SchedulingStatus.NEEDS_CLARIFICATION):
         raise ValueError("Model asked for clarification despite --no-clarifications")
     return {"text": text, "context": context.model_dump(mode="json"),
             "tags": result.get("tags", []), "expected": expected}

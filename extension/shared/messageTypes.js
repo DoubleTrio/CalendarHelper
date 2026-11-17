@@ -1,4 +1,4 @@
-// Loaded before the background scripts; also imported by the React bundle.
+// Loaded before the background scripts
 const MESSAGE_TYPES = Object.freeze({
     SEND_TEXT: "send-text", // Parse typed text with FastAPI and create Google Calendar events
     SEND_AUDIO: "send-audio", // Send audio to FastAPI for printing

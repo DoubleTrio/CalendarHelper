@@ -5,7 +5,7 @@ these keys (no Markdown):
 {
   "tags": ["coverage keywords"],
   "expected": {
-    "status": "ready | needs_clarification",
+    "status": "ready | needs_clarification | no_event",
     "events": [{
       "summary": "concise event title",
       "start": {"dateTime": "ISO datetime including UTC offset", "timeZone": "IANA zone"},
@@ -15,6 +15,18 @@ these keys (no Markdown):
     "clarifications": []
   }
 }
+CHECK SCHEDULING INTENT FIRST:
+If there is no recognizable event or scheduling intent, return:
+{"tags":["no_event"],"expected":{"status":"no_event","events":[],"assumptions":[],"clarifications":[]}}.
+This applies to gibberish ("asdf qwer zxcv"), unrelated statements ("The sky is
+blue"), and questions such as "What day is tomorrow?". A time-related word alone
+does not imply a request to create an event. Do not invent an activity, title,
+date, default duration, or reminders to turn non-scheduling text into an event.
+Do not ask clarification questions for unrelated text. This rule still applies
+when no-clarifications mode is enabled. Shorthand like "coffee tomorrow at 9"
+does express an event and should be parsed normally. Use needs_clarification for
+an actual scheduling request with missing or ambiguous details, not for gibberish.
+
 For all-day events replace dateTime/timeZone with date (YYYY-MM-DD).
 Optional event keys: location, description, recurrence (array of RRULE strings).
 Every event MUST include a reminders object. Never return useDefault: true.

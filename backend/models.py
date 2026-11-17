@@ -4,6 +4,7 @@ from typing import Literal, Optional
 from pydantic import AwareDatetime, BaseModel, ConfigDict, Field, field_validator, model_validator
 
 from context import EventContext
+from statuses import SchedulingStatus
 
 
 class TextRequest(EventContext):
@@ -72,7 +73,7 @@ class TemporalWindow(BaseModel):
 
 
 class SchedulingResult(BaseModel):
-    status: Literal["ready", "needs_clarification"]
+    status: SchedulingStatus
     events: list[CalendarEvent]
     assumptions: list[str] = Field(default_factory=list)
     clarifications: list[str]
@@ -80,8 +81,10 @@ class SchedulingResult(BaseModel):
 
     @model_validator(mode="after")
     def require_consistent_status(self):
-        if self.status == "ready" and (not self.events or self.clarifications):
+        if self.status == SchedulingStatus.READY and (not self.events or self.clarifications):
             raise ValueError("Ready results need events and no clarification questions")
-        if self.status == "needs_clarification" and (self.events or not self.clarifications):
+        if self.status == SchedulingStatus.NEEDS_CLARIFICATION and (self.events or not self.clarifications):
             raise ValueError("Clarification results need questions and no events")
+        if self.status == SchedulingStatus.NO_EVENT and (self.events or self.clarifications or self.temporalWindow):
+            raise ValueError("No-event results must not contain events, questions, or a time window")
         return self
