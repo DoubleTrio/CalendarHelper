@@ -1,0 +1,170 @@
+PS C:\Users\katie\Desktop\VIZA_669\CalendarHelper\backend\flyer_model> python test_model.py --images my_test_flyers --labels labels.csv --ref-date 2026-11-10
+40 labelled flyers; reference date 2026-11-10; loading the models from C:\Users\katie\Desktop\VIZA_669\CalendarHelper\backend\flyer_model\results ...
+[  1/40] art-advertisement.png               0.12 s  overall  81.5%
+        title       similarity 85%   expected 'Art exhibit'  got 'Art — exhibit'
+        date        WRONG            expected '2027-01-30'  got 'None'
+        location    similarity 67%   expected 'Contemporary Art Museum, Salt Lake City'  got 'Adeline Palmerston Contemporary Art Museum, Salt Lake City'
+[  2/40] art-class.png                       0.09 s  overall  70.3%
+        title       similarity 38%   expected 'FUN ART CLASS'  got 'CLASS'
+        location    similarity 53%   expected 'ART CLUB'  got 'AT THE ART CLUB'
+        recurring   WRONG            expected 'True'  got 'False'
+[  3/40] art-festival.png                    0.13 s  overall  91.2%
+        title       similarity 38%   expected 'art festival'  got 'artfestival OPENING HOURS:'
+[  4/40] astro-class.png                     0.15 s  overall  84.3%
+        location    similarity 78%   expected '673 Mirror Lake Place'  got 'at 675 Miror Lake Place'
+        description similarity 41%   expected 'Enroll in our class for free and dare to dream big and enjoy'  got 'an Astronomy Pop-Up Class Class Highlights: Enroll in our cl'
+        contact     similarity 55%   expected 'WWW.ASTRO-DAY.COM'  got 'ENROLL NOW AT WWW.ASTRO-DAY.COM'
+[  5/40] bachelorette.png                    0.11 s  overall  60.2%
+        title       similarity 79%   expected 'LAURA BENNETT’S Bachelorette Party'  got 'LAURA BENNETT’S Backalautt. Pakty'
+        date        WRONG            expected '2027-08-18'  got 'None'
+        start_time  WRONG            expected '16:00'  got '18:00'
+        description similarity 65%   expected 'We can’t wait to raise a glass with you!'  got "wc car't vait ta hail a plaal uritk yau!"
+        contact     similarity 77%   expected '@laura_bennett 781-992-5040'  got '@laura_bennett rsvp to 781–992-5040'
+[  6/40] beach-party.png                     0.08 s  overall  83.3%
+        description WRONG            expected 'ADMISSION: $10'  got ''
+[  7/40] birthday-party.png                  0.09 s  overall  96.7%
+        title       similarity 80%   expected 'JULIANA’S BIRTHDAY PARTY'  got "M MWa JULIANA'S BIRTHDAY PARTY"
+[  8/40] block-party.png                     0.12 s  overall  28.4%
+        title       similarity 38%   expected 'BLOCK PARTY'  got 'BL PARTY FFEE'
+        date        WRONG            expected '2033-09-03'  got 'None'
+        start_time  WRONG            expected '17:00'  got 'None'
+        location    similarity 39%   expected '143 STUDIO STREET'  got 'DRINKS 143 STUDIO STREE HARPER LIVE RUSSO'
+        description similarity 12%   expected 'FREE DRINKS DJ HARPER RUSSO LIVE MUSIC FREE ENTRY'  got 'Lbkeckearty'
+        contact     similarity 9%    expected '@blockparty'  got 'MUSIC'
+[  9/40] business-webinar.png                0.13 s  overall  65.9%
+        start_time  WRONG            expected '10:00'  got 'None'
+        location    similarity 19%   expected 'RSVP for Zoom Link'  got 'LILLIAN BOTES EEO RSVS e Eeen LR'
+        contact     similarity 42%   expected 'www.ginyard-events.com'  got 'REGISTER NOW AT: HARPER RUSSO www.ginyard-events.com'
+[ 10/40] cafe-happy-hour.png                 0.10 s  overall  76.3%
+        location    similarity 63%   expected 'Cold Brewers Cafe 5687 Coldwater Rd., Chicago, IL'  got 'CTTT 5687 Coldwater Rd Chicago, IL'
+        description similarity 71%   expected 'cheers to happiness and delightful memories!'  got 'cheers to happiness and delightful memories! Cold Brewers Ca'
+        recurring   WRONG            expected 'True'  got 'False'
+[ 11/40] career-workshop.png                 0.10 s  overall  62.2%
+        date        WRONG            expected '2027-05-17'  got 'None'
+        start_time  WRONG            expected '11:00'  got 'None'
+        description similarity 36%   expected 'Invest in your future by learning valuable skills from indus'  got 'Invest in your future by learning valuable skills from indus'
+[ 12/40] charity-event.png                   0.09 s  overall  78.0%
+        title       similarity 46%   expected 'DONATE TODAY'  got 'DONATE TODAy CHARITU EVENT'
+        description WRONG            expected 'CHARITY EVENT'  got ''
+[ 13/40] club-nights.png                     0.10 s  overall 100.0%  perfect
+[ 14/40] cocktail-party.png                  0.13 s  overall  92.0%
+        title       similarity 96%   expected 'COCKTAIL PARTY gathering'  got 'COCKTAILPARTY gathering'
+        location    similarity 55%   expected '38 COTTON ST. BOISE, ID'  got 'COZY EVENING EVENT 38 COTTON ST. BOISE, ID'
+        description similarity 86%   expected 'COZY EVENING EVENT A WARM EVENING TO UNWIND, CONNECT, AND EN'  got 'Ceers  U! A WARM EVENING TO UNWIND, CONNECT, AND ENOY GOOD D'
+[ 15/40] cooking-class.png                   0.15 s  overall  96.9%
+        title       similarity 94%   expected 'cook like a chef'  got 'cook likea chef'
+        location    similarity 84%   expected 'CAFE DARCY 2300 MAIN STREET'  got 'CAFE DARCY 2300 MAIN STREET #arY'
+[ 16/40] corporate-webinar.png               0.16 s  overall  69.0%
+        title       similarity 15%   expected 'Webinar : Building A Resilient Workforce'  got 'Impact Inc EMMA HANNAH BROOKS PORTER Webinar: Building'
+        location    similarity 37%   expected 'Online Meeting'  got 'A Resilient Workforce @ Online Meeting'
+        description similarity 65%   expected 'Session 1: “Navigating Change” Session 2: “Mental Wellness”'  got 'Session 1: Session 2: “Navigating Change” |r *Mental Wellnes'
+        contact     similarity 67%   expected 'www.impact-inc.com @impact.inc'  got 'Register here: www.impact-inc.com @impact.inc'
+[ 17/40] costume-contest.png                 0.12 s  overall  92.1%
+        location    similarity 66%   expected 'RUSHMORE COMMUNITY CENTER'  got 'GUARANTEED @ RUSHMORE COMMUNITY CENTER'
+        description similarity 71%   expected 'WIN PRIZES! FUN & SURPRISES GUARANTEED'  got 'WIN PRIZES! FUN & SURPRISES'
+[ 18/40] crochet-class.png                   0.15 s  overall  97.0%
+        location    similarity 95%   expected 'Juniper Valley Rec Center 672 Westmill Rd'  got 'Junipcr Valley Rcc Center 672 Westmill Rd'
+        description similarity 81%   expected 'Ready to turn a ball of yarn into something amazing? Join us'  got 'Nccded Included Item Rcady to turn a ball of yarn into somct'
+[ 19/40] fairytale-bday.png                  0.10 s  overall  65.1%
+        title       similarity 96%   expected 'OLIVIA’S BIRTHDAY PARTY'  got 'OLIVIA’S BIPTHDAY PARTY'
+        start_time  WRONG            expected '15:00'  got 'None'
+        description WRONG            expected ''  got 'cr • szaks fsoreurs'
+        contact     similarity 60%   expected '984-662-9806'  got 'RSVP TO 984-662-9806'
+[ 20/40] fall-block-party.png                0.09 s  overall  81.3%
+        title       similarity 94%   expected 'FALL BLOCK PARTY'  got 'FALL BLOGK PARTY'
+        date        WRONG            expected '2028-10-14'  got 'None'
+        location    similarity 76%   expected '334 Spark River St., Alberton City'  got 'See you at 334 Spark River St., Alberton City'
+[ 21/40] fall-festival.png                   0.11 s  overall  65.0%
+        location    similarity 30%   expected '8326 FLOWER GREEN ST.'  got 'SEIRTEFAMIY BUNFIRE, HAYRIDE, HUT LHICILATE, 8326 FLOWER 6RE'
+        description similarity 25%   expected 'FUN FOR THE FAMILY! BONFIRE, HAYRIDE, HOT CHOCOLATE, GAMES F'  got 'EAMES FUR THE KIDs!'
+        contact     WRONG            expected ''  got 'FAMILY-FALL-FEST.C0M'
+[ 22/40] farmers-market.png                  0.11 s  overall  64.7%
+        title       similarity 60%   expected 'FARMERS’ MARKET'  got 'A2MEBS: NARKE'
+        start_time  WRONG            expected '08:00'  got 'None'
+        end_time    WRONG            expected '15:00'  got 'None'
+        description similarity 93%   expected 'SEE YOU THERE!'  got 'SEE YOU THEREL'
+[ 23/40] game-night.png                      0.11 s  overall  59.4%
+        title       similarity 81%   expected 'BOARD GAME NIGHT'  got 'BUARD EAME NIEHT'
+        start_time  WRONG            expected '18:00'  got '21:00'
+        end_time    WRONG            expected '21:00'  got 'None'
+        description similarity 75%   expected 'ACTIVITIES BOARD GAMES CARD GAMES GROUP PLAY'  got 'BOARD GAMES CARD GAMES GROUP PLAY'
+[ 24/40] garage-sale.png                     0.08 s  overall  68.2%
+        title       similarity 60%   expected 'GARAGE SALE'  got 'EEl 6ARA6E SALE'
+        date        WRONG            expected '2027-01-01'  got '2021-01-01'
+        end_time    WRONG            expected '19:00'  got '13:00'
+        location    similarity 86%   expected '86 FOREST POINT SAN DIEGO'  got '86 FOREST POINT SAN DIE8O JA'
+[ 25/40] goth-halloween.png                  0.18 s  overall  61.8%
+        title       similarity 37%   expected 'Halloween Night'  got 'DG MiulMh hint HnbbOWEaN NiGHT'
+        date        WRONG            expected '2027-10-31'  got 'None'
+        location    similarity 24%   expected '403 GHOST LANE, PORTLAND'  got 'THE NIGHT AWAKEN YOUR INNER VAMPIRE (13 BHIST ENE, 5UNDRY PU'
+        description similarity 71%   expected 'SIP THE RED, DANCE IN THE SHADOWS, AND LET THE NIGHT AWAKEN '  got 'St, eezt & eatele STP THE RED, DANCE IN THE SHADOWS, AND LET'
+[ 26/40] grand-opening-party.png             0.10 s  overall  76.3%
+        date        WRONG            expected '2027-10-17'  got 'None'
+        location    similarity 84%   expected '6388 Lauren Hill Circle, St. Louis, MO'  got '6388 Lauren Hill Circle, St. Louis, MO THERE!'
+        description similarity 50%   expected 'SEE YOU THERE!'  got 'SEE YOU'
+[ 27/40] guest-speaker.png                   0.09 s  overall  61.5%
+        title       similarity 98%   expected 'Developing Your Business Idea Into Something Big'  got 'Developing Your Business ldea Into Something Big'
+        date        WRONG            expected '2026-12-20'  got 'None'
+        start_time  WRONG            expected '18:00'  got '20:00'
+        contact     similarity 32%   expected '(967) 339-5941'  got 'More Information: Text (967) 559-5941'
+[ 28/40] harvest-fest.png                    0.11 s  overall  70.2%
+        title       similarity 44%   expected 'HARVEST Festival'  got 'HARVFST'
+        location    similarity 17%   expected '8891 Turkey Lake Drive, Boston'  got 'LIVE MUSIC / MARKET / CRAFTS'
+        description similarity 37%   expected 'LIVE MUSIC / FESTIVE FOOD / MARKET / CRAFTS'  got 'FESTIVE FOOD / RSVP Jennifer at'
+        contact     similarity 94%   expected '(803) 999 - 1254'  got '(805) 999 - 1254'
+[ 29/40] modern-art.png                      0.22 s  overall  52.3%
+        date        WRONG            expected '2027-11-05'  got 'None'
+        start_time  WRONG            expected '16:00'  got 'None'
+        end_time    WRONG            expected '22:00'  got 'None'
+        location    similarity 58%   expected '7876 RED BARREL RD, JOHNSON CITY'  got 'START AT 16:00-22:00 | 7876 RED BARREL RD, JOHNSON CITY'
+        description similarity 96%   expected 'Immerse yourself in the vibrant world of abstract painting a'  got 'Fory f Immerse yourself in the vibrant world of abstract pai'
+        contact     similarity 65%   expected '@RIMBERIO_ART INFO@RIMBERIO.COM'  got 'MORE INFORMTION: @RIMBERIO_ART INFO@RIMBERIO.COM'
+[ 30/40] music-fest.png                      0.12 s  overall  58.7%
+        title       similarity 10%   expected 'MUSIC FEST'  got 'HL MUSIG'
+        date        WRONG            expected '2027-04-20'  got 'None'
+        contact     similarity 83%   expected 'WWW.MUSIC-FEST-2027.COM'  got '@ www.musicFEst.2027.com'
+[ 31/40] open-house.png                      0.08 s  overall 100.0%  perfect
+[ 32/40] pajama-party-green.png              0.08 s  overall  98.9%
+        title       similarity 92%   expected 'PAJAMAS PARTY'  got 'PJAMAS PARTY'
+[ 33/40] pajama-party-pink.png               0.08 s  overall  81.2%
+        title       WRONG            expected 'Pajama Party'  got 'FVG'
+        location    similarity 69%   expected '1030 Wreath Dr., Boston, MA 84993'  got 'Stellar Studio 1030 Wreath Dr., Boston, MA 84993'
+[ 34/40] pizza-party.png                     0.11 s  overall  89.8%
+        title       similarity 18%   expected 'PIZZA PARTY'  got 'ENZZ'
+[ 35/40] tennis-tournament.png               0.10 s  overall  71.6%
+        title       similarity 73%   expected 'Tennis MATCH & SOCIAL'  got 'eerutzd MATCH & SOCIAL'
+        end_time    WRONG            expected '14:00'  got 'None'
+        contact     WRONG            expected ''  got 'FINISH'
+[ 36/40] thanksgiving-dinner.png             0.10 s  overall  99.3%
+        title       similarity 95%   expected 'THANKSGIVING DINNER'  got 'ThANKS GIVING DINNER'
+[ 37/40] trick-or-treat.png                  0.08 s  overall  66.4%
+        title       similarity 17%   expected 'HALLOWEEN Trick or Treat'  got 'OW, OG'
+        date        WRONG            expected '2027-10-31'  got 'None'
+        location    similarity 82%   expected 'Main Building 307 Carbon St., Las Vegas, NV 55789'  got 'riCk Or Tr Main Building 307 Carbon St., Las Vegas, NV 55789'
+[ 38/40] wedding-date.png                    0.14 s  overall  79.0%
+        title       similarity 52%   expected 'Paula & Mateo Wedding Day'  got 'yaula & Mateo SS GEriGHs'
+        description similarity 43%   expected 'Save the Date!'  got 'eve Ze 2aza”'
+[ 39/40] weekend-brunch.png                  0.08 s  overall  97.5%
+        description similarity 82%   expected 'Locally sourced produce, artisan bakes, fresh coffee and sea'  got 'Locally sourced produce, artisan bakes, fresh coffee and sea'
+[ 40/40] xmas-market.png                     0.12 s  overall  99.7%
+        location    similarity 97%   expected '23 Holiday Dr., Santa City, NM 34697'  got '23 Holiday Dr., Santa City, NM 36697'
+
+======================================================================
+RESULTS on 40 labelled flyers
+======================================================================
+Average overall accuracy per example :  77.33 %   (average of each flyer's field scores)
+Examples with EVERY field exactly right:  5.00 %
+
+Average accuracy per field (only flyers where that field is labelled):
+  field         flyers   exact %   score %   (score = text similarity for title/location/description)
+  --------------------------------------------------------
+  title             40      35.0      73.4
+  date              32      62.5      62.5
+  start_time        34      73.5      73.5
+  end_time          18      72.2      72.2
+  location          36      41.7      77.2
+  description       40      47.5      75.0
+  contact           40      70.0      84.6
+  recurring         40      95.0      95.0
+
+Average processing time per example   : 0.11 s   (median 0.11, fastest 0.08, slowest 0.22, total 4.5)

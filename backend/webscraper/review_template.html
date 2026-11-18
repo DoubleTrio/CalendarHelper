@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flyer gallery</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: #f5f6f8;
+            color: #172033;
+            font: 15px system-ui, sans-serif;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            padding: 16px 24px;
+            background: white;
+            border-bottom: 1px solid #ddd;
+        }
+
+        h1 { margin: 0; font-size: 22px; }
+
+        main {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 18px;
+            padding: 24px;
+        }
+
+        article {
+            overflow: hidden;
+            border: 2px solid transparent;
+            border-radius: 12px;
+            background: white;
+        }
+
+        .photo { display: block; height: 230px; background: #e8eaf0; }
+        .photo img { width: 100%; height: 100%; object-fit: contain; }
+
+        .description { padding: 14px; }
+        strong { display: block; font-size: 14px; }
+        small { display: block; margin-top: 5px; color: #596579; }
+        #notice { width: 100%; margin: 0; color: #596579; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Flyer gallery</h1>
+        <p id="notice">Click an image to view it full size.</p>
+    </header>
+
+    <main id="grid"></main>
+
+    <script type="application/json" id="records">__FLYER_RECORDS__</script>
+
+    <script>
+        const flyers = JSON.parse(document.getElementById('records').textContent);
+        const grid = document.getElementById('grid');
+
+        function createFlyerCard(flyer) {
+            const card = document.createElement('article');
+            const imageLink = document.createElement('a');
+            imageLink.className = 'photo';
+            imageLink.href = flyer.image;
+            imageLink.target = '_blank';
+            imageLink.rel = 'noopener';
+
+            const image = document.createElement('img');
+            image.src = flyer.image;
+            image.alt = flyer.title || 'Flyer';
+            image.loading = 'lazy';
+            imageLink.append(image);
+
+            const description = document.createElement('div');
+            description.className = 'description';
+            const title = document.createElement('strong');
+            title.textContent = flyer.title || 'Untitled';
+            const details = document.createElement('small');
+            const city = flyer.venueCity || flyer.searchCity || flyer.city || 'Location not listed';
+            details.textContent = `${city} · ${flyer.category}`;
+            description.append(title, details);
+            card.append(imageLink, description);
+            return card;
+        }
+
+        for (const flyer of flyers) {
+            grid.append(createFlyerCard(flyer));
+        }
+    </script>
+</body>
+</html>

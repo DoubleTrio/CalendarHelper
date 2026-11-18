@@ -29,7 +29,7 @@ from Flyer_Net import LineDetector, LineRecognizer, LineTagger
 
 # SETTINGS
 # DATA_PATH = 'flyer_dataset'
-DATA_PATH = 'C:\\Users\\katie\\Desktop\\VIZA_669\\CalendarHelper\\backend\\ImageDataset\\flyer_dataset_complex_large'
+DATA_PATH = 'C:\\Users\\katie\\Desktop\\VIZA_669\\CalendarHelper\\backend\\ImageDataset\\flyer_dataset_v3'
 RESULTS_DIR = 'results'
 DET_SIZE = 768                       # flyers are shrunk to fit a 768x768 square for the detector
 DET_SETTINGS = dict(epochs=50, lr=2e-3, batch=8)
@@ -317,7 +317,7 @@ class FlyerExtractor:
                 dropped.append('{} (confidence {:.2f})'.format(t, conf))
         lines = order_lines(kept)
         if not lines:
-            return dict(title='', date='', time='', location='', description='', recurrence=extract_recurrence(), lines=[], dropped=dropped)
+            return dict(title='', date='', time='', location='', description='', contact='', recurrence=extract_recurrence(), lines=[], dropped=dropped)
         # step 3: tag each line using its text + where it sits on the flyer
         chars = torch.tensor([self.charset.encode_unk(l['text'], MAX_CHARS) for l in lines])[None].to(DEVICE)
         geo = torch.from_numpy(geo_features(lines, W, H))[None].to(DEVICE)
@@ -341,6 +341,7 @@ def print_extraction(path, result):
     print('  Time:        ', result['time'])
     print('  Location:    ', result['location'])
     print('  Description: ', result['description'] or '(none found)')
+    print('  Contact:     ', result.get('contact', '(none found)'))
     r = result['recurrence']
     if r['is_recurring']:
         print('  Recurrence:   {} {} (matched {!r} in the {})'.format(r['frequency'], r['weekday'] or '', r['evidence'], r['source']))
@@ -352,17 +353,23 @@ def print_extraction(path, result):
     for w in c['warnings']:
         print('                 note:', w)
 
-
 def extraction_to_dict(path, result, debug=False):
     # the result as plain data for a JSON file / for another program. debug=True also keeps the tagged lines and the dropped detections
-    out = dict(image=path, title=result['title'], date=result['date'], time=result['time'], location=result['location'],
-               description=result['description'], recurrence=dict(result['recurrence']),
-               calendar=normalize_calendar(result['date'], result['time'], result['recurrence']))     # standardised dates/times for a calendar
+    out = dict(
+        image=path, 
+        title=result['title'], 
+        date=result['date'], 
+        time=result['time'], 
+        location=result['location'],
+        description=result['description'],
+        contact=result.get('contact', ''),
+        recurrence=dict(result['recurrence']),
+        calendar=normalize_calendar(result['date'], result['time'], result['recurrence']) # standardized dates/times for a calendar
+    )
     if debug:
         out['lines'] = result['lines']
         out['dropped'] = result['dropped']
     return out
-
 
 def save_extraction_json(json_path, outputs):
     # one flyer -> a JSON object; several flyers -> a JSON list of objects

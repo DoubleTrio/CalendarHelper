@@ -20,7 +20,14 @@ from torch.utils.data import DataLoader, Dataset
 TAGS = ['title', 'description', 'location', 'day', 'time', 'contact', 'other']
 TAG_ID = {t: i for i, t in enumerate(TAGS)}
 # output name -> tag name (the dataset calls the date field 'day')
-OUTPUT_FIELDS = {'title': 'title', 'date': 'day', 'time': 'time', 'location': 'location', 'description': 'description'}
+OUTPUT_FIELDS = {
+    'title': 'title', 
+    'date': 'day', 
+    'time': 'time', 
+    'location': 'location', 
+    'description': 'description',
+    'contact': 'contact'
+}
 
 GEO_DIM = 13           # number of position/size/tilt features given to the tagger for each line
 MAX_CHARS = 96         # tagger only looks at the first 96 characters of a line
