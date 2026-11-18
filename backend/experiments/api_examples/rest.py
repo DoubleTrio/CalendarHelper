@@ -1,7 +1,14 @@
 import os
-import requests
+from pathlib import Path
 
-api_key = os.environ["TAMUS_AI_CHAT_API_KEY"]
+import requests
+from dotenv import load_dotenv
+
+load_dotenv(Path(__file__).resolve().parents[2] / ".env")
+
+api_key = os.environ.get("TAMUS_AI_CHAT_API_KEY", "").strip()
+if not api_key:
+    raise SystemExit("Set TAMUS_AI_CHAT_API_KEY in backend/.env before running this script.")
 endpoint = os.environ.get(
     "TAMUS_AI_CHAT_API_ENDPOINT",
     "https://chat-api.tamu.ai",

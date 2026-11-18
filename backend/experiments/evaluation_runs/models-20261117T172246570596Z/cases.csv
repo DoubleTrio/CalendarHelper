@@ -1,0 +1,444 @@
+﻿model,input_price_usd_per_million,output_price_usd_per_million,repeat,case_id,text,outcome,seconds,false_event_case,missed_event_count,input_tokens,output_tokens,estimated_cost_usd,differences,error
+GPT-5.6 Luna,0.2,1.2,1,schedule-001,Food meetings every week on Tuesday at 2pm,match,4.341934958007187,0,0,5343,217,0.001329,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-002,Lunch tomorrow at noon for 30 minutes,match,2.8784805829636753,0,0,5341,163,0.0012638,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-003,Study in 8 hours for 2 hours,match,2.6326769170118496,0,0,5342,183,0.001288,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-004,Call in 8 hours for 30 minutes,match,2.611064208962489,0,0,5342,180,0.0012844,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-005,Dentist today from 3pm to 4pm,match,3.97179016697919,0,0,5344,162,0.0012632000000000001,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-006,Breakfast today from 8am to 9am,match,2.8441667500301264,0,0,5343,159,0.0012594000000000001,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-007,Review the day after tomorrow from 10am to 11am,match,2.6669067079783417,0,0,5346,159,0.00126,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-008,Demo in two weeks at 9am for an hour,match,3.626423333014827,0,0,5344,159,0.0012595999999999998,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-009,Budget review next Monday from 2pm to 3pm,match,4.715311040985398,0,0,5345,166,0.0012682000000000001,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-010,"Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",match,3.457549874961842,0,0,5356,175,0.0012812000000000001,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-011,"Party December 31, 2026 at 11pm until January 1, 2027 at 1am",match,3.1457226669881493,0,0,5357,188,0.001297,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-012,"Day off tomorrow, all day",match,4.084691625030246,0,0,5339,133,0.0012273999999999998,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-013,"Conference all day November 12 through November 14, 2026, inclusive",match,3.104357832984533,0,0,5349,135,0.0012318,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-014,"Standup every weekday at 9am for 15 minutes starting November 9, 2026",match,3.379412250011228,0,0,5353,244,0.0013634,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-015,"Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",match,4.8551858750288375,0,0,5358,298,0.0014292,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-016,"Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",match,4.247768166998867,0,0,5358,256,0.0013788000000000001,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-017,"Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",match,3.4058230000082403,0,0,5356,245,0.0013652,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-018,Exercise every day at 7am for 30 minutes starting tomorrow for 3 days,match,3.345452167035546,0,0,5350,193,0.0013016,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-019,"Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",match,5.269011291034985,0,0,5363,327,0.001465,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-020,Call tomorrow from 9am to 10am,match,4.514404458983336,0,0,5344,157,0.0012572,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-021,Call tomorrow from 9am to 10am,match,5.154213999980129,0,0,5345,172,0.0012754,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-022,Check in tomorrow at 10am for an hour,match,4.46466458303621,0,0,5343,170,0.0012726,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-023,Check in in 24 hours for an hour,match,3.45443045796128,0,0,5342,182,0.0012868000000000003,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-024,Check in in 8 hours for 30 minutes,match,3.2539893749635667,0,0,5343,196,0.0013038000000000001,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-025,"Leap day celebration February 29, 2028 from noon to 1pm",match,5.626126124989241,0,0,5349,173,0.0012774,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-026,Meet tomorrow afternoon,match,4.766636041982565,0,0,5336,220,0.0013312,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-027,Team meeting Tuesday at 2,match,4.652988374989945,0,0,5339,179,0.0012825999999999998,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-028,Dinner on 03/04/2027 at 7pm,match,2.6743172080023214,0,0,5346,93,0.0011807999999999999,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-029,"Call November 1, 2026 at 1:30am for 15 minutes",match,4.3959484589868225,0,0,5351,139,0.001237,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-030,"Call March 8, 2026 at 2:30am for 30 minutes",match,4.193522582994774,0,0,5351,118,0.0012117999999999999,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-031,"Team meeting February 29, 2027 at noon",match,3.575515166972764,0,0,5344,103,0.0011924,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-032,Meeting tomorrow from 3pm to 2pm,match,5.431459459010512,0,0,5343,115,0.0012066000000000002,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-033,remember to bring food to timmy at 2 tomorrow,match,3.3397365830023773,0,0,5344,222,0.0013351999999999997,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-034,pick up groceries at HEB in 2 hours,match,3.651475583028514,0,0,5343,179,0.0012834,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-035,hey can you remind me to drop the library books off tomorrow morning,match,4.130996374995448,0,0,5346,223,0.0013368,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-036,gotta finish the slides with Maya tomorrow evening,match,3.732645667041652,0,0,5342,279,0.0014032,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-037,wake me for the meteor shower on November 8 at night,match,4.1633215000038035,0,0,5345,266,0.0013882,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-038,"lunch with sam tmrw at noon at HEB, just half an hour",match,3.271088542009238,0,0,5350,208,0.0013196,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-039,put laundry in the dryer in 90 minutes please,match,2.8139843749813735,0,0,5343,195,0.0013026000000000001,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-040,in an hour and a half go pick up my prescription at CVS,match,2.7937474159989506,0,0,5346,193,0.0013008,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-041,"tmrw 8am coffee with Jo before class, 20 mins",match,2.638177832996007,0,0,5347,188,0.001295,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-042,swing by HEB for snacks the day after tomorrow at 4 in the afternoon,match,3.2710516250226647,0,0,5350,203,0.0013135999999999998,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-043,"every other friday starting nov 13 2026, take the recycling out at 8am",match,3.2270608749822713,0,0,5352,243,0.001362,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-044,"last day of each month: send rent receipt to Alex at 6pm, start this month",match,4.395975583000109,0,0,5352,262,0.0013848000000000003,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-045,quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday,match,3.3675501249963418,0,0,5352,238,0.001356,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-046,"first Saturday in December, help mom move from 9am to noon",match,3.868103082990274,0,0,5347,179,0.0012842,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-047,"three days before Christmas 2026 at 5pm, buy wrapping paper",match,2.9860788750229403,0,0,5348,183,0.0012892000000000001,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-048,"two days after Thanksgiving 2026 at 10am, return the folding chairs",match,5.102185000025202,0,0,5349,184,0.0012905999999999998,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-049,remind me in 8 hours to check on the bread,match,3.1597784170298837,0,0,5345,190,0.001297,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-050,"at midnight tonight, back up the laptop for 30 minutes",match,3.771215457993094,0,0,5345,208,0.0013185999999999999,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-051,"Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",match,3.850641166965943,0,0,5351,167,0.0012706000000000002,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-052,"Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",match,2.8573519170167856,0,0,5351,166,0.0012694000000000002,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-053,"Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",match,3.433600457967259,0,0,5357,200,0.0013114000000000001,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-054,"Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",match,3.99020116700558,0,0,5356,241,0.0013604,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-055,"Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",match,4.985751041036565,0,0,5364,348,0.0014903999999999998,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-056,Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.,match,4.654359832988121,0,0,5365,305,0.001439,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-057,"Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",match,4.220322458015289,0,0,5364,243,0.0013643999999999998,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-058,"Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",match,4.169867041986436,0,0,5380,343,0.0014876,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-059,"Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",match,3.025259332964197,0,0,5368,260,0.0013856,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-060,asdf qwer zxcv,match,1.8556265410152264,0,0,5339,29,0.0011025999999999998,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-061,The sky is blue and bananas are yellow.,match,2.152478708012495,0,0,5341,29,0.001103,[],
+GPT-5.6 Luna,0.2,1.2,1,schedule-062,What day is tomorrow?,match,1.8763839169987477,0,0,5337,29,0.0011022,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-001,Food meetings every week on Tuesday at 2pm,match,7.1153848330141045,0,0,8302,287,0.048685,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-002,Lunch tomorrow at noon for 30 minutes,match,4.089632541988976,0,0,8303,186,0.046165,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-003,Study in 8 hours for 2 hours,match,5.0926776669803075,0,0,8298,247,0.047665,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-004,Call in 8 hours for 30 minutes,match,5.91589262499474,0,0,8299,243,0.04757,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-005,Dentist today from 3pm to 4pm,match,4.685583166021388,0,0,8299,184,0.046095,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-006,Breakfast today from 8am to 9am,match,4.144339125021361,0,0,8298,249,0.047715,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-007,Review the day after tomorrow from 10am to 11am,match,6.48390162497526,0,0,8302,253,0.047835,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-008,Demo in two weeks at 9am for an hour,match,4.735095750016626,0,0,8300,248,0.0477,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-009,Budget review next Monday from 2pm to 3pm,match,4.94009691698011,0,0,8302,250,0.04776,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-010,"Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",match,5.376797417004127,0,0,8314,255,0.047945,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-011,"Party December 31, 2026 at 11pm until January 1, 2027 at 1am",match,6.238318499992602,0,0,8312,251,0.047835,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-012,"Day off tomorrow, all day",match,5.893390916986391,0,0,8295,130,0.044725,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-013,"Conference all day November 12 through November 14, 2026, inclusive",match,5.075739458028693,0,0,8306,134,0.04488,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-014,"Standup every weekday at 9am for 15 minutes starting November 9, 2026",match,7.646218957961537,0,0,8311,310,0.049305,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-015,"Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",match,5.584601167007349,0,0,8320,310,0.04935,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-016,"Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",match,4.7984785830485635,0,0,8314,292,0.04887,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-017,"Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",match,6.143260708020534,0,0,8315,282,0.048625,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-018,Exercise every day at 7am for 30 minutes starting tomorrow for 3 days,match,4.897015874972567,0,0,8313,282,0.048615,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-019,"Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",match,5.550077166990377,0,0,8333,325,0.04979,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-020,Call tomorrow from 9am to 10am,match,5.231316916993819,0,0,8302,187,0.046185,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-021,Call tomorrow from 9am to 10am,match,4.41526558395708,0,0,8303,188,0.046215,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-022,Check in tomorrow at 10am for an hour,match,6.082378374994732,0,0,8301,251,0.04778,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-023,Check in in 24 hours for an hour,error,7.654045208008029,,,8298,348,0.05019,,Expecting value: line 1 column 1 (char 0)
+Claude Opus 4.8,5.0,25.0,1,schedule-024,Check in in 8 hours for 30 minutes,match,7.598881000012625,0,0,8301,253,0.04783,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-025,"Leap day celebration February 29, 2028 from noon to 1pm",match,4.841449667001143,0,0,8307,188,0.046235,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-026,Meet tomorrow afternoon,match,6.186692041985225,0,0,8296,336,0.04988,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-027,Team meeting Tuesday at 2,match,4.90816829202231,0,0,8297,190,0.046235,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-028,Dinner on 03/04/2027 at 7pm,match,3.3306959169567563,0,0,8302,114,0.04436,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-029,"Call November 1, 2026 at 1:30am for 15 minutes",match,3.491248333011754,0,0,8307,146,0.045185,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-030,"Call March 8, 2026 at 2:30am for 30 minutes",match,3.730770250025671,0,0,8307,147,0.04521,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-031,"Team meeting February 29, 2027 at noon",match,5.465776583994739,0,0,8300,102,0.04405,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-032,Meeting tomorrow from 3pm to 2pm,match,4.420022249978501,0,0,8303,103,0.04409,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-033,remember to bring food to timmy at 2 tomorrow,match,6.6909532499848865,0,0,8303,256,0.047915,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-034,pick up groceries at HEB in 2 hours,match,5.559866166033316,0,0,8300,261,0.048025,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-035,hey can you remind me to drop the library books off tomorrow morning,mismatch,9.153964500001166,0,0,8305,347,0.0502,"[{""field"": ""events[0].location"", ""expected"": null, ""actual"": ""Library""}]",
+Claude Opus 4.8,5.0,25.0,1,schedule-036,gotta finish the slides with Maya tomorrow evening,match,8.154563374991994,0,0,8303,345,0.05014,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-037,wake me for the meteor shower on November 8 at night,match,7.2053642079699785,0,0,8301,334,0.049855,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-038,"lunch with sam tmrw at noon at HEB, just half an hour",match,7.472651041985955,0,0,8307,274,0.048385,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-039,put laundry in the dryer in 90 minutes please,match,6.353881666029338,0,0,8301,257,0.04793,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-040,in an hour and a half go pick up my prescription at CVS,match,5.991928874980658,0,0,8303,260,0.048015,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-041,"tmrw 8am coffee with Jo before class, 20 mins",match,8.689662542019505,0,0,8306,256,0.04793,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-042,swing by HEB for snacks the day after tomorrow at 4 in the afternoon,match,5.295235917030368,0,0,8312,268,0.04826,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-043,"every other friday starting nov 13 2026, take the recycling out at 8am",match,6.867462042020634,0,0,8308,300,0.04904,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-044,"last day of each month: send rent receipt to Alex at 6pm, start this month",match,5.602476082975045,0,0,8309,311,0.04932,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-045,quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday,match,6.6767115839757025,0,0,8318,304,0.04919,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-046,"first Saturday in December, help mom move from 9am to noon",match,6.432345833047293,0,0,8303,247,0.04769,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-047,"three days before Christmas 2026 at 5pm, buy wrapping paper",match,5.128598791954573,0,0,8309,258,0.047995,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-048,"two days after Thanksgiving 2026 at 10am, return the folding chairs",error,4.881106375018135,,,8310,306,0.0492,,Expecting value: line 1 column 1 (char 0)
+Claude Opus 4.8,5.0,25.0,1,schedule-049,remind me in 8 hours to check on the bread,match,4.823326957994141,0,0,8299,252,0.047795,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-050,"at midnight tonight, back up the laptop for 30 minutes",match,5.21305612497963,0,0,8305,251,0.0478,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-051,"Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",match,4.499569915991742,0,0,8314,252,0.04787,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-052,"Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",match,3.7664807499968447,0,0,8313,186,0.046215,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-053,"Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",match,5.3183564999490045,0,0,8320,264,0.0482,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-054,"Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",match,5.561000083980616,0,0,8322,431,0.052385,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-055,"Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",match,8.004352457995992,0,0,8338,603,0.056765,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-056,Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.,match,6.633995458018035,0,0,8341,442,0.052755,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-057,"Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",match,6.278738541004714,0,0,8323,376,0.051015,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-058,"Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",match,5.75424733303953,0,0,8353,477,0.05369,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-059,"Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",match,5.618742791994009,0,0,8347,410,0.051985,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-060,asdf qwer zxcv,match,2.7812172080157325,0,0,8296,48,0.04268,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-061,The sky is blue and bananas are yellow.,match,4.171629625023343,0,0,8301,48,0.042705,[],
+Claude Opus 4.8,5.0,25.0,1,schedule-062,What day is tomorrow?,match,3.891670915996656,0,0,8295,48,0.042675,[],
+Llama 3.2,1.0,3.0,1,schedule-001,Food meetings every week on Tuesday at 2pm,error,12.426080041972455,,,2050,502,0.003556,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-002,Lunch tomorrow at noon for 30 minutes,error,8.656072292011231,,,2050,508,0.003574,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-003,Study in 8 hours for 2 hours,error,10.388853000011295,,,2050,705,0.004165,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-004,Call in 8 hours for 30 minutes,error,5.2056000419543125,,,2050,308,0.002974,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-005,Dentist today from 3pm to 4pm,error,35.77633037499618,,,2050,2392,0.009226,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-006,Breakfast today from 8am to 9am,error,6.729353209026158,,,2050,338,0.003064,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-007,Review the day after tomorrow from 10am to 11am,error,10.719973333005328,,,2050,629,0.003937,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-008,Demo in two weeks at 9am for an hour,error,7.678542167006526,,,2050,381,0.003193,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-009,Budget review next Monday from 2pm to 3pm,error,9.135455292009283,,,2050,506,0.003568,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-010,"Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",error,9.686714083014522,,,2050,543,0.003679,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-011,"Party December 31, 2026 at 11pm until January 1, 2027 at 1am",error,11.239242083975114,,,2050,711,0.004183,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-012,"Day off tomorrow, all day",error,9.23044645797927,,,2050,504,0.003562,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-013,"Conference all day November 12 through November 14, 2026, inclusive",error,8.42325604101643,,,2050,422,0.003316,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-014,"Standup every weekday at 9am for 15 minutes starting November 9, 2026",error,11.286585249996278,,,2050,591,0.003823,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-015,"Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",error,10.122522666992154,,,2050,533,0.003649,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-016,"Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",error,9.13285154098412,,,2050,555,0.003715,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-017,"Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",error,8.706437667016871,,,2050,456,0.003418,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-018,Exercise every day at 7am for 30 minutes starting tomorrow for 3 days,error,9.28587266698014,,,2050,488,0.003514,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-019,"Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",error,10.973203541943803,,,2050,526,0.003628,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-020,Call tomorrow from 9am to 10am,error,4.169441999983974,,,2050,144,0.002482,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-021,Call tomorrow from 9am to 10am,error,14.034237749991007,,,2050,790,0.00442,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-022,Check in tomorrow at 10am for an hour,error,8.001729957992211,,,2050,428,0.003334,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-023,Check in in 24 hours for an hour,error,12.787370625010226,,,2050,623,0.003919,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-024,Check in in 8 hours for 30 minutes,error,14.158936041989364,,,2050,733,0.004249,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-025,"Leap day celebration February 29, 2028 from noon to 1pm",error,17.488473999954294,,,2050,1038,0.005164,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-026,Meet tomorrow afternoon,error,8.063721666985657,,,2050,393,0.003229,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-027,Team meeting Tuesday at 2,error,19.354988332954235,,,2050,1164,0.005542,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-028,Dinner on 03/04/2027 at 7pm,error,5.1207649579737335,,,2050,181,0.002593,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-029,"Call November 1, 2026 at 1:30am for 15 minutes",error,9.747780084027909,,,2050,472,0.003466,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-030,"Call March 8, 2026 at 2:30am for 30 minutes",error,9.6284537090105,,,2050,537,0.003661,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-031,"Team meeting February 29, 2027 at noon",error,11.071406416012906,,,2050,621,0.003913,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-032,Meeting tomorrow from 3pm to 2pm,error,8.676132790977135,,,2050,359,0.003127,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-033,remember to bring food to timmy at 2 tomorrow,error,10.14836029097205,,,2050,567,0.003751,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-034,pick up groceries at HEB in 2 hours,error,9.008797833987046,,,2050,476,0.003478,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-035,hey can you remind me to drop the library books off tomorrow morning,error,8.712527416995727,,,2050,474,0.003472,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-036,gotta finish the slides with Maya tomorrow evening,error,5.927312332962174,,,2050,306,0.002968,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-037,wake me for the meteor shower on November 8 at night,error,12.095817958994303,,,2050,699,0.004147,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-038,"lunch with sam tmrw at noon at HEB, just half an hour",error,16.477366459032055,,,2050,967,0.004951,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-039,put laundry in the dryer in 90 minutes please,error,7.917707499989774,,,2050,403,0.003259,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-040,in an hour and a half go pick up my prescription at CVS,error,6.97434079204686,,,2050,279,0.002887,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-041,"tmrw 8am coffee with Jo before class, 20 mins",error,10.759610458044335,,,2050,528,0.003634,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-042,swing by HEB for snacks the day after tomorrow at 4 in the afternoon,error,12.621115625021048,,,2050,574,0.003772,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-043,"every other friday starting nov 13 2026, take the recycling out at 8am",error,15.957759665965568,,,2050,683,0.004099,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-044,"last day of each month: send rent receipt to Alex at 6pm, start this month",error,11.427842167031486,,,2050,482,0.003496,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-045,quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday,error,14.51856483303709,,,2050,567,0.003751,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-046,"first Saturday in December, help mom move from 9am to noon",error,13.290613875025883,,,2050,549,0.003697,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-047,"three days before Christmas 2026 at 5pm, buy wrapping paper",error,9.937754459038842,,,2050,320,0.00301,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-048,"two days after Thanksgiving 2026 at 10am, return the folding chairs",error,7.788291041972116,,,2050,279,0.002887,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-049,remind me in 8 hours to check on the bread,error,12.627324500004761,,,2050,531,0.003643,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-050,"at midnight tonight, back up the laptop for 30 minutes",error,8.662865041056648,,,2050,415,0.003295,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-051,"Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",error,10.621373582980596,,,2050,570,0.00376,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-052,"Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",error,11.259590832982212,,,2050,592,0.003826,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-053,"Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",error,11.35729962500045,,,2050,615,0.003895,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-054,"Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",error,12.704050457978155,,,2050,714,0.004192,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-055,"Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",error,9.629733457986731,,,2050,457,0.003421,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-056,Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.,error,8.667427750013303,,,2050,467,0.003451,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-057,"Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",error,4.867975166998804,,,2050,138,0.002464,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-058,"Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",error,13.344906959042419,,,2050,688,0.004114,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-059,"Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",error,12.856174415966962,,,2050,666,0.004048,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-060,asdf qwer zxcv,error,9.230025540979113,,,2050,485,0.003505,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-061,The sky is blue and bananas are yellow.,error,12.229240709042642,,,2050,638,0.003964,,Expecting value: line 1 column 1 (char 0)
+Llama 3.2,1.0,3.0,1,schedule-062,What day is tomorrow?,error,8.846223000029568,,,2050,384,0.003202,,Expecting value: line 1 column 1 (char 0)
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-001,Food meetings every week on Tuesday at 2pm,match,3.5901727090240456,0,0,5990,254,0.0020663500000000002,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-002,Lunch tomorrow at noon for 30 minutes,match,2.5280182500137016,0,0,5989,222,0.002013275,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-003,Study in 8 hours for 2 hours,match,3.7033895420026965,0,0,5989,217,0.002005025,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-004,Call in 8 hours for 30 minutes,match,4.185952041996643,0,0,5990,219,0.0020086,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-005,Dentist today from 3pm to 4pm,match,3.666125582996756,0,0,5991,226,0.002020425,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-006,Breakfast today from 8am to 9am,match,1.9430064580519684,0,0,5990,222,0.0020135500000000002,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-007,Review the day after tomorrow from 10am to 11am,match,1.9850095410365611,0,0,5995,219,0.002009975,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-008,Demo in two weeks at 9am for an hour,match,2.9745351250167005,0,0,5991,224,0.002017125,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-009,Budget review next Monday from 2pm to 3pm,match,2.145416709012352,0,0,5992,220,0.0020108,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-010,"Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",match,2.0277094999910332,0,0,6006,233,0.0020361000000000003,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-011,"Party December 31, 2026 at 11pm until January 1, 2027 at 1am",match,2.063970875053201,0,0,6010,223,0.0020207000000000003,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-012,"Day off tomorrow, all day",error,2.0639967499882914,,,5986,140,0.0018771500000000002,,"3 validation errors for SchedulingResult
+events.0.start
+  Field required [type=missing, input_value={'summary': 'Day off', 'd...opup', 'minutes': 30}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+events.0.end
+  Field required [type=missing, input_value={'summary': 'Day off', 'd...opup', 'minutes': 30}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/missing
+events.0.date
+  Extra inputs are not permitted [type=extra_forbidden, input_value='2026-11-07', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-013,"Conference all day November 12 through November 14, 2026, inclusive",match,2.268974042031914,0,0,6000,178,0.0019437000000000002,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-014,"Standup every weekday at 9am for 15 minutes starting November 9, 2026",match,3.1015268330229446,0,0,6003,262,0.002083125,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-015,"Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",match,2.0576140419580042,0,0,6008,269,0.0020960500000000003,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-016,"Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",match,3.829764124995563,0,0,6009,259,0.0020798250000000004,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-017,"Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",match,3.2278512089978904,0,0,6007,263,0.002085875,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-018,Exercise every day at 7am for 30 minutes starting tomorrow for 3 days,match,2.15581441600807,0,0,5998,256,0.00207185,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-019,"Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",mismatch,6.554796875047032,0,0,6016,274,0.0021065,"[{""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=TU,TH;FREQ=WEEKLY;UNTIL=20261119T200000Z""], ""actual"": [""RRULE:BYDAY=TU,TH;FREQ=WEEKLY;UNTIL=2026-11-19T20:00:00Z""]}]",
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-020,Call tomorrow from 9am to 10am,match,5.137992458010558,0,0,5991,219,0.002008875,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-021,Call tomorrow from 9am to 10am,match,3.1183598340139724,0,0,5994,223,0.0020163000000000004,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-022,Check in tomorrow at 10am for an hour,match,4.317805959028192,0,0,5991,222,0.002013825,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-023,Check in in 24 hours for an hour,match,3.6592391249723732,0,0,5990,218,0.0020069500000000004,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-024,Check in in 8 hours for 30 minutes,match,4.174793166981544,0,0,5991,218,0.002007225,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-025,"Leap day celebration February 29, 2028 from noon to 1pm",match,3.4731869159732014,0,0,6000,222,0.0020163000000000004,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-026,Meet tomorrow afternoon,match,2.773723541991785,0,0,5983,313,0.002161775,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-027,Team meeting Tuesday at 2,match,2.232307625003159,0,0,5986,222,0.00201245,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-028,Dinner on 03/04/2027 at 7pm,match,1.9535974999889731,0,0,5997,97,0.0018092250000000002,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-029,"Call November 1, 2026 at 1:30am for 15 minutes",match,2.3554460830055177,0,0,6002,128,0.0018617500000000001,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-030,"Call March 8, 2026 at 2:30am for 30 minutes",match,1.9115385839832015,0,0,6002,97,0.0018106,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-031,"Team meeting February 29, 2027 at noon",match,2.049621834012214,0,0,5994,90,0.0017968500000000002,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-032,Meeting tomorrow from 3pm to 2pm,match,1.7464489580015652,0,0,5990,89,0.0017941,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-033,remember to bring food to timmy at 2 tomorrow,match,1.9023599160136655,0,0,5991,234,0.002033625,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-034,pick up groceries at HEB in 2 hours,match,2.1792705840198323,0,0,5990,238,0.0020399500000000004,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-035,hey can you remind me to drop the library books off tomorrow morning,match,2.4867315830197185,0,0,5993,309,0.002157925,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-036,gotta finish the slides with Maya tomorrow evening,match,2.0993087500100955,0,0,5989,311,0.002160125,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-037,wake me for the meteor shower on November 8 at night,match,2.098309083026834,0,0,5992,313,0.00216425,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-038,"lunch with sam tmrw at noon at HEB, just half an hour",match,1.9004824580042623,0,0,5995,233,0.002033075,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-039,put laundry in the dryer in 90 minutes please,match,2.9841214999905787,0,0,5991,223,0.002015475,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-040,in an hour and a half go pick up my prescription at CVS,match,1.9295234170276672,0,0,5993,230,0.002027575,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-041,"tmrw 8am coffee with Jo before class, 20 mins",match,1.8702583750127815,0,0,5995,234,0.0020347250000000002,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-042,swing by HEB for snacks the day after tomorrow at 4 in the afternoon,match,2.041299083037302,0,0,5996,237,0.00203995,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-043,"every other friday starting nov 13 2026, take the recycling out at 8am",match,1.99362524994649,0,0,6002,254,0.00206965,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-044,"last day of each month: send rent receipt to Alex at 6pm, start this month",match,1.9551859999774024,0,0,5999,263,0.002083675,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-045,quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday,match,2.6579687499906868,0,0,6002,266,0.00208945,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-046,"first Saturday in December, help mom move from 9am to noon",match,2.0969739999854937,0,0,5994,223,0.0020163000000000004,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-047,"three days before Christmas 2026 at 5pm, buy wrapping paper",match,1.7854967909515835,0,0,5997,223,0.0020171250000000003,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-048,"two days after Thanksgiving 2026 at 10am, return the folding chairs",match,2.9261821669642814,0,0,5999,249,0.0020605750000000003,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-049,remind me in 8 hours to check on the bread,mismatch,1.9654728330206126,0,0,5992,229,0.00202565,"[{""field"": ""events[0].start"", ""expected"": {""dateTime"": ""2026-11-07T00:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-07T06:00:00+00:00"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-11-07T01:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-07T07:00:00+00:00"", ""timeZone"": ""America/Chicago""}}]",
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-050,"at midnight tonight, back up the laptop for 30 minutes",match,2.5147694159531966,0,0,5993,235,0.0020358250000000002,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-051,"Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",match,1.8780703750089742,0,0,5999,223,0.002017675,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-052,"Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",match,1.8192266250262037,0,0,5998,224,0.00201905,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-053,"Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",match,1.891230084002018,0,0,6005,247,0.002058925,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-054,"Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",match,2.481367959000636,0,0,6003,396,0.002304225,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-055,"Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",match,3.9056470000068657,0,0,6013,565,0.002585825,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-056,Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.,match,2.389130915980786,0,0,6015,398,0.0023108250000000003,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-057,"Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",match,2.1684861250105314,0,0,6017,338,0.002212375,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-058,"Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",match,2.3304770000395365,0,0,6035,423,0.002357575,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-059,"Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",match,2.376476500008721,0,0,6017,373,0.002270125,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-060,asdf qwer zxcv,match,1.7167689169873483,0,0,5987,27,0.0016909750000000002,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-061,The sky is blue and bananas are yellow.,match,1.7130479170009494,0,0,5988,27,0.00169125,[],
+Gemini 3.1 Flash-Lite,0.275,1.65,1,schedule-062,What day is tomorrow?,match,2.3864240419934504,0,0,5984,27,0.00169015,[],
+Claude Haiku 4.5,1.0,5.0,1,schedule-001,Food meetings every week on Tuesday at 2pm,error,2.3809010830009356,,,5998,273,0.007363,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-002,Lunch tomorrow at noon for 30 minutes,error,2.6370093330042437,,,5998,219,0.007093,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-003,Study in 8 hours for 2 hours,error,2.2732312500011176,,,5999,220,0.007099,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-004,Call in 8 hours for 30 minutes,error,2.13096499996027,,,5999,233,0.007164,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-005,Dentist today from 3pm to 4pm,error,2.2484514589887112,,,6000,222,0.00711,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-006,Breakfast today from 8am to 9am,error,2.999897208006587,,,5999,227,0.007134,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-007,Review the day after tomorrow from 10am to 11am,error,2.3681307500228286,,,6001,220,0.007101,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-008,Demo in two weeks at 9am for an hour,error,2.5073425409500487,,,5999,233,0.007164,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-009,Budget review next Monday from 2pm to 3pm,error,2.255363874952309,,,6000,220,0.0071,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-010,"Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",error,2.5174936249968596,,,6011,244,0.007231,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-011,"Party December 31, 2026 at 11pm until January 1, 2027 at 1am",error,2.1958440839662217,,,6014,242,0.007224,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-012,"Day off tomorrow, all day",error,2.503071917046327,,,5994,175,0.006869,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-013,"Conference all day November 12 through November 14, 2026, inclusive",error,2.1037821660283953,,,6005,191,0.00696,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-014,"Standup every weekday at 9am for 15 minutes starting November 9, 2026",error,3.373608125024475,,,6011,286,0.007441,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-015,"Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",error,2.656081916997209,,,6014,292,0.007474,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-016,"Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",error,2.710731958039105,,,6013,268,0.007353,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-017,"Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",error,2.5939668329665437,,,6012,278,0.007402,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-018,Exercise every day at 7am for 30 minutes starting tomorrow for 3 days,error,3.3003906669910066,,,6007,260,0.007307,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-019,"Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",error,2.6503439160296693,,,6025,295,0.0075,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-020,Call tomorrow from 9am to 10am,error,2.4385321250301786,,,5998,228,0.007138,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-021,Call tomorrow from 9am to 10am,error,2.289673875027802,,,6000,222,0.00711,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-022,Check in tomorrow at 10am for an hour,error,4.0057941660052165,,,5998,181,0.006903,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-023,Check in in 24 hours for an hour,error,3.6868495829985477,,,5998,449,0.008243,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-024,Check in in 8 hours for 30 minutes,error,3.261140374990646,,,6000,435,0.008175,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-025,"Leap day celebration February 29, 2028 from noon to 1pm",error,2.6727722919895314,,,6006,236,0.007186,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-026,Meet tomorrow afternoon,error,2.860473791952245,,,5991,331,0.007646,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-027,Team meeting Tuesday at 2,error,2.792376541008707,,,5994,297,0.007479,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-028,Dinner on 03/04/2027 at 7pm,error,1.7953425000305288,,,6003,120,0.006603,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-029,"Call November 1, 2026 at 1:30am for 15 minutes",error,2.8579109580023214,,,6008,231,0.007163,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-030,"Call March 8, 2026 at 2:30am for 30 minutes",error,2.566656665992923,,,6008,187,0.006943,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-031,"Team meeting February 29, 2027 at noon",error,2.027079249965027,,,6000,110,0.00655,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-032,Meeting tomorrow from 3pm to 2pm,error,2.97308529203292,,,5998,132,0.006658,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-033,remember to bring food to timmy at 2 tomorrow,error,2.6898449159925804,,,6000,244,0.00722,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-034,pick up groceries at HEB in 2 hours,error,2.765572125033941,,,6000,245,0.007225,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-035,hey can you remind me to drop the library books off tomorrow morning,error,2.5741262080264278,,,6001,353,0.007766,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-036,gotta finish the slides with Maya tomorrow evening,error,2.687919541960582,,,5997,339,0.007692,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-037,wake me for the meteor shower on November 8 at night,error,2.329601040983107,,,6001,341,0.007706,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-038,"lunch with sam tmrw at noon at HEB, just half an hour",error,2.2064091250067577,,,6004,254,0.007274,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-039,put laundry in the dryer in 90 minutes please,error,3.9736502909800038,,,6002,240,0.007202,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-040,in an hour and a half go pick up my prescription at CVS,error,2.1026420000125654,,,6002,244,0.007222,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-041,"tmrw 8am coffee with Jo before class, 20 mins",error,2.226513666973915,,,6004,246,0.007234,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-042,swing by HEB for snacks the day after tomorrow at 4 in the afternoon,error,2.2976005829987116,,,6006,249,0.007251,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-043,"every other friday starting nov 13 2026, take the recycling out at 8am",error,3.669337874976918,,,6008,288,0.007448,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-044,"last day of each month: send rent receipt to Alex at 6pm, start this month",error,2.1454527500318363,,,6007,275,0.007382,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-045,quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday,error,2.457640749984421,,,6010,290,0.00746,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-046,"first Saturday in December, help mom move from 9am to noon",error,3.2617328750202432,,,6002,237,0.007187,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-047,"three days before Christmas 2026 at 5pm, buy wrapping paper",error,2.3699183330172673,,,6005,245,0.00723,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-048,"two days after Thanksgiving 2026 at 10am, return the folding chairs",error,2.4357148749986663,,,6007,237,0.007192,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-049,remind me in 8 hours to check on the bread,error,2.374836041009985,,,6000,230,0.00715,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-050,"at midnight tonight, back up the laptop for 30 minutes",error,2.252995499991812,,,6001,229,0.007146,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-051,"Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",error,3.232397374988068,,,6008,231,0.007163,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-052,"Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",error,2.20030691701686,,,6008,231,0.007163,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-053,"Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",error,2.5230457080178894,,,6014,262,0.007324,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-054,"Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",error,2.7402868749923073,,,6013,383,0.007928,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-055,"Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",error,2.9453552910126746,,,6021,544,0.008741,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-056,Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.,error,2.513546750007663,,,6025,400,0.008025,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-057,"Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",error,2.717916125024203,,,6020,343,0.007735,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-058,"Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",error,2.4842106249998324,,,6040,430,0.00819,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-059,"Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",error,3.435948541969992,,,6028,382,0.007938,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-060,asdf qwer zxcv,error,1.9976792910019867,,,5997,59,0.006292,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-061,The sky is blue and bananas are yellow.,error,1.5690468330285512,,,5997,59,0.006292,,Expecting value: line 1 column 1 (char 0)
+Claude Haiku 4.5,1.0,5.0,1,schedule-062,What day is tomorrow?,error,1.6037703329930082,,,5993,59,0.006288,,Expecting value: line 1 column 1 (char 0)
+GPT-5.4 mini,0.75,4.5,1,schedule-001,Food meetings every week on Tuesday at 2pm,match,2.008462249999866,0,0,5343,134,0.00461025,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-002,Lunch tomorrow at noon for 30 minutes,match,2.3297220410313457,0,0,5341,119,0.00454125,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-003,Study in 8 hours for 2 hours,mismatch,2.9116209580097347,0,0,5342,116,0.0045285,"[{""field"": ""events[0].start"", ""expected"": {""dateTime"": ""2026-11-07T00:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-07T06:00:00+00:00"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-11-07T02:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-07T08:00:00+00:00"", ""timeZone"": ""America/Chicago""}}]",
+GPT-5.4 mini,0.75,4.5,1,schedule-004,Call in 8 hours for 30 minutes,match,2.3735040000174195,0,0,5342,116,0.0045285,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-005,Dentist today from 3pm to 4pm,match,1.8440163329942152,0,0,5344,115,0.0045255,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-006,Breakfast today from 8am to 9am,match,2.1349068749696016,0,0,5343,114,0.00452025,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-007,Review the day after tomorrow from 10am to 11am,match,2.1218639999860898,0,0,5346,118,0.0045405,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-008,Demo in two weeks at 9am for an hour,match,2.1324821659945883,0,0,5344,118,0.004539,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-009,Budget review next Monday from 2pm to 3pm,match,1.9968244159827009,0,0,5345,115,0.00452625,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-010,"Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",match,2.369155791006051,0,0,5356,129,0.0045975,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-011,"Party December 31, 2026 at 11pm until January 1, 2027 at 1am",match,2.925056709034834,0,0,5357,114,0.00453075,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-012,"Day off tomorrow, all day",match,2.7869127920130268,0,0,5339,82,0.00437325,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-013,"Conference all day November 12 through November 14, 2026, inclusive",match,1.7541415830492042,0,0,5349,82,0.00438075,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-014,"Standup every weekday at 9am for 15 minutes starting November 9, 2026",match,2.204748332966119,0,0,5353,146,0.00467175,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-015,"Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",match,2.091544458991848,0,0,5358,151,0.004698,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-016,"Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",match,2.5116607500240207,0,0,5358,139,0.004644,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-017,"Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",match,3.471928667044267,0,0,5356,142,0.004656,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-018,Exercise every day at 7am for 30 minutes starting tomorrow for 3 days,match,3.0200392499682494,0,0,5350,137,0.004629,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-019,"Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",mismatch,2.023733958019875,0,0,5363,154,0.00471525,"[{""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=TU,TH;FREQ=WEEKLY;UNTIL=20261119T200000Z""], ""actual"": [""RRULE:BYDAY=TU,TH;FREQ=WEEKLY;UNTIL=20261120T200000Z""]}]",
+GPT-5.4 mini,0.75,4.5,1,schedule-020,Call tomorrow from 9am to 10am,match,2.07833779102657,0,0,5344,116,0.00453,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-021,Call tomorrow from 9am to 10am,match,2.3596448749885894,0,0,5345,122,0.00455775,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-022,Check in tomorrow at 10am for an hour,match,2.4075633749598637,0,0,5343,120,0.00454725,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-023,Check in in 24 hours for an hour,match,2.0483766249963082,0,0,5342,117,0.004533,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-024,Check in in 8 hours for 30 minutes,match,4.716902667016257,0,0,5343,117,0.00453375,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-025,"Leap day celebration February 29, 2028 from noon to 1pm",match,2.2875006669783033,0,0,5349,123,0.00456525,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-026,Meet tomorrow afternoon,mismatch,3.741841083043255,0,0,5336,118,0.004533,"[{""field"": ""temporalWindow"", ""expected"": {""start"": ""2026-11-07T18:00:00+00:00"", ""end"": ""2026-11-08T00:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": null}]",
+GPT-5.4 mini,0.75,4.5,1,schedule-027,Team meeting Tuesday at 2,match,7.266327040968463,0,0,5339,123,0.00455775,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-028,Dinner on 03/04/2027 at 7pm,match,1.961361332971137,0,0,5346,65,0.004302,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-029,"Call November 1, 2026 at 1:30am for 15 minutes",match,3.215297333023045,0,0,5351,96,0.00444525,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-030,"Call March 8, 2026 at 2:30am for 30 minutes",match,2.6927558329771273,0,0,5351,79,0.00436875,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-031,"Team meeting February 29, 2027 at noon",match,2.7226805000100285,0,0,5344,65,0.0043005,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-032,Meeting tomorrow from 3pm to 2pm,match,2.723802624968812,0,0,5343,80,0.00436725,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-033,remember to bring food to timmy at 2 tomorrow,match,2.660417500010226,0,0,5344,121,0.0045525,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-034,pick up groceries at HEB in 2 hours,match,4.685633790970314,0,0,5343,125,0.00456975,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-035,hey can you remind me to drop the library books off tomorrow morning,mismatch,3.3775349580100738,0,0,5346,120,0.0045495,"[{""field"": ""temporalWindow"", ""expected"": {""start"": ""2026-11-07T12:00:00+00:00"", ""end"": ""2026-11-07T18:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": null}]",
+GPT-5.4 mini,0.75,4.5,1,schedule-036,gotta finish the slides with Maya tomorrow evening,mismatch,3.8224330410012044,0,0,5342,124,0.0045645,"[{""field"": ""temporalWindow"", ""expected"": {""start"": ""2026-11-08T00:00:00+00:00"", ""end"": ""2026-11-08T06:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": null}]",
+GPT-5.4 mini,0.75,4.5,1,schedule-037,wake me for the meteor shower on November 8 at night,mismatch,2.805174667038955,0,0,5345,125,0.00457125,"[{""field"": ""temporalWindow"", ""expected"": {""start"": ""2026-11-09T02:00:00+00:00"", ""end"": ""2026-11-09T06:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": null}]",
+GPT-5.4 mini,0.75,4.5,1,schedule-038,"lunch with sam tmrw at noon at HEB, just half an hour",match,3.3117455830215476,0,0,5350,131,0.004602,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-039,put laundry in the dryer in 90 minutes please,match,5.938698041951284,0,0,5343,121,0.00455175,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-040,in an hour and a half go pick up my prescription at CVS,match,2.3855645410367288,0,0,5346,125,0.004572,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-041,"tmrw 8am coffee with Jo before class, 20 mins",match,3.187258500023745,0,0,5347,128,0.00458625,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-042,swing by HEB for snacks the day after tomorrow at 4 in the afternoon,match,5.791142792033497,0,0,5350,132,0.0046065,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-043,"every other friday starting nov 13 2026, take the recycling out at 8am",match,2.7626462079933845,0,0,5352,148,0.00468,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-044,"last day of each month: send rent receipt to Alex at 6pm, start this month",match,2.109518749988638,0,0,5352,172,0.004788,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-045,quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday,match,3.1443418340058997,0,0,5352,147,0.0046755,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-046,"first Saturday in December, help mom move from 9am to noon",match,1.9141719590406865,0,0,5347,119,0.00454575,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-047,"three days before Christmas 2026 at 5pm, buy wrapping paper",match,1.8298604580340907,0,0,5348,119,0.0045465,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-048,"two days after Thanksgiving 2026 at 10am, return the folding chairs",match,2.125630791008007,0,0,5349,154,0.00470475,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-049,remind me in 8 hours to check on the bread,mismatch,2.297041915997397,0,0,5345,123,0.00456225,"[{""field"": ""events[0].start"", ""expected"": {""dateTime"": ""2026-11-07T00:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-07T04:00:00+00:00"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-11-07T01:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-07T05:00:00+00:00"", ""timeZone"": ""America/Chicago""}}]",
+GPT-5.4 mini,0.75,4.5,1,schedule-050,"at midnight tonight, back up the laptop for 30 minutes",match,2.1213658330379985,0,0,5345,118,0.00453975,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-051,"Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",match,2.0697934170020744,0,0,5351,116,0.00453525,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-052,"Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",match,2.261063708050642,0,0,5351,116,0.00453525,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-053,"Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",match,3.3212363749626093,0,0,5357,133,0.00461625,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-054,"Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",match,2.503644499985967,0,0,5356,205,0.0049395,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-055,"Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",match,2.98979204200441,0,0,5364,288,0.005319,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-056,Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.,match,2.184385000029579,0,0,5365,207,0.00495525,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-057,"Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",match,3.237413958995603,0,0,5364,169,0.0047835,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-058,"Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",match,2.588290916988626,0,0,5380,228,0.005061,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-059,"Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",match,3.3357457079691812,0,0,5368,197,0.0049125,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-060,asdf qwer zxcv,match,1.7411280830274336,0,0,5339,29,0.00413475,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-061,The sky is blue and bananas are yellow.,match,1.5317666670307517,0,0,5341,29,0.00413625,[],
+GPT-5.4 mini,0.75,4.5,1,schedule-062,What day is tomorrow?,match,1.7313365410082042,0,0,5337,29,0.00413325,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-001,Food meetings every week on Tuesday at 2pm,error,6.7798292500083335,,,6027,682,0.028311,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-002,Lunch tomorrow at noon for 30 minutes,match,4.087990583968349,0,0,6027,364,0.023541,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-003,Study in 8 hours for 2 hours,match,7.61523641704116,0,0,6028,513,0.025779,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-004,Call in 8 hours for 30 minutes,error,8.611736625025515,,,6028,727,0.028989,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-005,Dentist today from 3pm to 4pm,match,3.672703000018373,0,0,6029,322,0.022917,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-006,Breakfast today from 8am to 9am,match,4.904468333988916,0,0,6028,437,0.024639,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-007,Review the day after tomorrow from 10am to 11am,match,4.2016219169599935,0,0,6030,426,0.02448,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-008,Demo in two weeks at 9am for an hour,match,4.161155208013952,0,0,6028,374,0.023694,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-009,Budget review next Monday from 2pm to 3pm,error,5.180455374997109,,,6029,520,0.025887,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-010,"Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",match,4.336896708002314,0,0,6040,430,0.02457,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-011,"Party December 31, 2026 at 11pm until January 1, 2027 at 1am",match,3.781356625026092,0,0,6043,365,0.023604,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-012,"Day off tomorrow, all day",match,4.365482874971349,0,0,6023,192,0.020949,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-013,"Conference all day November 12 through November 14, 2026, inclusive",match,3.2545654590358026,0,0,6034,249,0.021837,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-014,"Standup every weekday at 9am for 15 minutes starting November 9, 2026",error,6.712253208970651,,,6040,681,0.028335,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-015,"Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",match,8.25441429199418,0,0,6043,756,0.029469,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-016,"Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",error,7.354054542025551,,,6042,708,0.028746,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-017,"Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",match,6.212796124978922,0,0,6041,578,0.026793,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-018,Exercise every day at 7am for 30 minutes starting tomorrow for 3 days,error,8.3594954580185,,,6036,946,0.032298,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-019,"Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",error,8.994204125017859,,,6054,1067,0.034167,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-020,Call tomorrow from 9am to 10am,error,5.146972417016514,,,6027,411,0.024246,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-021,Call tomorrow from 9am to 10am,match,5.817593333020341,0,0,6029,470,0.025137,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-022,Check in tomorrow at 10am for an hour,match,4.902770791028161,0,0,6027,444,0.024741,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-023,Check in in 24 hours for an hour,error,7.493081708962563,,,6027,772,0.029661,,Extra data: line 32 column 1 (char 664)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-024,Check in in 8 hours for 30 minutes,error,7.617612708010711,,,6029,796,0.030027,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-025,"Leap day celebration February 29, 2028 from noon to 1pm",match,3.854897082957905,0,0,6035,382,0.023835,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-026,Meet tomorrow afternoon,match,4.779343542002607,0,0,6020,516,0.0258,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-027,Team meeting Tuesday at 2,error,5.615517792000901,,,6023,583,0.026814,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-028,Dinner on 03/04/2027 at 7pm,match,3.2974128340138122,0,0,6032,152,0.020376,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-029,"Call November 1, 2026 at 1:30am for 15 minutes",match,4.614788000006229,0,0,6037,362,0.023541,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-030,"Call March 8, 2026 at 2:30am for 30 minutes",match,3.820070250018034,0,0,6037,263,0.022056,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-031,"Team meeting February 29, 2027 at noon",match,2.9427373340004124,0,0,6029,180,0.020787,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-032,Meeting tomorrow from 3pm to 2pm,match,4.014790916000493,0,0,6027,298,0.022551,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-033,remember to bring food to timmy at 2 tomorrow,match,5.690684999979567,0,0,6029,452,0.024867,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-034,pick up groceries at HEB in 2 hours,match,7.140467084012926,0,0,6029,592,0.026967,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-035,hey can you remind me to drop the library books off tomorrow morning,match,6.244723500043619,0,0,6030,572,0.02667,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-036,gotta finish the slides with Maya tomorrow evening,match,5.743145833024755,0,0,6026,551,0.026343,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-037,wake me for the meteor shower on November 8 at night,match,6.34085929201683,0,0,6030,632,0.02757,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-038,"lunch with sam tmrw at noon at HEB, just half an hour",match,7.009413667023182,0,0,6033,481,0.025314,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-039,put laundry in the dryer in 90 minutes please,match,4.247546416998375,0,0,6031,387,0.023898,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-040,in an hour and a half go pick up my prescription at CVS,match,6.8508872499805875,0,0,6031,521,0.025908,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-041,"tmrw 8am coffee with Jo before class, 20 mins",error,5.1315074160229415,,,6033,419,0.024384,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-042,swing by HEB for snacks the day after tomorrow at 4 in the afternoon,error,6.291416457970627,,,6035,638,0.027675,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-043,"every other friday starting nov 13 2026, take the recycling out at 8am",match,6.605378417007159,0,0,6037,576,0.026751,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-044,"last day of each month: send rent receipt to Alex at 6pm, start this month",error,8.686492708977312,,,6036,837,0.030663,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-045,quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday,error,8.415188417013269,,,6039,825,0.030492,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-046,"first Saturday in December, help mom move from 9am to noon",match,4.810245042026509,0,0,6031,398,0.024063,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-047,"three days before Christmas 2026 at 5pm, buy wrapping paper",match,3.832370040996466,0,0,6034,336,0.023142,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-048,"two days after Thanksgiving 2026 at 10am, return the folding chairs",match,4.525882875022944,0,0,6036,419,0.024393,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-049,remind me in 8 hours to check on the bread,match,6.414183124958072,0,0,6029,535,0.026112,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-050,"at midnight tonight, back up the laptop for 30 minutes",match,5.904774833004922,0,0,6030,449,0.024825,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-051,"Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",match,4.306386417010799,0,0,6037,402,0.024141,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-052,"Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",match,12.23762374999933,0,0,6037,409,0.024246,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-053,"Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",match,5.762339874985628,0,0,6043,496,0.025569,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-054,"Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",match,3.7729475420201197,0,0,6042,402,0.024156,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-055,"Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",match,5.6372691669967026,0,0,6050,808,0.03027,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-056,Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.,error,6.560767833027057,,,6054,666,0.028152,,Expecting value: line 1 column 1 (char 0)
+Claude Sonnet 4.6,3.0,15.0,1,schedule-057,"Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",match,5.626091709011234,0,0,6049,558,0.026517,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-058,"Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",match,6.336754333984572,0,0,6069,778,0.029877,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-059,"Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",match,4.752560332999565,0,0,6057,590,0.027021,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-060,asdf qwer zxcv,match,2.0172138339839876,0,0,6026,46,0.018768,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-061,The sky is blue and bananas are yellow.,match,2.102702042029705,0,0,6026,46,0.018768,[],
+Claude Sonnet 4.6,3.0,15.0,1,schedule-062,What day is tomorrow?,match,3.138595999975223,0,0,6022,46,0.018756,[],

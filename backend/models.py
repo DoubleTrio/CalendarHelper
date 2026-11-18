@@ -1,5 +1,5 @@
 from datetime import date as CalendarDate
-from typing import Literal, Optional
+from typing import Annotated, Literal, Optional
 
 from pydantic import AwareDatetime, BaseModel, ConfigDict, Field, field_validator, model_validator
 
@@ -20,9 +20,13 @@ class TextRequest(EventContext):
             raise ValueError("Text must not be blank")
         return text
 
+# Means that we don't allow extra fields not defined in the model
+class SchedulingOutput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
 
 # Validate LLM JSON before returning it from /text.
-class EventBoundary(BaseModel):
+class EventBoundary(SchedulingOutput):
     date: Optional[CalendarDate] = None
     dateTime: Optional[AwareDatetime] = None
     timeZone: Optional[str] = None
@@ -36,23 +40,23 @@ class EventBoundary(BaseModel):
         return self
 
 
-class ReminderOverride(BaseModel):
+class ReminderOverride(SchedulingOutput):
     method: Literal["popup", "email"]
     minutes: int = Field(strict=True, ge=0, le=40320)
 
 
-class EventReminders(BaseModel):
+class EventReminders(SchedulingOutput):
     useDefault: Literal[False]
     overrides: list[ReminderOverride] = Field(max_length=5)
 
 
-class CalendarEvent(BaseModel):
-    summary: str = Field(min_length=1)
+class CalendarEvent(SchedulingOutput):
+    summary: str = Field(min_length=1, max_length=200)
     start: EventBoundary
     end: EventBoundary
-    location: Optional[str] = None
-    description: Optional[str] = None
-    recurrence: Optional[list[str]] = None
+    location: Optional[str] = Field(default=None, max_length=500)
+    description: Optional[str] = Field(default=None, max_length=5000)
+    recurrence: Optional[list[Annotated[str, Field(max_length=500)]]] = Field(default=None, max_length=5)
     reminders: EventReminders = Field(default_factory=lambda: EventReminders(
         useDefault=False, overrides=[ReminderOverride(method="popup", minutes=30)]
     ))
@@ -68,17 +72,17 @@ class CalendarEvent(BaseModel):
         return self
 
 
-class TemporalWindow(BaseModel):
+class TemporalWindow(SchedulingOutput):
     start: AwareDatetime
     end: AwareDatetime
     timeZone: str
 
 
-class SchedulingResult(BaseModel):
+class SchedulingResult(SchedulingOutput):
     status: SchedulingStatus
     events: list[CalendarEvent] = Field(max_length=MAX_EVENTS_PER_REQUEST)
-    assumptions: list[str] = Field(default_factory=list)
-    clarifications: list[str]
+    assumptions: list[Annotated[str, Field(max_length=1000)]] = Field(default_factory=list, max_length=10)
+    clarifications: list[Annotated[str, Field(max_length=500)]] = Field(max_length=10)
     temporalWindow: Optional[TemporalWindow] = None
 
     @model_validator(mode="after")

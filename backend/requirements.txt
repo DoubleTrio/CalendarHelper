@@ -6,6 +6,9 @@ tzdata
 google-genai
 torch>=2.0
 numpy
+pandas
+seaborn
+matplotlib
 opencv-python
 requests
 python-dotenv

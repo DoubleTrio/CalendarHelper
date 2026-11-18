@@ -17,12 +17,12 @@ BACKEND_DIR = Path(__file__).parent
 
 load_dotenv(BACKEND_DIR / ".env")
 SYSTEM_PROMPT = (BACKEND_DIR / "prompts" / "scheduling.txt").read_text()
+INPUT_SAFETY_PROMPT = (BACKEND_DIR / "prompts" / "input_safety.txt").read_text()
 NO_CLARIFICATIONS_PROMPT = (BACKEND_DIR / "prompts" / "no_clarifications.txt").read_text()
 DEFAULT_MODEL = "protected.gemini-3.1-flash-lite"
 
 
 def send_request(path: str, payload=None):
-    """Show useful API errors without printing the authorization header."""
     api_key = os.environ.get("TAMUS_AI_CHAT_API_KEY", "").strip()
     if not api_key:
         raise ValueError("Set TAMUS_AI_CHAT_API_KEY in this terminal first")
@@ -65,10 +65,13 @@ def schedule(text: str, context: EventContext, model: str, *, no_clarifications:
                 "\nACTIVE MODE: clarification questions are ENABLED. For an ambiguous numeric "
                 "date such as 03/04/2027, do not assume US formatting from the timezone. "
                 "Return needs_clarification, events: [], and ask which date. "
-                "The no-clarifications repair policy is NOT active.\n")},
+                "The no-clarifications repair policy is NOT active.\n") + "\n" + INPUT_SAFETY_PROMPT},
             {"role": "user", "content": json.dumps({
-                "text": text,
-                "context": context.model_dump(mode="json"),
+                "sourceText": text,
+                "context": {
+                    "referenceTime": context.referenceTime.isoformat(),
+                    "timeZone": context.timeZone,
+                },
                 "derivedReference": derived_reference,
             })},
         ],
