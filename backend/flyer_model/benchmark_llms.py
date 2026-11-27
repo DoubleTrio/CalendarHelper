@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Benchmark several LLMs (through the TAMUS AI Chat API) against OUR model on the same labelled flyers.
+"""Benchmark several LLMs (through the TAMUS AI Chat API) against Calendar Helper on the same labelled flyers.
 
 Same image set, same labels, same prompt and same scoring as before (the scoring and the labels-file reader are imported
 from test_model.py, so nothing is re-implemented). "description" is NOT scored for any model (SKIP_FIELDS in test_model.py).
@@ -10,7 +10,7 @@ SETUP (PowerShell):
     $env:TAMUS_AI_CHAT_API_ENDPOINT = "https://chat-api.tamu.ai"
     python -m pip install requests matplotlib
 
-STEP 1  test our model exactly as before (test_model.py is unchanged):
+STEP 1  test Calendar Helper exactly as before (test_model.py is unchanged):
     python test_model.py --images my_test_flyers --labels labels.csv --ref-date 2026-11-10 --out test_results
 
 STEP 2  check which model ids your key can use (the ids in MODELS below must match):
@@ -19,7 +19,7 @@ STEP 2  check which model ids your key can use (the ids in MODELS below must mat
 STEP 3  cheap smoke test on 3 flyers (look at the cost per flyer it prints):
     python benchmark_llms.py --images my_test_flyers --labels labels.csv --ref-date 2026-11-10 --limit 3 --out smoke
 
-STEP 4  the real run (all LLMs + our model, tables and charts):
+STEP 4  the real run (all LLMs + Calendar Helper, tables and charts):
     python benchmark_llms.py --images my_test_flyers --labels labels.csv --ref-date 2026-11-10 --our-model-dir test_results
 
 OTHER OPTIONS
@@ -36,7 +36,7 @@ OUTPUT (in --out, default benchmark_results/):
 
 COST = input_tokens * input_price / 1,000,000 + output_tokens * output_price / 1,000,000, with the token counts the API
 reports for each call (the image is part of the input tokens; "thinking" tokens of reasoning models count as output tokens).
-Our model runs locally, so its cost is shown as $0.
+Calendar Helper runs locally, so its cost is shown as $0.
 """
 import argparse
 import base64
@@ -60,12 +60,12 @@ import requests
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import test_model as T                                                            # scoring + labels reader: the SAME tests as for our model
+import test_model as T                                                            # scoring + labels reader: the SAME tests as for Calendar Helper
 
 # ----------------------------------------------------------------------------------------------- settings you may edit
 SKIP_FIELDS = T.SKIP_FIELDS                         # fields left out of the scoring: set in test_model.py, so both scripts always agree
 SCORED_FIELDS = tuple(f for f in T.FIELDS if f not in SKIP_FIELDS)
-OUR_LABEL = "our model"
+OUR_LABEL = "Calendar Helper"
 
 # label shown in the charts, API id, price in $ per 1M tokens (input, output) from your organization's price list
 MODELS = [
@@ -351,8 +351,22 @@ def _legend(fig, runs, plt):
     for r in runs:
         if r["family"] not in fams:
             fams.append(r["family"])
-    fig.legend(handles=[Patch(color=FAMILY_COLORS.get(f, "#888"), label="our model" if f == "Ours" else f) for f in fams],
+    fig.legend(handles=[Patch(color=FAMILY_COLORS.get(f, "#888"), label="Calendar Helper" if f == "Ours" else f) for f in fams],
                loc="lower center", ncol=len(fams), fontsize=10, frameon=False)
+
+
+def _save_fig(fig, path):
+    """savefig, but if Windows refuses to write that file (often because it is open in a viewer/preview or being synced by
+    OneDrive) save under a new name instead of crashing; returns the path actually written"""
+    try:
+        fig.savefig(path, dpi=130)
+        return path
+    except OSError as e:
+        path = Path(path)
+        alt = path.with_name(f"{path.stem}_{time.strftime('%H%M%S')}{path.suffix}")
+        print(f"Could not write {path} ({e}); saving as {alt} instead. Close the old file if it is open in another program.")
+        fig.savefig(alt, dpi=130)
+        return alt
 
 
 def plot_overview(runs, path):
@@ -403,6 +417,7 @@ def plot_overview(runs, path):
             ax.scatter([statistics.mean(t)], [y], marker="D", s=55, color="white", edgecolor="k", zorder=3)
     if allt and max(allt) / max(min(allt), 1e-6) > 20:
         ax.set_xscale("log")
+    T._plain_axis(ax, "x")                                                      # 0.1, 1, 10 instead of 10^-1, 10^0, 10^1
     ax.set_yticks(ys)
     ax.set_yticklabels([f"{r['label']}\nmean {r['summary']['sec_mean']:.2f} s" for r in runs], fontsize=8)
     ax.invert_yaxis()
@@ -424,12 +439,29 @@ def plot_overview(runs, path):
     ax.set_title("Cost (from the tokens each call used)")
 
     n = runs[0]["summary"]["n"]
-    fig.suptitle(f"Flyer reader: our model vs LLMs on {n} labelled flyers  (scored on {', '.join(SCORED_FIELDS)})", fontsize=13)
+    fig.suptitle(f"Flyer reader: Calendar Helper vs LLMs on {n} labelled flyers  (scored on {', '.join(SCORED_FIELDS)})", fontsize=13)
     _legend(fig, runs, plt)
     fig.tight_layout(rect=(0, 0.04, 1, 0.97))
-    fig.savefig(path, dpi=130)
+    path = _save_fig(fig, path)
     plt.close(fig)
     print(f"Saved chart {path}")
+
+
+def _dollar_axis(ax, axis="x", min_tick=0.0):
+    """label a money axis with real dollar amounts ($0, $1, $5, $20 ...) instead of 10^x; on a symlog axis it picks tidy 1-2-5 ticks"""
+    import math
+    from matplotlib.ticker import FixedLocator, FuncFormatter, NullFormatter
+
+    def money(v, _pos=None):
+        return f"${v:,.0f}" if abs(v - round(v)) < 1e-9 else f"${v:,.2f}"
+    target = ax.xaxis if axis == "x" else ax.yaxis
+    if target.get_scale() == "symlog":
+        hi = (ax.get_xlim() if axis == "x" else ax.get_ylim())[1]
+        ticks = [0.0] + [round(m * 10.0 ** k, 6) for k in range(-3, math.ceil(math.log10(hi)) + 1) for m in (1, 2, 5)
+                         if min_tick <= round(m * 10.0 ** k, 6) <= hi]
+        target.set_major_locator(FixedLocator(ticks))
+        target.set_minor_formatter(NullFormatter())
+    target.set_major_formatter(FuncFormatter(money))
 
 
 def plot_tradeoffs(runs, path):
@@ -449,8 +481,9 @@ def plot_tradeoffs(runs, path):
     if positive:
         ax.set_xscale("symlog", linthresh=min(positive) / 2)
         ax.set_xlim(left=0, right=max(positive) * 2.5)
+    _dollar_axis(ax, "x", min_tick=min(positive) / 2 if positive else 0)
     ax.set_ylim(lo, 102)
-    ax.set_xlabel("US dollars per 1,000 flyers  (log scale; our model = $0)")
+    ax.set_xlabel("US dollars per 1,000 flyers  (log scale; Calendar Helper = $0)")
     ax.set_ylabel("average accuracy per flyer (%)")
     ax.set_title("Accuracy vs cost  (top-left is best)")
     ax.grid(alpha=0.3)
@@ -463,6 +496,7 @@ def plot_tradeoffs(runs, path):
     times = [r["summary"]["sec_mean"] for r in runs]
     if max(times) / max(min(times), 1e-6) > 20:
         ax.set_xscale("log")
+    T._plain_axis(ax, "x")
     ax.set_ylim(lo, 102)
     ax.set_xlabel("mean seconds per flyer")
     ax.set_ylabel("average accuracy per flyer (%)")
@@ -471,7 +505,7 @@ def plot_tradeoffs(runs, path):
 
     _legend(fig, runs, plt)
     fig.tight_layout(rect=(0, 0.05, 1, 1))
-    fig.savefig(path, dpi=130)
+    path = _save_fig(fig, path)
     plt.close(fig)
     print(f"Saved chart {path}")
 

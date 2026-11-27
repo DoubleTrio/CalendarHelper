@@ -1,0 +1,51 @@
+{
+  "examples": 40,
+  "crashed": 0,
+  "overall_accuracy_per_example": 71.00394378747353,
+  "perfect_examples": 10.0,
+  "fields": {
+    "title": {
+      "n": 40,
+      "exact": 40.0,
+      "score": 69.41337437359108
+    },
+    "date": {
+      "n": 32,
+      "exact": 65.625,
+      "score": 65.625
+    },
+    "start_time": {
+      "n": 34,
+      "exact": 58.8235294117647,
+      "score": 58.8235294117647
+    },
+    "end_time": {
+      "n": 18,
+      "exact": 22.22222222222222,
+      "score": 22.22222222222222
+    },
+    "location": {
+      "n": 36,
+      "exact": 44.44444444444444,
+      "score": 69.09365169535556
+    },
+    "contact": {
+      "n": 40,
+      "exact": 75.0,
+      "score": 86.92178304054387
+    },
+    "recurring": {
+      "n": 40,
+      "exact": 95.0,
+      "score": 95.0
+    }
+  },
+  "seconds": {
+    "mean": 0.10311379750492052,
+    "median": 0.09956260002218187,
+    "fastest": 0.08030849997885525,
+    "slowest": 0.15318749996367842,
+    "total": 4.1245519001968205
+  },
+  "engine": "mine"
+}

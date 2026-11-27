@@ -1,0 +1,404 @@
+﻿image,source_file,status,problems,notes
+web_8e91e0f60f.jpg,0023fbe5102267f9831c08756bc91f87a1c43da023c4bec69025609c52407ee5.jpg,ok,,"box 3: OCR read 'Ye', model says ""'ve"" | box 10: OCR read '1', model says '?' | box 21: OCR read 'Jeeree.', model says 'keeping' | OCR missed other: 'THE LINCOLN LODGE'"
+web_39f15233d4.jpg,03634634a6a81337be96f571481c1e3666d14175b86940bebcc665b23c124bac.jpg,ok,,"box 2: OCR read 'Fiuia', model says 'PLUTO' | box 3: OCR read '51', model says 'SATURDAYS' | box 12: OCR read '$ T |', model says 'ST' | year not printed"
+web_a476d5f05b.jpg,03b0507f782325ed80aabd53f45b37f0b7163f045ecd69af8807649192c15a37.jpg,ok,,no date line found
+web_b80486f07e.jpg,04150582fd966d16f1f6f5ef6d23b9f81161be765752f9e324e8c8368f20a946.jpg,ok,,"box 2: OCR read 'glovwl', model says 'Gloria!' | year not printed"
+web_c129a931ba.jpg,06379d5d525ed32ceaf6a200b2035eeedae71b66039717a1a14d3d908f3a3892.jpg,ok,,
+web_43b2707022.jpg,07ad310ec4ba0ae05e23a3d11b5daa1e44ec0547f7695210539f3e276163d630.jpg,ok,,OCR missed other: '•' | OCR missed other: '•'
+web_3865ed9caf.jpg,08e1c8a0456a0d40211561fe2314e985bad7101ca1567e8bd3fa0f9e8e52046b.jpg,ok,,
+web_768df2362c.jpg,0a2d5ae7611e856b00328105403f3ff09408beffef8cb56844c0eb7bc6688b3f.jpg,ok,,"box 16: OCR read 'RILh}', model says 'RIBS' | box 17: OCR read 'celC', model says 'COACH' | year not printed"
+web_e4a0ef6373.jpg,0aa32b625eee0ae2abb9bc6f8b9ee2090e22d863a8f66425b9309adc537e1228.jpg,ok,,"box 1: OCR read 'R', model says 'P' | box 29: OCR read 'V', model says 'W'"
+web_6ca8cacc57.jpg,0b4b0d820e737641143d081e2d1a9e0e4c90805ace7568f8ccaccfa76bcd94b8.jpg,ok,,no date line found
+web_8b887adfef.jpg,0bf54ebe7a45cbac70915278beb3ba9d08e1a606f79079117b7cbc8329007498.jpg,flagged,OCR missed title: 'FRIENDSGIVING',year not printed
+web_03c8e887fa.jpg,0cefad72738e57f03d436cfac43038c7746315cad7d1d6ffc7631ae26d4f5f42.jpg,flagged,OCR missed title: 'FIREFIGHTER' | OCR missed title: 'Calendar Night',year not printed
+web_1a533594a2.jpg,10a43ac31b817b1a1d822d59d773e73c6a558a3b043ea57d653a414c28800cfd.jpg,ok,,year not printed
+web_a619edb59e.jpg,11000db31bcf30bb8b03ea9bd1ddc704b1ca821ed366fbee20dc737177d0928e.jpg,ok,,"box 2: OCR read 'PMOH', model says 'PITCH' | box 17: OCR read '0', model says ""Nobody's Darling"""
+web_fb1bd2a849.jpg,1284265557b946bbe44cac202320b1d5899407cda4ceb6591a0216b80621179f.jpg,ok,,"box 0: OCR read 'BOC', model says 'WEL' | box 3: OCR read 'VEC', model says 'Fabulous' | year not printed"
+web_b20a1c6a9b.jpg,153a61ad0769f57c7361c8f2e91aed7215cced463c18714d7a6eb35ccb1935b4.jpg,ok,,year not printed
+web_12b2677bf2.jpg,154b54eabf168abb83151a0a231cadc34370fe6ed244d588b776f8344b0cf838.jpg,ok,,"box 5: OCR read '5', model says '–' | box 7: OCR read '-', model says '–' | box 12: OCR read '_', model says '–' | year not printed"
+web_3f80b71033.jpg,16b4ac8eed53d9c374d2102daa121b42c4d3fec1a71ebddf1a93464b1e22dd66.jpg,ok,,year not printed
+web_524d6213aa.jpg,16c76f4545095276f694a570228e3db39204e57624505442da8637c4701e5e98.jpg,flagged,flyer prints weekday 'W E D N E S D A Y' but 2026-11-25 is a Wednesday,"box 2: OCR read 'SHORSSISN', model says 'VERSES SHOWDOWN' | box 16: OCR read 'Sihca', model says 'DJ SWAGG'"
+web_afa0f9a511.jpg,16d55f43fd5cd0f0413b7e127e0ea60eb42c88119b50cde3b180379e13d1d920.jpg,ok,,"box 1: OCR read 'N', model says 'H' | year not printed"
+web_b7ea38f8f7.jpg,16f312ce24252d90d2f42e6b6984b2d8ac1952da7b8e32ab6a5eec03dc5f9f5d.jpg,ok,,
+web_923ec01d60.jpg,17744aca11e938d56059afea9b09c111d9968f62d168c232912eaac30c6221b5.jpg,flagged,"OCR missed day: 'SATURDAY' | OCR missed title: 'OR' | OCR missed location: 'CLUB' | OCR missed location: '8101 BEACH BLVD' | OCR missed location: 'JACKSONVILLE, FL 32216'","box 0: OCR read 'YhINe', model says 'All We' | box 10: OCR read 'JI', model says 'JPT' | year not printed"
+web_60a0076fdc.jpg,177a8effd8949ae7bb9218ab6afe21bb408c94b6a980e28066d0bf99e2f8cf26.jpg,ok,,"box 11: OCR read 'Ofsttactot', model says 'Instructor -' | box 18: OCR read 'Sbeclolm', model says 'Check-In:'"
+web_1f949fab8f.jpg,192ec8a8264db48a1694f65c11556b82c91eaecc8443f36bb2d1e9228e916937.jpg,flagged,model text differs a lot from the OCR text on 23 of 38 boxes (OCR may be poor on this flyer),"box 0: OCR read '<72 <edSCcc', model says 'The Tea Terrace' | box 5: OCR read 'STA', model says '5TH' | box 9: OCR read 'E""cy', model says 'Enjoy' | box 10: OCR read '2', model says 'an' | box 11: OCR read '~', model says 'enchanting' | box 12: OCR read '7', model says 'afternoon' | box 13: OCR read 'ofiv hiy', model says 'tea with live holiday' | box 14: OCR read 'Tuiea', model says 'music,' | box 17: OCR read 'Tj#tiv4', model says 'a' | box 18: OCR read 'Cnrinee', model says 'festive' | box 19: OCR read 'rn4n4', model says 'Christmas' | box 20: OCR read '8r', model says 'special' | box 21: OCR read '""~ory', model says 'menu' | box 22: OCR read '""awicha', model says 'featuring' | box 23: OCR read 'Trthly', model says 'savory' | box 24: OCR read 'Dalld', model says 'freshly' | box 25: OCR read '728""', model says 'baked' | box 26: OCR read 'Jxr', model says 'scones,' | box 27: OCR read 'A€', model says 'delightful' | box 28: OCR read '7""', model says 'desserts' | box 29: OCR read '120', model says 'and fine teas.' | box 30: OCR read '~Vige', model says 'in concert' | box 31: OCR read '""', model says '(tax and gratuity included)' | OCR missed description: 'FEATURING' | OCR missed description: 'Michael Ross' | year not printed"
+web_820911664f.jpg,1946ae28a3ed91656013670cd106ca1a2d5d0b59595923207f0431b5c7f86c9f.jpg,ok,,"box 5: OCR read 'I', model says 'THE' | box 7: OCR read 'Sun~', model says 'Alamo' | OCR missed other: 'BENEFITING CY-HOPE'"
+web_cebb9073be.jpg,1a404e4cf6783364165c1a198fe5dccea2b94d3878d5b5f9cfedb18fbb808d47.jpg,flagged,"OCR missed title: ""Brewin'""","box 7: OCR read '4', model says '$25 TICKET INCLUDES:' | OCR missed description: 'DJ' | OCR missed description: 'RAFFLE PRIZES' | OCR missed description: 'LIKE-MINDED SINGLES' | OCR missed description: 'COMPLIMENTARY MATCHMAKING MEMBERSHIP' | year not printed"
+web_ca633df146.jpg,1aef7d758a827f2cf347161434cd0d1802a83aafcab69288b71e68983bf73768.jpg,ok,,"box 8: OCR read '=', model says '–' | OCR missed other: '•' | OCR missed other: '•'"
+web_8ddaf7f080.jpg,1b40de9058699a9238c9a507726ff6eee9ffbdc8691ff237d01206cd53c0a57b.jpg,flagged,model text differs a lot from the OCR text on 4 of 12 boxes (OCR may be poor on this flyer),"box 1: OCR read 'Jiet', model says 'The #1' | box 3: OCR read 'R290055', model says ""Reggaeton\nDembow\n2000's\nParty in America"" | box 4: OCR read '20808518E5', model says ""REGGAETON\nDEMBOW\n2000'S VIBES"" | box 11: OCR read '[3r', model says 'THE RED ROOM' | year not printed"
+web_a916d8a0d8.jpg,1bbc90d815e6a4583cbfd8237c003a664916f819843d6ef0910f758660e725e0.jpg,ok,,"box 6: OCR read '1', model says '|' | box 7: OCR read '0', model says '◷' | year not printed"
+web_debd217c75.jpg,1c27b463b2c4fa81d2c51e43cb3114838b4ed2b80193c150094561b189859d24.jpg,flagged,OCR missed title: '2027' | OCR missed title: 'LEGEND' | OCR missed title: 'OF THE' | OCR missed title: 'SKYLINE',"box 7: OCR read 'Ww', model says 'RSMO' | box 8: OCR read '3', model says 'R' | box 9: OCR read 'Rs}', model says 'AYS' | box 11: OCR read '@OC@C', model says 'ELCOME' | no date line found"
+web_885f166eec.jpg,1c282b92305f86510d462c6b76135a52ea512557b659a711ca102ded934d128b.jpg,flagged,the OCR found no text,
+web_3ccd694614.jpg,1c3f052c7a03b3652b596d77072d50cf457b2897219a35b42abd8f3d33efce90.jpg,flagged,the OCR found no text,
+web_3cb645410e.jpg,1cc026ac8dc9ffcba82e381aa0716dca2edf0e884399a8b69b4b95e83c3d7ec2.jpg,ok,,year not printed
+web_2aa6ef65e4.jpg,1cebcfe54b05bbf365cb68565fccd6e6768db5c92e0b8b2b9be0bbc1e1f0e772.jpg,ok,,"box 9: OCR read '5', model says '-' | OCR missed other: 'Graduate & Professional Student Assembly' | year not printed"
+web_984ee537fd.jpg,1cfa3196728b228d77c05d91744d66bb83e8341cc2d273647bfe9536fb254c7f.jpg,ok,,"box 1: OCR read 'Hai:', model says 'HABIBEATS HOUSE' | OCR missed other: 'BLNK CNVS' | year not printed"
+web_91f425fa20.jpg,1dc05f0973639d0ab1534ddc28f83bc3e65e0b25e8a270e3057bca28d5683ecc.jpg,flagged,OCR missed title: 'CHRISTMAS',"box 2: OCR read 'aka =', model says 'aka WillB Dunn' | box 14: OCR read 'snoeeiozndnaSodrvidutalsuppoec', model says 'money and resources to support' | box 52: OCR read '[KpoweR -[DCCMC - [LDVATL', model says 'Empower • Educate • Elevate' | box 58: OCR read '#""', model says 'Hirfka' | OCR missed description: 'seniors'"
+web_6c7651c783.jpg,1e1c8e48319262a1f2c5c9912b4334719800ae593895916b45f3c25c9bf623a4.jpg,ok,,"box 11: OCR read 'HITHHH', model says 'RIFTBORNE' | year not printed"
+web_0a211237a1.jpg,1f809ca7183aa237eff47f8fc3d5a3d6de787bd422aebe6558ad2b53086a7100.jpg,ok,,"box 6: OCR read '7', model says '-' | year not printed"
+web_acdaddd147.jpg,1fb601662de98c260425c6c1eb4d44c78d760df6e690899b47a6f9534fbdcbb5.jpg,flagged,OCR missed title: 'THE GODDAMN GALLOWS' | no line was tagged title,"box 15: OCR read 'Eks5', model says 'JR ska boss' | year not printed"
+web_086b326d97.jpg,218169b71bb0ab2fd49751b4aa3a93becd5bc187d22b403171954c5ca5836220.jpg,flagged,OCR missed title: 'with',"box 1: OCR read ""'pSesemhony"", model says 'Symphony presents:' | box 6: OCR read 'J', model says '♪' | year not printed"
+web_d08a4a3bc5.jpg,21f62408a9e5a2d358ea4121e35ceecaef7b0f445c5f57109d30e8e8aa90bbc1.jpg,ok,,year not printed
+web_6f7a07d348.jpg,2212df6f8d69e022d9ecb548106f445da733b7a0b8b5706c1a38048094522574.jpg,ok,,year not printed
+web_3cb7366102.jpg,22927632ab750c8b9b27037169d15df1ce9da084fa951d2a76e3fe336559e9b2.jpg,ok,,OCR missed other: 'Fender'
+web_c22ebf460a.jpg,22ce89eae54111f771d90be0a216fd89b33bccc0aacd1eb99bfd61b3101009b9.jpg,ok,,no date line found
+web_57371a5160.jpg,23b31961b0d9df542185e4594d7e08ca58a551060acd7bb698c5ca533fb0145b.jpg,ok,,"box 17: OCR read 'Wfe', model says 'LIFE OUT LOUD' | year not printed"
+web_7e064ad84d.jpg,23c8154835b1095c34e73a3e7f66310605ff1203afb13e3aed733260a6570990.png,flagged,OCR missed title: 'JONI MITCHELL' | OCR missed title: 'BEYOND',year not printed
+web_2fd2a84e68.jpg,240086306b9e869dcf4ca454b3f232dd7dc43fb4b9dafbfbc1db1e6c2cb96b24.jpg,ok,,OCR missed other: 'F1' | year not printed
+web_4dea332448.jpg,24eee9a6e76f13610f3730bc931134bb64df4be6d8fab7d24c5370a30c16633b.jpg,flagged,OCR missed title: 'THANKSGIVING' | OCR missed title: 'DINNER',"box 20: OCR read '5', model says '–'"
+web_148f64f473.jpg,254a441d8d4bf89179ca2e3b3c5e2dc4644923e7ddc5a4c25cb718b49dff6626.jpg,flagged,"OCR missed title: 'Soca, Reggae AND Gratitude'","box 31: OCR read 'Idllve', model says 'ALL Inclusive'"
+web_c3566db4fe.jpg,261bb36c5016a4f1d1e444fb532fa282bb61daec3fdf800a8542f10c0f479d3b.jpg,ok,,"box 16: OCR read '""onk', model says 'THE OTAKU CIRCUIT' | year not printed"
+web_0743cf7cf9.jpg,271eb7ecbd61960377ac8b8c42df290e8200b490e7f14a184233ca8b383fc132.jpg,ok,,"box 2: OCR read '7lw geac; 8ve', model says ""New Year's Eve"" | year not printed"
+web_ca09538c80.jpg,272b7c3394ff7c7ab4799ba7a447233c8862f1256d83a0aaf5763aeea04d2bef.jpg,flagged,OCR missed title: 'Thanksgiving',"box 3: OCR read '""', model says '·' | OCR missed other: '·' | year not printed"
+web_225c9040e9.jpg,279e1c680be77b5c78b5bab67d6d9923c208180ada7fb549e3c451b3b8a4e2bf.jpg,ok,,"box 8: OCR read 'PYEDUD', model says 'PYRAMID CLUB'"
+web_ad7888e91a.jpg,27a2d1efcf25531fc63616f45f225fc612bfcf16739f6b30f5df37015e4bde48.jpg,ok,,"box 4: OCR read 'E""Z', model says 'BUBBA GUMP' | box 6: OCR read '20', model says 'CO' | box 12: OCR read '5', model says 'DUBAI' | box 18: OCR read 'PT', model says 'PERU' | box 21: OCR read '0', model says 'O' | OCR missed other: 'ARRIVAL' | OCR missed other: 'NETHERLANDS' | OCR missed other: 'SPAIN' | OCR missed other: 'MAY 25' | OCR missed other: 'ITALY' | OCR missed other: 'THAILAND' | OCR missed other: 'BRAZIL' | OCR missed other: 'AUSTRALIA'"
+web_2f4516f079.jpg,2985ddf84a0e72ce7a56ebd6db6b0b3f10af405f6d25233c3f51650f89631a96.jpg,ok,,"box 0: OCR read '(towBaRS', model says 'WAKEFIELD GrowBAR' | year not printed"
+web_36e43ff9ea.jpg,2a5e3f6a12c55c5adffd9cf119081bc65ccbb30138eb2780be3bd2a17cd3c62a.jpg,ok,,year not printed
+web_1731e77f73.jpg,2b11095050376d561172df0293d777fc22a96184d759e361cc0269058ff615dd.jpg,ok,,"box 0: OCR read '3k4883', model says 'SILICON DRAGON' | box 3: OCR read 'HGR', model says 'CAR'"
+web_e56d13aade.jpg,2b3901de175083ff022dbac5477bf9bb32a532a6b5901f58fcbf3e912a884771.jpg,ok,,year not printed
+web_9f7d44e74f.jpg,2bddf84e619bd2c10f611cb3cfc1d990eb27faa8867846547a0f839fd3ef013d.jpg,ok,,"box 2: OCR read 'RSacuah', model says 'bunnies!' | box 3: OCR read 'a28 &hill', model says 'Books\nand Chill' | year not printed"
+web_44f8672b1e.jpg,2c99d23fa8fbbcd06de135301cd64f5e0a692915cbcb7c58acc3eb724591f7a7.jpg,ok,,"box 1: OCR read 'St7z0o9', model says '1919 N. MAIN ST\nHOUSTON TX, 77009' | year not printed"
+web_683f7695f5.jpg,2d02e00d3a10c0e80395a83630d1d10574e319688ad1190b063350ba1a885107.jpg,ok,,"box 1: OCR read '#eht', model says 'R&B ALL NIGHT' | year not printed"
+web_aea43772ad.jpg,2d599cab0458ef156d3635fd1398310c23fe9ae75a4e2962cb5201f716ec717b.jpg,ok,,"OCR missed other: 'Something Good In' | OCR missed description: 'SOUNDS BY' | OCR missed other: '1 W WACKER DR.' | OCR missed other: 'CHICAGO, IL 60601'"
+web_378a12b2ae.jpg,2d5ad868157d3b877e684ebe38503eeab2abf97c91c6eaa3524521072335a1d5.jpg,ok,,"box 24: OCR read 'Ooutmet', model says 'Gourmet Heifers'"
+web_f58f3d990d.jpg,2e9daa67ba44d578346ba49a977a718e68ad57ce926338cc0b40f38241c9bc70.jpg,ok,,
+web_ef25cf4f6f.jpg,2f24903fcc7943a0f2721dc69f39a1f214cbed0698ab5d5d14f9bddca3ae75c4.jpg,ok,,year not printed
+web_49ac09fe45.jpg,2f2c59368d10e554bee4090a3da3be14b2b0cc70c5db26440aee1d744d1948e8.jpg,ok,,
+web_0065c95c90.jpg,2f3981c51f6cf93050a0bb91909d435de689b10a4d9af906ba3affee38fe69d9.jpg,flagged,OCR missed time: '-2AM',"box 1: OCR read '238', model says 'PARTY\nTIL\nDOWN' | box 3: OCR read '1', model says 'MOTION' | box 4: OCR read '7', model says 'TOUR' | box 5: OCR read '2gv', model says 'NOV 21ST' | OCR missed other: 'HOSPITALITY' | year not printed"
+web_baa93f14de.jpg,2fe055ae7872c4ec2d5c0ddecff44d8957127433f21d275fd02548833bb2ad6f.jpg,ok,,
+web_f912821674.jpg,30633e4a62aebbc8ffd058a4deb8cb5a39fa57be4546009aad0cce39cdf704be.jpg,flagged,OCR missed title: 'SOUTHERN SOUL SHOWDOWN',year not printed
+web_6ec37856c7.jpg,3118183b37a7ac3e1bdf31e8b38e0033fe18764dbd9772e2ffdfa79a8be21f52.jpg,ok,,"box 2: OCR read 'dabsalind', model says 'Celebrating'"
+web_3c8ba76f1a.jpg,3169ac9cb766937b730932725f0c00bb331203970deb03497efb9b95f20f0f04.jpg,flagged,OCR missed title: 'Your Landlord’s',"box 1: OCR read 'Pavdords', model says 'Paying' | box 11: OCR read '0', model says '•' | year not printed"
+web_fc6d90f113.jpg,32010a7f9d817dc42cd69a521c8d359c1feea2e12a147d9f62657186928bbd45.jpg,ok,,year not printed
+web_6e9d429416.jpg,32c5ee988f9d06972df5c58eab663d29cd9e9d21406bc6b18dc0b7c124155cf1.jpg,ok,,"box 4: OCR read 'MWKQHQGY', model says 'MIXOLOGY WORKSHOP' | box 10: OCR read 'FCTO', model says 'Fords' | year not printed"
+web_6625e0e5e1.jpg,32eeb26967445595916d3c57f4c9d845cf42b3f5dafd09bc17769ca600330d8e.jpg,ok,,"box 7: OCR read '+BPs', model says 'BAD\nHABITS' | box 20: OCR read 'Suon', model says 'Good Vibes' | year not printed"
+web_4cfadc0a4f.jpg,33060325948fe60a413c6e144db91b09641a2485a1e2fae28ad71829ff402ac2.jpg,ok,,year not printed
+web_16677c354b.jpg,336e1187762a30031750dc2bf3653d40ec695d2d984440300cea5c91669dc20d.jpg,ok,,year not printed
+web_21ebebd78b.jpg,33bb16d985632d72e7d8cebc1c4d38aaa12915112a163a3903615ba23bdc565e.jpg,ok,,"box 8: OCR read '0', model says 'O' | box 17: OCR read '194/35/5', model says '35' | no date line found"
+web_315a08206b.jpg,3419523d2670bba11c85d9653420e189557c7950f702bc750f666c34711c52d7.jpg,flagged,OCR missed title: 'In Chicago',year not printed | am/pm assumed
+web_32ab8acc15.jpg,347503cd572aa821f016c8510c58b91b97b2f7adb402ac73d5b7b2bdf0e49cc4.jpg,ok,,
+web_ccc9233eaf.jpg,34a4e5325ddec6623b2391ccccbe91e8f463929ad14ce04ebf06aefcb80cb3d0.jpg,flagged,OCR missed title: 'BOOTS',"box 7: OCR read 'Ok', model says 'On The'"
+web_d4f6349eaf.jpg,34e9dc53aa77033d51acf22b7f410cd14588180322dfee81f8b5c5d21271d7d7.jpg,ok,,
+web_1bf388ddfb.jpg,35133bbb6c7221b166e6ebb11707c311365e61ba4825d864b05ae8cdd520669c.jpg,ok,,
+web_a697d8af99.jpg,352b1a9d5233245b75fdc8b56c8db9107e615bcf84bb46c7cdf0ecf8074319c1.jpg,ok,,
+web_bfa9c76301.jpg,3603c45fd2b64e384bad6aff9681d2808a2afbc712bb4582157be7b9a072ef7d.jpg,ok,,"box 6: OCR read 'NxtH', model says 'element MYTH' | box 10: OCR read 'CLD', model says 'OLD SKOOL' | OCR missed other: 'NEW DANLEY SOUND SYSTEM' | OCR missed other: 'Danley'"
+web_dbe71db441.jpg,3656acb6ff349cf9331c68b9eaad53c41202574ebd616b177698eef9a3cefaa9.jpg,ok,,
+web_33ab518279.jpg,36826a3edd1735605cf6d3aeb598195be5958a4f3b8470e5e7cdae0abf5d5fc5.jpg,ok,,
+web_cbfa2741fa.jpg,36ea4ed46956ec6f0996ba58062bf96639e3f91bc9cdefa2d173dd1cf14e302a.jpg,ok,,"box 1: OCR read 'MODM', model says 'MOULIN' | box 2: OCR read 'Rovat', model says 'ROUGE' | year not printed"
+web_dafce7c337.jpg,37a9a303e1873e4cd2d5f42b0bc8d86ee278f320bb38eb7ba0335c9f566ed7d0.jpg,ok,,OCR missed description: 'LIQUID STRANGER'
+web_e1f06f4f4e.jpg,3857735b79b258fd01382cddce09352057870b2e418c8100dfcea30aa718f46e.jpg,ok,,"box 3: OCR read 'Sreang', model says 'Speaking of Speaking' | year not printed | am/pm assumed"
+web_968fea014d.jpg,388afdd109a31012b36ec4f0dcc63fec8bab60967d63977a333e0bab8f38ee8c.jpg,ok,,"box 0: OCR read '(45)', model says ""OBI'S HOUSE"" | year not printed"
+web_f117a04a9d.jpg,38b606320a799ba8929372ebb3cb159206b3aa64a3c9d4e6065ef13fd377cf37.jpg,flagged,OCR missed title: 'SINGLES',"box 5: OCR read 'pogi', model says 'Day Party' | box 19: OCR read 'a', model says '@' | OCR missed description: 'BRIA' | OCR missed description: 'COREY' | OCR missed description: 'XIO' | OCR missed description: 'HOST:' | OCR missed description: 'QUEEN'"
+web_2686fcb54c.jpg,3b35a8ade68acf57e386c9bf697bc717477b7bb6700962386f1c5c50830a61b7.jpg,flagged,OCR missed title: 'A',"box 11: OCR read '_', model says '—'"
+web_22661dcce4.jpg,3c241d31588b491eebc75bd08811d623c3a7cab97c220c3d4c9ea7fb40d9f264.jpg,flagged,OCR missed title: 'Christmas',
+web_6030f5a973.jpg,3c40bff4e249141b1e39eb9f6eac2dcc73d45a3a0b270cbd1bfb249a611a7860.jpg,ok,,"box 9: OCR read 'Jmt', model says 'THE' | box 18: OCR read '3', model says 'Books' | box 19: OCR read '1', model says 'mainPoint' | OCR missed description: 'Journey Through Ancient Literature' | OCR missed other: 'Moira Egan'"
+web_b90230cc48.jpg,3cc82c05aeafe3b185dcedba799133723509c8e5acf9307d70f3767f262b9493.jpg,ok,,year not printed
+web_ce0961c42d.jpg,3dc4a0826fa3c83d21625c410ddb0d84dbddd107f453df677aaeac0714257057.jpg,flagged,OCR missed title: 'SUPER',OCR missed other: 'WELCOME'
+web_054c1fd8d2.jpg,3dfc8883dfcca6dbd1916d4348ba8d3262132a6578e38e8f8a9b30c0bf892ea9.jpg,flagged,flyer prints weekday 'petak' but 2026-11-20 is a Friday,year not printed
+web_6fdfb34acf.jpg,3e18755b1c7b11263efb061fe638a7bf4d9f359b0ea83bb0108351b5da60f07c.jpg,ok,,year not printed | am/pm assumed
+web_28a7e570f1.jpg,3e1da4168a893ea9c6aa2f89f104d0ada7e21531dfc804afb6163a2d2d8b9860.jpg,ok,,"box 7: OCR read '2Jice', model says 'Soiree' | year not printed"
+web_ab48619342.jpg,3f65e5c39919c4f0dc7377c19973e92739c7b4a0af55923afc70ec79358e6f57.jpg,ok,,"box 4: OCR read 'SIs€', model says 'VS' | box 5: OCR read 'SQHTRERN', model says 'SOUTHERN UNIVERSITY' | box 8: OCR read '9', model says ',' | box 24: OCR read 'Jegic', model says 'JAY L' | OCR missed description: 'THE WAYSKI SHOW' | OCR missed description: 'DJ MIKEY' | OCR missed description: 'JOE College' | OCR missed description: 'Slot-A'"
+web_59d387250c.jpg,3f6996e254b5b53d6656cc8db7c798bd75d78bfd24f2c408c78ac98d95281298.jpg,flagged,OCR missed title: 'WINTER',"box 0: OCR read 'Bal', model says 'Audio Bar' | no date line found"
+web_8d82a1cab0.jpg,401b7e6e6db1cb3564c84e224664b2fd93db9918d15a990b0e8f4e264fbd334f.jpg,flagged,OCR missed title: 'Late Wednesdays' | no line was tagged title,year not printed
+web_755b575a02.jpg,41b853a5cd7941dbdd312b08a43f24989d25f2549c7aa921ec4194b96c69316b.jpg,flagged,OCR missed title: 'Haute',"box 1: OCR read 'LR)', model says 'LPO' | box 3: OCR read '8', model says '&'"
+web_bb1b3148f8.jpg,41ea4102abc5cb263e6f7fe4d379f6efc0b7d6374d4c90f62323940d3fe40653.jpg,ok,,"box 15: OCR read 'Vi', model says 'Nasi' | box 61: OCR read 'WboooWo', model says 'WELCOME'"
+web_743f1e9823.jpg,41f3fa917b0da2d446e120f2ea80375243ca431d345d8226c70099cf3c5c4638.jpg,flagged,OCR missed title: 'FIRST FRIDAYS HTX' | OCR missed title: 'WINTER WONDERLAND' | OCR missed title: 'RED CARPET',"box 7: OCR read 'IIP', model says '11P' | OCR missed description: 'MIX'"
+web_7bb2d667cb.jpg,423b7c3db154622f19a459e026194438f41582c34fe2427d1ef64e2d0eaff26a.jpg,ok,,year not printed
+web_51cda28603.jpg,4293313652e7710ab1a9d5e47c3e7cc9e3c1719a0d4ecbb6140e8c8956ebb0d0.jpg,flagged,"OCR missed title: '&' | OCR missed location: '10970 1/2 Kuykendahl Rd.' | OCR missed location: 'Spring, TX 77379'","box 1: OCR read 'Qiosones', model says 'Presents' | year not printed"
+web_7f7a1203b8.jpg,430b2f6cc6d5f2d43d99bd7d16549f67a7aa8c275a15404c73dc52411fb47640.jpg,flagged,OCR missed day: '11TH',"box 7: OCR read 'Podt', model says 'BOOTS' | box 19: OCR read '1', model says '|' | box 21: OCR read '1', model says '|' | year not printed"
+web_7eef4f0833.jpg,43631fa3c60cc468068b851d63527ea6505d25fc6359eea8963566d53ae09598.jpg,ok,,OCR missed contact: 'FOLLOW US' | OCR missed contact: 'instagram'
+web_789b529736.jpg,437d3b379525a15f634bb737bb2cbcaac517cd1bc36179a50dd51983e5509d85.jpg,flagged,OCR missed title: 'TASTE & COCKTAILS' | OCR missed title: 'Friendsgiving' | no line was tagged title,
+web_f63685c4e0.jpg,4396520e445a76f238cf3e53030d47e802822be8f925e9739bf8f59a89165211.jpg,ok,,"box 10: OCR read 'relletec:', model says 'daily reflections' | OCR missed description: 'self-awareness' | OCR missed description: 'inner peace' | OCR missed description: '#1 New York Times bestselling author of' | OCR missed description: 'LIGHTER and HOW TO LOVE BETTER' | year not printed"
+web_bbf3a4c479.jpg,43afc6eb456a1cc4eab5e80c1926efc5caa46c4023eef92868911fa3ab8a10fc.jpg,ok,,
+web_3cae8a60ad.jpg,43e1658fe822a5e35d96783a6f15abb6d51f354f18816e2371d022ba34b027ff.jpg,ok,,"box 3: OCR read 'Mwvz Mahy', model says 'Merry Mahj' | year not printed"
+web_f6e6176759.jpg,44bf14d304e86f31b93a4fb984c881ba229c3b72c1feb96e5564e1551e3d8ece.jpg,ok,,"box 2: OCR read 'EwcBok', model says 'EverBank' | box 9: OCR read 'Iha', model says 'SUNTRUST'"
+web_996c0926ce.jpg,45e12cc082c70ee6c7a1adf3813f07b8ed43a710cf9b45bae1715891da60ef56.jpg,flagged,model text differs a lot from the OCR text on 13 of 15 boxes (OCR may be poor on this flyer),"box 0: OCR read 'ISARX | CALLEDOUI MUSIC', model says 'TJSARX' | box 1: OCR read 'PASIORDOLAPOLAWAL', model says 'CALLEDOUT MUSIC' | box 2: OCR read 'RYAN Ofzi', model says 'PASTOR DOLAPO LAWAL' | box 3: OCR read '~TEMITAYO KAYOCE', model says 'RYAN OFEI' | box 4: OCR read '1 TOvI ABDON', model says 'TEMITAYO KAYODE' | box 5: OCR read 'SEUN ADEBANJO', model says 'TOMI ABDON' | box 6: OCR read 'ANARA', model says 'SEUN ADEBANJO' | box 7: OCR read 'CECILA VINCELLI', model says 'AMARA' | box 8: OCR read '0', model says 'THEME:' | box 9: OCR read '9', model says ""BY GOD'S"" | box 10: OCR read '8', model says 'GRACE' | box 12: OCR read '3', model says 'DATE' | box 13: OCR read '8', model says 'DEC 18TH' | year not printed"
+web_c30ba933ee.jpg,462c6361aba2b251fbf98dbb3a3d7d49e8f8dfa097e99c72a0a15a1dfe19a3ec.jpg,flagged,OCR missed time: 'DEPARTING',year not printed
+web_73b43214f7.jpg,466bc1da117208d2074f15b67c8cfcd4f8a5d6a243d002c9047013b5fd511a48.jpg,ok,,"box 17: OCR read 'I', model says '|'"
+web_a5fa0ab63b.jpg,46a1acd8282bc3863af5ed2aae52f5bcf72c598665c078f301fc883f3ab491cb.jpg,ok,,year not printed
+web_a03f29c34d.jpg,46ddd2db000db9119786b315b47ec7868fc370abfa8cb0c91ee68c10cb4c524f.jpg,ok,,
+web_67a377731e.jpg,49c2c048e302945ef154bd3c8a58eb83c8c7dcdce716aa7211284a1f0df204e0.jpg,flagged,OCR missed title: 'THINK' | OCR missed title: 'THRIVE',"box 3: OCR read 'TM', model says '™' | OCR missed other: 'ELEVATE YOUR IMPACT'"
+web_4332193c15.jpg,4a8a531229756a277f7ccd69fe9704ee91b4f463ff85e27cd2d5c4344d8209a7.jpg,flagged,OCR missed title: 'Super' | OCR missed time: '9:00' | OCR missed time: '10:00' | OCR missed time: '11:30',"box 2: OCR read 'H', model says 'PHILADELPHIA' | OCR missed other: 'P'"
+web_697213591f.jpg,4ab919ba0fb9cf54b4b5cb65325eb7232c30f41d150b20d5abd8f8e18a6c6bc5.jpg,flagged,OCR missed title: 'Ugly' | OCR missed title: 'Crawl',"box 3: OCR read '""2', model says 'Party' | year not printed"
+web_a564502ac7.jpg,4c144c28200a571767384ee460efd8950dddaeffd85169975289294531df1962.jpg,ok,,"box 8: OCR read 'kah', model says 'for Angels, Punks,' | OCR missed description: 'ELEGIES FOR ANGELS, PUNKS, AND RAGING QUEENS is presented by arrangement with Concord Theatricals' | OCR missed contact: 'www.concordtheatricals.com' | year not printed"
+web_63a1dc71f5.jpg,4db624352f1a082d2234246abe068362dba4cc367d4927598b3407ef618dcadc.jpg,ok,,year not printed
+web_c6bcca6c19.jpg,4df1d7b4f1d13a4adea2b9954a5cfdfbb909b921f8d209b2ed55ea8e8b144467.jpg,ok,,"box 1: OCR read '6', model says '♡' | OCR missed other: 'PEOPLE' | OCR missed other: 'BETTER' | OCR missed other: 'CONNECTIONS' | OCR missed other: 'SINGLE' | OCR missed other: 'COUPLE' | year not printed"
+web_6eb8aac038.jpg,4fcef63769447dc29728882ea73830bd4d79a63c741ff05477095fd995dd1b74.jpg,ok,,"box 2: OCR read 'Ros@)', model says 'MOSAICS' | box 11: OCR read '9', model says 'LIFE' | year not printed"
+web_6a7bcfad0a.jpg,4fef71e91fb618328c4a0033b325a179f116d84c2fd8babf5e04380fb6f00ed1.jpg,flagged,the OCR found no text,
+web_96ae0418fe.jpg,506f3fb19808498620ef3f3aad310502fbdf21c1253adc7afaa2f9e627f321b2.jpg,ok,,"box 1: OCR read 'anGTUSCQEAILS', model says 'MISTLETOE\nand MOCKTAILS' | OCR missed other: 'Be visionary' | year not printed"
+web_d3c875c9bd.jpg,50a3b14d1fc1fb80c1074178943bdc84f85f9d341fe2871ecfdf30d7ec99fee4.jpg,ok,,year not printed
+web_1e41173b20.jpg,5233ea87109642b30817d79876ea4279c98e36c4b374b19521b68b684c629bd8.jpg,ok,,"box 17: OCR read '9', model says ','"
+web_0787142c92.jpg,531b6b30e3a7813ec026f321315e95368a73a5d43ddad4df50044e217f47c1c0.jpg,ok,,"box 2: OCR read 'Jaur', model says 'Down' | box 13: OCR read 'Datc', model says 'DGMU' | year not printed"
+web_896fe2c455.jpg,5369be165b267a53f6b5ca008efad461f716c4644e39127596e06e686588d044.jpg,flagged,OCR missed title: 'ANNUAL Toy Giveaway' | no line was tagged title,
+web_36f2773810.jpg,538faad65f10228a1b4a32e2564cb50f691b5a93bf9e3de143ce14d92a8ca861.jpg,ok,,OCR missed other: 'funded in part' | OCR missed other: 'through Houston Arts Alliance' | year not printed
+web_e6c031765b.jpg,5429051b13cb3e385f3ff6afed622dac024ea0feedcafc8a4f011f5d2623541b.jpg,ok,,"box 7: OCR read '0', model says '•' | year not printed"
+web_8d4d7d4771.jpg,54b681cf0392401c703a49661d66485f513b900e73e4dcd19a127145e6e81426.jpg,ok,,
+web_fec2410a7b.jpg,54c883a85731da2945f94562b258f6328c769c9399c0f677c79da48a2c59a2ad.jpg,ok,,
+web_5c8d1feca0.jpg,558a3b4d328ed0ded1143b9bf388f66e171be1d6cae6f9a37f20b3ff03ea6f0d.jpg,ok,,
+web_df59dd18ed.jpg,55a19411410f55b598ab220e7eafd362c6f4d80bd6c604ce1933c72e5b97acaf.jpg,ok,,"box 2: OCR read 'zH1', model says 'ZEN' | box 15: OCR read 'EPGE', model says 'ROCK CLUB' | box 17: OCR read '""518\'', model says 'ONLINE\nPRESALE\n$10' | OCR missed description: ""Northwest Houston's Premier Live Music Venue"" | OCR missed description: '21+/MINORS' | OCR missed description: 'DAY OF SHOW $15/$20' | year not printed"
+web_eec7d2258c.jpg,57f8a1d69296434545131770ab82c089a20798a923b0a0dd11adc47790390fe8.jpg,ok,,"box 5: OCR read '0', model says '•' | year not printed"
+web_e812a05a08.jpg,58925d2d65fbebf33c947bf92089b86c87bd100724475aa76ee6aa6e6bc98e24.jpg,ok,,
+web_7396ce97d1.jpg,58e2fc803a20dd47a04d2a2c1ad7d1660fb1b43f7cf5540ab942b7f6d433547e.jpg,ok,,"box 6: OCR read 'Tecbaolooy -', model says 'Technology Association™'"
+web_0d304d0b68.jpg,5a09f04361013941a87f1741c58f43c544b6a8450b6429d16cbbfcaf37d4410a.jpg,ok,,year not printed
+web_41acd4f930.jpg,5a0c28d1c78d5897433031adb8d3e6ea007719d810cdcd47e2ec77d510fc9c9e.jpg,ok,,"box 4: OCR read '0', model says '•' | box 9: OCR read '5', model says '-' | box 29: OCR read 'SKHIESGHG', model says 'SKATEGIVING' | year not printed"
+web_4d089d0fa8.jpg,5aa3a4d9894a82307dec654ab6f60e83f543e5a80862c57a368d3d392f999af9.jpg,ok,,
+web_b62ce53014.jpg,5b7c0aa6109f6bddbd62874085738bdaf0b5eea9806f97626a69b7e953ccf445.jpg,ok,,year not printed
+web_257ee6d93b.jpg,5c30431720eef9e8b249140bca28976e6d02fcfa436741c8c1b7c00adfa3c5cf.jpg,ok,,"box 5: OCR read '3', model says 'R' | box 7: OCR read 'oB$1D!aN', model says 'OBSIDIAN GROUP' | box 13: OCR read 'M', model says 'Model' | box 15: OCR read 'mod', model says 'SHOP' | OCR missed other: 'STAGING | RESIDENTIAL | CORPORATE | REDESIGN' | OCR missed other: 'Insurance Agency' | OCR missed other: 'QUALITY SERVICE OUR GREATEST PRIORITY' | OCR missed other: 'EXPERIENCE | TASTE |' | no date line found"
+web_fc526a0981.jpg,5c8bd222a38bdff11491a3a0a5fd12950906f7d21a29cb6ed0f957ab9be0306d.jpg,flagged,OCR missed day: 'Nov 27',"box 5: OCR read '4', model says 'Black Friday' | box 14: OCR read '(Tale ""', model says 'Café' | OCR missed description: 'LIVE MUSIC' | OCR missed description: 'GREAT FOOD' | year not printed"
+web_e1ff9468a4.jpg,5d19c305c521c3f5c5ec796d90f40b9675b592610cd6157569b341abf5f34b39.jpg,flagged,OCR missed title: 'KROWELL' | no line was tagged title,"box 3: OCR read '# D)', model says 'BLNK CNVS' | year not printed"
+web_1616814315.jpg,5d95f6a18fe592213c11934d7c015ee98ba125e53b725f7691b735a25bd3083e.jpg,flagged,OCR missed title: 'Singles Game Night',OCR missed other: 'PRESENTED BY' | no date line found
+web_d3506079e3.jpg,5dc4ad3750be341d59d9220f45938b9724015116a52d8d84ac484aaac91ac37e.jpg,ok,,"box 1: OCR read '5', model says 'S' | box 4: OCR read '72', model says 'FACTORY\nSEALED\nCASE OPENING' | no date line found"
+web_08c963d79d.jpg,5e20e50dfb24a02ec845c61da5faac34bd490267977f9f62ff3aaf765f497927.jpg,ok,,no date line found
+web_a9bbdc5a8b.jpg,5e36b9aa28bf5233cbf4751fceae9a141591a2e0d75473f7dc7cfbd5c5819a4d.jpg,flagged,OCR missed title: 'AFRO-CARIBBEAN BRUNCH' | OCR missed day: 'NOVEMBER 21ST' | no line was tagged title,"box 8: OCR read 'PRUDENYAECLDB', model says '1430 PRUDENTIAL DR\nJACKSONVILLE, FL 32207\nPRUDENTIAL CLUB' | OCR missed description: 'FEATURING DJ PLO' | OCR missed other: 'PRODIGAL' | year not printed | no date line found"
+web_35f50e6147.jpg,5e3f84c04843751fb26ee71e3312ee6138f812402337a086e8191c56342467b7.jpg,flagged,OCR missed title: 'BEFORE' | OCR missed title: 'TURKEY' | OCR missed title: 'Thanksgiving' | OCR missed title: 'Kick Off',year not printed
+web_bf38e2f8eb.jpg,5e633223988ecb4bd2053156e60b24c365312a08359644497e77b103f3e680c9.jpg,ok,,"box 1: OCR read 'THEDBUIB', model says 'PLANET OF\nTHE DRUMS' | box 2: OCR read 'AKIZOO', model says 'AK1200'"
+web_ef72bfab6a.jpg,5e7c8cc19ebe6b0010853cfb1827013cf53f38c03532a2b4789ec582b32f6406.jpg,ok,,no date line found
+web_bad1fdea31.jpg,5ef08c8da2e4d51153486c1327a9bf97800d7d5d44ac82b39cc776f891f9ee55.jpg,ok,,no date line found
+web_c6b2be1c1e.jpg,62cd689aa75e49fdd8246a3bb14e49b454db8d6f6327f4d69265d60abead8b9a.jpg,ok,,"box 7: OCR read 'WEEREROEE', model says 'WEST COAST WEEKENDER'"
+web_8772992692.jpg,62d49089e7a5531f3e87e7d54b46d64ba7030c9087fe4ee9c396a8d867baedce.jpg,flagged,OCR missed title: 'is',"box 3: OCR read '33', model says '∞' | OCR missed description: 'through'"
+web_c9d49eaf7e.jpg,63146573c0204335a80f101ad2962324fc98a7543b9462a48c5eb223cc8fc29c.jpg,flagged,OCR missed title: 'GIRLFRIEND',year not printed
+web_3ea5cbe531.jpg,63818b55144f8625c2d845e7e26ac7f194e3a86e63485080b15b108e8dc79ce9.jpg,flagged,OCR missed title: 'Sip Paint &' | flyer prints weekday 'SUNDAY' but 2032-10-18 is a Monday,OCR missed description: 'Hosted by:' | OCR missed description: 'MACKENZIE' | year not printed
+web_7b490d23f8.jpg,6384ecf94b98fa8d4cf96e3863f8bf36f85ab5d437ff835e806f0a54f76debe8.jpg,ok,,"box 12: OCR read '02', model says 'OF' | box 19: OCR read '8', model says 'A CLAY' | year not printed"
+web_66510993c0.jpg,66379b80a9880a665cf23ae1311d46c3acd59ffb9c7386092adb0c8c5c2eb6b7.jpg,flagged,OCR missed day: 'TUESDAY',year not printed
+web_e2f3bc48db.jpg,67521d4ff80e033a505932829a3e3b85c9665206ffa1bddc2aa587da636ff849.jpg,ok,,year not printed
+web_d5d32c8fd7.jpg,679edb9190adcd0fcad1130143eade7136a3aae6bd5a1207835540ccfaccdd42.jpg,ok,,"box 2: OCR read 'NFCV YAR', model says 'NEW YEAR,\nNew Hope!' | box 14: OCR read '1', model says '|'"
+web_3ecadd7ae2.jpg,681e4de93acfde68f7a7a849c095c9d3f06b972120b0bea750a32ca3a24bed02.jpg,ok,,"box 2: OCR read 'ocOXio,', model says '✧' | box 5: OCR read '0 Im [', model says '✧' | box 6: OCR read '0 R E ^ M', model says '✧' | box 28: OCR read '40', model says 'HANDMADE VODKA' | OCR missed other: 'DINE DRINK DANCE DREAM' | OCR missed contact: 'INFORMATION:'"
+web_214ee94755.jpg,68fbb2f81ccb2be8c022e105cdfb3c7c7303301cde4c1f324266145b536314cc.jpg,ok,,
+web_94e5856dc0.jpg,699fbf3c30753ff41b92e32a91c615d39b37b116f7494a4f78c8679cb3670ab5.jpg,ok,,year not printed
+web_d567453ed7.jpg,69add54d067999f5894965cccbb4f85cfda6b3de4385ce11c9b1c03f8eb8edd0.jpg,ok,,no date line found
+web_6c65165a8f.jpg,6a76ccb150267f816564ae3496e93a4abea404dbc4876b838a52153c02c88138.jpg,ok,,
+web_1c5c1a9072.jpg,6ae84ec13eb6e28b7fa78690533ffc40944197a2c9388a123b83647514e60db5.jpg,ok,,"box 3: OCR read '1', model says '|' | box 7: OCR read '(', model says '& DEVILS' | box 11: OCR read 'AMTRAK', model says 'AND FRIENDS' | box 18: OCR read 'NATH', model says 'element MYTH'"
+web_76795765e2.jpg,6b41aed1f8a03d45149bcb3764fe0b35595301288655a9b8ff8cbdd50f49d056.jpg,flagged,OCR missed title: 'PUZZLE League' | OCR missed day: 'RUNS THROUGH',"box 25: OCR read 'Chech acehe', model says 'Check Facebook events for details!' | box 27: OCR read ""CHAMPION  Wik A CREAT FRIZE'"", model says 'TOP 3 POINT EARNERS WIN A GREAT PRIZE!'"
+web_736628e3f6.jpg,6ba8f21773193f6b6b2dda53f9d16290cb816c93cc448d0bb9f5b3dd1fb32666.jpg,ok,,"box 8: OCR read '#', model says '❄'"
+web_38d9e1cefe.jpg,6c09b6fea10f81aae504ecf732ec2d3b4483b9eef84181062d25a78a3fd5c51d.jpg,ok,,"box 2: OCR read 'aka =', model says 'aka Will Dunn' | box 14: OCR read 'snoeeiozndnaSodividutalsuppoec', model says 'money and resources to support' | box 47: OCR read '4Ti0 4', model says 'PEOPLE • COMMUNITY • CHANGE • HOPE' | box 52: OCR read '[KpoweR -[DCCMC - [LDVATL', model says 'EMPOWER • EDUCATE • ELEVATE' | box 72: OCR read 'Elite c', model says 'MOBILE SINGING AGENT' | OCR missed other: 'OUTREACH • SUPPORT • COMMUNITY' | OCR missed other: 'ONE COMMUNITY • ONE PURPOSE'"
+web_82f655a972.jpg,6cf31b5c16fad717cee0aafb66281f86e7e084ff41b6e95dcd634c6d1a8ec36f.jpg,ok,,
+web_6fec33aaac.jpg,6dda8941b75ad6a83f7629fc6af746ba5bc5ee2b22f088dada19b52f2e1cd2dc.jpg,ok,,OCR missed other: 'OUT DA HOUSE PRESENTS' | year not printed
+web_bc5c56fbdd.jpg,6f3ec0c96102429060589a8fe397af56bc3bccd37da2dac87ce3a4e0cd4f5c28.jpg,ok,,"box 16: OCR read 'EDGVM', model says 'SDGAM LIVE' | year not printed"
+web_55b6814c3a.jpg,6f6cc5699d8c803d42535690f216e1fd2ddfcd3bbd305f2816442d8a1f1fa5aa.jpg,ok,,year not printed
+web_115f3aaa40.jpg,6fe14849e6514ae8852326475ff070c4fa4826cd8e411b78b2d683fd42da8433.jpg,flagged,OCR missed title: 'GIRLS NIGHT OUT',"box 6: OCR read 'C', model says '•' | box 9: OCR read 'To', model says 'OUT' | box 27: OCR read '0', model says 'RANGE' | box 28: OCR read '3', model says 'GIRLS' | box 29: OCR read '1', model says 'TO' | box 30: OCR read '1', model says 'THEMSELVES' | year not printed"
+web_5e79d790d6.jpg,6fe37a843454527025e71c36a2e11322944ecc5a700c38dd012873744046d50b.jpg,ok,,no date line found
+web_a08abb2b3e.jpg,6fe6bad0b13c2355611baba56bc0f119159e0adb2f107eefcc52b2ceb1669ea0.jpg,flagged,OCR missed title: 'Singles' | OCR missed title: 'MIXER',year not printed
+web_7a77c58f6e.jpg,71511d1ec4ba630b58456b18fcc6526bbcdda673be9e916903d5d26592ba59f7.jpg,ok,,OCR missed other: '@'
+web_9c04e061f6.jpg,71a9c9be1ead8d749057660fe14bf518cd927f435c0fc2e2d0588f341a471268.jpg,ok,,"box 8: OCR read '0', model says '.' | year not printed"
+web_5f3e40d060.jpg,71af5385622b5734dce10ae93d112985a9876c26bba8f4c1b6293549ac73bc04.jpg,ok,,"OCR missed other: 'Rainforest Cafe' | OCR missed description: ""NEW YEAR'S EVE CELEBRATION"" | OCR missed description: 'LAS VEGAS'"
+web_f2a5b5cddc.jpg,7268bbf672c9b501846eecb9570c265a32eff640646741cf080de092a8af4fe8.jpg,ok,,year not printed
+web_bb05ac560b.jpg,728a71a06dfaea3e0647bb1c99290bb1d72b1da485c851292a950d38f44f5462.jpg,ok,,"box 2: OCR read 'G}Yixeth', model says 'Mixerr' | year not printed"
+web_ff0f501012.jpg,746e84807f5779694b91be3f66cb10483796a8a22ec420d1e0af2579c58b1d60.jpg,ok,,year not printed
+web_9fdddaf437.jpg,74a7f2191d2d9be02d264701510f74793f95d99a438ecb7d3fd0769428d7eee4.jpg,ok,,OCR missed other: 'I'
+web_f2489fa132.jpg,74ce3ecdb0b2493c5155e78a21605a3281d737ed59ab51c225012be3d31bd185.jpg,ok,,"box 8: OCR read '5', model says '–' | OCR missed other: 'National Association of Residential Property Managers' | OCR missed other: 'JACKSONVILLE'"
+web_1e032127b2.jpg,76e08bb4a18c99480c7bdd18356dac89e1c5bf9a4a0e9da8452e12d8fc85f4da.jpg,ok,,
+web_417a558e11.jpg,77155be24a207cc8f14babb13efd4f4ebb64ab13df77e663810b3bf563195a03.jpg,flagged,OCR missed time: '8PM - 4AM' | OCR missed location: 'in Las',OCR missed description: 'Time' | OCR missed description: '100% FREE' | OCR missed description: 'Visit the'
+web_f823c3f4ea.jpg,77f1bddb5b5b639158e57b1099ba08aec00af81d2b5363ea9c1d276d3438822c.jpg,ok,,
+web_3b171323df.jpg,790c4bf44997798ab44b85adf07ba60a4878beaa33078c17d03198410919c3a1.jpg,ok,,"box 9: OCR read '48', model says 'VIP UPGRADE' | OCR missed other: 'element'"
+web_2ddf962c48.jpg,795ee55fdd2d77452e8a1c72a89b632f17c23ab0c1c207d4297fd2e3fb4ad52d.jpg,flagged,OCR missed title: 'MOSAIC',"box 3: OCR read 'os@', model says 'MOSAICS' | box 10: OCR read '9', model says 'LIFE' | year not printed"
+web_97bd8361bb.jpg,7a40f6a73b71939573e21915efbf90352b27a90c92b79b1b85300e2012ce23e9.jpg,ok,,"box 5: OCR read '5', model says '–' | box 7: OCR read '5', model says '–' | box 12: OCR read '_', model says '–' | OCR missed other: 'ROCKLER' | year not printed"
+web_8e3ae51599.jpg,7a4f3a842c1a2252ba185dbe75919c745caf6c17befd5f22f2e398edee076faa.jpg,ok,,year not printed
+web_164d51d045.jpg,7a7925fbf426993c48917f0695ce97aec9396cf2df14209545601e1582d2c754.jpg,flagged,the model says this is not an event flyer | no line was tagged title,no date line found
+web_38cbd7e9ee.jpg,7b518be222e07f79100368c53714b14bdddfef402f7187385d3f0f5e435fe16d.jpg,flagged,OCR missed title: 'BLACK WEDNESDAY' | OCR missed title: 'Home for the Holidays',"box 15: OCR read 'W', model says 'VU' | year not printed"
+web_d9a82e5bf5.jpg,7c2caa6d43ab8462307de4e8c03d150c479956f6d7157702b4615d532b3e9744.jpg,ok,,"box 12: OCR read 'ENBadD', model says 'EMERALD BALL' | box 13: OCR read 'MOGICAY', model says 'HOLIDAY MAGIC' | box 16: OCR read 'dOxTY & MB', model says 'MOMMY & ME CRAFTS' | box 32: OCR read 'Glud', model says 'CREATIVE CLUB' | box 36: OCR read 'S1O', model says '$10' | OCR missed other: ""LET'S MAKE"""
+web_5532555b00.jpg,7c5b28ffa146ff68c538f2b94bfd7bc35b423fe47b5b39d51ffe69aa50012ade.jpg,ok,,year not printed
+web_69d2b8695f.jpg,7d1bbfe22c4c896a18e542590eb460ac5a8742555188e251fab52e019fefe704.jpg,flagged,OCR missed title: 'LOWELL GANG' | OCR missed title: 'Concert' | OCR missed title: '+DANCE PARTY' | no line was tagged title,year not printed
+web_322d6d19ed.jpg,7e5a545836a4d2532825ecfae1e3d2496b2478875a40179bf69eb03af42943f9.jpg,ok,,year not printed
+web_7ef3f8c9b7.jpg,7e6d72b644c8e7d4eeaa1ad17e574d8d98d26cc7afb50fbdc759643cea06d263.jpg,ok,,"box 5: OCR read '4', model says 'A' | box 33: OCR read '1', model says '|'"
+web_3fc46b5723.jpg,7e9d8c0f06dbadf04133d60ae6f30b2c3358018767f7fad95460e8d775b17779.jpg,flagged,the OCR found no text,
+web_dd753d7a64.jpg,7f193d3ce721b8555cbb2b29c516c7a65ad8da749a1ad88dda0ab1e7b3f76ce7.jpg,ok,,"box 7: OCR read 'GYliaeth', model says 'Mixer' | year not printed"
+web_9354f0fd21.jpg,7f3f165342139623e69b73e38363d84f801bf8f0af6afcdc5b7171a4b9442abc.jpg,ok,,"box 5: OCR read 'Ism', model says 'SAT\nNOV\n28TH' | box 8: OCR read 'OVETKE', model says 'IN BLACK' | box 14: OCR read 'MOISZA', model says 'MONSTA MOVEZ' | box 25: OCR read 'WLSOV', model says 'CHRYSTALE WILSON' | OCR missed description: '1ST 100 TICKETS' | OCR missed description: 'HALF-OFF' | year not printed"
+web_681d226ed1.jpg,7f5f8bea5cc0d328659682c99d31e1aaf968575bd404651ad5c69dfb0acc92cf.jpg,ok,,year not printed
+web_a46eb1bfd2.jpg,7f73c9861fe1ebe83411b3a17da084e31e6bf38e3dc383dee6dc8595aab1f3ca.jpg,ok,,
+web_f211f77330.jpg,7fa8f1cfc02bfc244415cd3275d903373cb1bad206c0bb19c2a3366ef9f513f1.jpg,flagged,model text differs a lot from the OCR text on 2 of 4 boxes (OCR may be poor on this flyer),"box 1: OCR read 'I', model says 'SEMINAR' | box 3: OCR read '1', model says 'SERIES' | no date line found"
+web_45b488f14d.jpg,7fdfd3452076eaaf51063ab9b5d75fbc22898240dfd28f1e426d10c760be132a.jpg,flagged,OCR missed title: 'MONTH',"box 7: OCR read 'FBL', model says 'FRI NOV' | box 9: OCR read '20m4]', model says '20TH' | OCR missed other: 'Eats & Beats Jazz' | year not printed"
+web_e0883e108c.jpg,7ffceeab7340ae9e2d3173d3f8d5379103b7e5280f15cd7276335e826fae82eb.jpg,flagged,the OCR found no text,
+web_f77b307f94.jpg,801c4ff67bb135a02f00b2607f94bbd865034ca72186b52d125be5c0f3665c72.jpg,ok,,year not printed
+web_148b77265e.jpg,80b2c934c7559c6e1bca88c28e95895ff9855bb52e387ee19874b45698a47089.jpg,ok,,"box 12: OCR read 'Hli""sugk', model says 'HOUSTON HOTSPOTS'"
+web_e9f76ac871.jpg,81a9f8fdc3ea5682afdc7cef9738d810fe778b4cba957d7f18012bcef3a242dd.jpg,flagged,OCR missed title: 'CROWN' | OCR missed title: 'Folks Only' | OCR missed title: 'DESTINATION' | OCR missed title: 'PHILLY' | no line was tagged title | flyer prints weekday 'S A T U R D A Y' but 2031-11-22 is a Saturday,year not printed
+web_07f9f16795.jpg,82360b2a7555721a69454a4c7a6b2a5c90543a8e13b4552fd54cfdb04fead8d1.png,flagged,OCR missed title: 'Carib Winter',"box 13: OCR read '""Hehdey Ohe', model says 'Holiday Cheer' | box 29: OCR read '5 E 4 $ 0 N', model says 'S E A S O N' | OCR missed other: 'JACKSONVILLE CARIBBEAN CARNIVAL'"
+web_9d1cd93885.jpg,8279d1edb17101775ab33c68bf31f9337bc0cd9b67257178da3500b55a9eb06b.jpg,ok,,OCR missed other: '•' | year not printed
+web_608794fdbc.jpg,82921db7d2d426972e472c02606df68461da249c5a8174209d3f6f6fbed22592.jpg,ok,,"box 6: OCR read '0', model says '•' | box 17: OCR read '9', model says ',' | box 31: OCR read 'SHEE', model says 'ART SOUL & Sound'"
+web_9c05d861ce.jpg,84b397545c4b9c4dc13df660be8f9b8c6abc5173646f832197785f514249d5a1.jpg,ok,,
+web_eb7b27fae3.jpg,84b4a52439752b95294d09ec7c91961935cbb962631c306e89bd32e4da25abb1.jpg,ok,,"box 1: OCR read 'Gs', model says 'Paris' | box 2: OCR read '0', model says 'POWERTEAM' | box 16: OCR read 'BitbtnJateh', model says 'Bill Walsh' | box 33: OCR read 'uccesD', model says 'SUCCESS PROGRAMS'"
+web_06c1528d4f.jpg,84b69570d0d9c61af13934fcbf4bbebb8987567d0b09fc09f186aa121f9990b0.jpg,ok,,"box 1: OCR read 'Zo We', model says 'to the' | box 3: OCR read '@', model says 'a' | year not printed"
+web_7584e2cc38.jpg,855a2c200e2d6c37a504048ca7c271845fe55f8ef7e6e0528a151f5a6a37af3e.jpg,ok,,"box 9: OCR read '5', model says '–' | box 11: OCR read '0', model says '📍' | year not printed"
+web_27a7901e7f.jpg,8611b5a945f8b9c7667637d5dc9f58a6924490376058679c94a6ffd4cdb4ba9d.jpg,ok,,"box 3: OCR read 'Xainyl', model says 'Hanukkah Soiree' | year not printed"
+web_4c44aaf340.jpg,86535c29e451c3a620c370c2a7eb68e23294295e80abcfc86322ba142770564f.jpg,flagged,OCR missed title: 'NEW 20\nYEAR 27' | no line was tagged title,OCR missed description: 'WATCH THE FIREWORKS FROM THE PATIO' | OCR missed other: 'A Downtown Bar & Restaurant'
+web_f2e9a1723c.jpg,86e7e4074376e444d573b848610caed056a9d7b3278434ac8ef3b050589d96d8.jpg,ok,,"box 1: OCR read 'IDe Dc 2ec', model says 'We the People'"
+web_51428a31c9.jpg,87d46f7f743289411419f2b8fc31f0bfbc2faff4871902dca043e947ab51a078.jpg,flagged,OCR missed title: 'CO.',year not printed
+web_67f19cea6f.jpg,884e30f2458f74d2c4b3553d6c1cd3f87e64275b98d3b5e67b7aadfca8b3b04c.jpg,flagged,OCR missed title: 'RETURNS TO HOUSTON',"box 7: OCR read 'Viee', model says 'BIGGEST' | box 8: OCR read '83', model says ""INT'L"" | box 9: OCR read 'NOTO', model says 'VIBE'"
+web_c1b26f67b3.jpg,8ac6b6d6c951ac83aa1fc1b4c23bb8f24518e33cd00b5cb217cf415fb33649d1.jpg,flagged,OCR missed day: 'EVERY 3RD FRIDAY OF THE MONTH',"box 5: OCR read 'OPH', model says '10 PM' | OCR missed description: 'MUSIC & DANCING' | year not printed"
+web_800d18987d.jpg,8b53c127888ecabc6d8f8a42cf8d59dfa472307abb9791ac5549b42f0f4dbae0.jpg,ok,,no date line found
+web_64eb69b7e7.jpg,8b6b197e25767290cd9e13db003fdbd25e8d4e6098cbe879f1715af9fd213649.jpg,ok,,year not printed
+web_65301d28c3.jpg,8bd280394e122381789aae3289cc5dc92be9ae1b03f64795fe3b255be8ced954.jpg,flagged,the OCR found no text,
+web_53a2f23a9e.jpg,8cb7dfdada3f33308d6ff8093bd38c9c143d4904bfdd217f286c6611d50fd32c.jpg,ok,,year not printed
+web_2247d355a6.jpg,8cd79d9a095b27c047ddff047ef1b8506fab6e5b408585f43fa952f14cbde8bb.jpg,ok,,"box 2: OCR read 'SPAGHtul', model says 'SPAGHETTI\nTHANKS\nGIVING' | year not printed"
+web_3e5f569d92.jpg,8dd9538e380356a508aa61f6f9e36d444c95af69f0c8bd6a0032fc9dae491702.jpg,ok,,year not printed
+web_136786b9bd.jpg,8e2b8061e56c5d2c1d2bc2a6f18f2a153362488d7992d0386168f8607bbeacf8.jpg,flagged,the OCR found no text,
+web_4022070a51.jpg,8e9839e41ca941dc85d2dcd6ff1d3082b6c2743cb4b58e18840edca0e4d64b50.jpg,flagged,the OCR found no text,
+web_aad19d6cc1.jpg,8ee0c723d7a84146bddddd8195c49815beff2bfc2fa00bf8cff0b7e5676eec36.jpg,flagged,OCR missed time: '6:00–7:30pm',year not printed
+web_0a971b2b72.jpg,8f4f5809109c506796b03b061a6315f5554830e03d07aa8e3c6ea2d44a89ddfd.jpg,ok,,"box 5: OCR read 'Bu', model says 'BLACK OUT' | box 16: OCR read 'Ntjn', model says 'element MYTH'"
+web_123ba559d6.jpg,8fb2136c6f15e547ac79e08ec25f5f74697485a29a8229c3ba77ad33b3e147cb.jpg,ok,,"box 0: OCR read 'W', model says 'TRIVIA' | box 1: OCR read '23', model says 'LEAGUE' | box 6: OCR read 'DL FIL', model says 'EAT. PUTT. DRINK.' | box 11: OCR read 'EHAALARNGT', model says 'CHALLENGE ENTERTAINMENT' | no date line found"
+web_01715078fc.jpg,8fbfc22206330536f25d27d67ead6a9d55e918cbf22f089616e555557eb4fe25.jpg,ok,,"box 1: OCR read 'utey', model says 'Kinky' | year not printed"
+web_0499918558.jpg,8ffaa94db7fd30d67640efd851368be800cef1bfd5dbbd667d2c9f81cb2a32c1.jpg,flagged,the OCR found no text,
+web_e562c9359d.jpg,9049ffba92c9ba473e984f4f5eb76060f00337e2db528f048cf8108d8770e06a.png,ok,,year not printed
+web_14b9680b9c.jpg,90d8f71905b26bd011e0c421dff5af2279d99cb13b26ebf08d6e5260aa8dd01a.jpg,flagged,model text differs a lot from the OCR text on 2 of 3 boxes (OCR may be poor on this flyer),"box 0: OCR read '8?', model says 'NØTØN' | box 1: OCR read '4VEA', model says 'STEVE AOKI' | year not printed"
+web_79d0a76fce.jpg,9100c37128a2fadacd413bb3b47575915a8a204ad360cb1c1a1e3560c322c57d.jpg,flagged,"OCR missed location: '511 FREMONT ST, LAS VEGAS, NV'",year not printed
+web_745386db04.jpg,92c93f39e1beb0c992cc63bfc22bd935fc6c79b885cea87d8fd709a0219930c8.jpg,ok,,year not printed
+web_415a7bc76f.jpg,92ef75e571c79c49e33033b6a6c1b097eb715ec3641b3fe009cf02c63175f038.jpg,ok,,year not printed
+web_4644001475.jpg,93cf03ce437b8d1f224b2ab68f20b94765f62ceaab30fbee746dab9141a28d02.jpg,ok,,
+web_d615a33dc2.jpg,9444d861f9512efaa196c85c2e774c82b0ee316ee6c9108f15a15bc06197a300.jpg,flagged,"OCR missed location: 'FINE ARTS BUILDING, 410 S. MICHIGAN AVENUE, STUDIO #801A, CHICAGO'","box 14: OCR read 'TYECUTIYE CM', model says 'EXCLUSIVE OIL' | box 19: OCR read '#ORLIOF', model says 'WORKSHOP' | OCR missed description: 'PAINTING SERIES' | OCR missed description: 'ART WORKSHOPS' | year not printed"
+web_eec0cac4de.jpg,94ede61a8d02bb82ca2e3cbf975f87af547c6671184bd1cc65ee42cbbfb6f8e3.jpg,ok,,"box 8: OCR read '0', model says '•' | box 11: OCR read 'Nh', model says 'Kulture' | year not printed"
+web_69d5839afe.jpg,9642a686747542324edc785a88f4a93f3abb8c3caf4a4be49781954bd5160e9b.jpg,ok,,
+web_af7e99be68.jpg,96aa2816582e3cbe3a3eb1653fab056ce10b59fcb5aa6975fb98cd0ad3c3ef40.jpg,ok,,year not printed
+web_c130b71265.jpg,988c01cbab1bbab8eb34b5dfaff06d1f69e3117403a3e291321e7f3b3f341c4e.jpg,flagged,OCR missed location: 'SUITES' | OCR missed location: 'CASINO',"box 6: OCR read '0', model says '•'"
+web_42be56883d.jpg,989bdedbcfa8fbff57d7aa47ae3c5f7230426f243cf4033ab0a63d743e4600db.jpg,ok,,OCR missed description: 'WINNER OF THE PULITZER PRIZE' | year not printed
+web_f61d70346e.jpg,9a084de534d4885c700640567a63c4aed36561ae4155721477885a79a84a7347.jpg,ok,,"box 15: OCR read 'Fim', model says 'PHILADELPHIA FILM SOCIETY' | OCR missed other: 'AMERICAN FILM UNITED'"
+web_d16fe01e38.jpg,9a8f25c13e4c6e44682133ee85e01d59d0a5a35523b5136c27db759e1ff9ba25.jpg,ok,,no date line found
+web_518f655795.jpg,9ae75c1e0d601763bf5c0ebf77bf019bd6b0de3c517d2e48e67749775f1e9ec5.jpg,flagged,OCR missed title: 'Right Moves' | OCR missed title: 'That Never' | OCR missed title: 'Outta Style!',"box 41: OCR read '2', model says '1' | box 42: OCR read '3', model says '2' | box 76: OCR read '4 0 M E $', model says 'HOMES' | OCR missed description: ""YOU'LL Strut AWAY WITH"" | year not printed"
+web_248b1f29a1.jpg,9afadaad65c6f6c8dd56e357d358548cfc9da6d2ed05174d22ed716620a27213.jpg,ok,,"box 11: OCR read 'ZVAV', model says 'LUAU' | box 23: OCR read 'Nijn', model says 'MYTH element' | OCR missed description: 'ALL VINYL NIGHT' | OCR missed other: 'PRODUCTIONS'"
+web_d4609150c8.jpg,9b3f9f5be41045efd8abf50f72d9689a7f6c63ba2bc85cc78fa786abd8e3202d.jpg,ok,,"box 18: OCR read '2', model says '–'"
+web_9a117cba91.jpg,9b79ff8dfe380588a43d233afd93afd3f0d0e12b4d1681b8dc54143886c0a7f3.jpg,ok,,
+web_63d8e37e3f.jpg,9b84e5422f1763aa29f3f82e929401b4770e5b81a4484c72893d6a0dc2831793.jpg,ok,,"box 5: OCR read 'O.sOpI', model says '6:30pm' | year not printed"
+web_9757e52acc.jpg,9c279aebc1ed271eb656f9c7197d0393d91eb7361162d8f4fc752d49cb841b49.jpg,flagged,OCR missed title: 'R.O.B.' | OCR missed title: 'AND' | OCR missed title: 'THANKS',year not printed
+web_290c8b22d4.jpg,9d8a931f3140d2ba562c15ed6f46e9df9e32980c350e7529b6bc0f81391fa776.jpg,ok,,"box 6: OCR read 'MIU', model says 'UUMUUS' | box 40: OCR read '1', model says '|' | box 42: OCR read 'I', model says '|' | box 44: OCR read '1', model says '|' | OCR missed description: 'CONTEST'"
+web_e7a93719fc.jpg,9ded3703c387e93e92892d7077eef41e1177ee34d539630ae8e3e78d0fd959a6.jpg,ok,,"box 1: OCR read '0', model says '•' | box 3: OCR read '0', model says '•' | box 12: OCR read 'Eeczocq]', model says 'ELDORADO' | box 15: OCR read 'ERPESBR', model says 'EL DORADO BALLROOM AT PROJECT ROW HOUSES' | year not printed"
+web_b1cca612f4.jpg,9e7fe39a52f90e4b5d19263f1fa3451dcb4834a61c5c232c8f81ade5bad348fc.jpg,ok,,"box 1: OCR read 'Hai:', model says 'HABIBEATS\nHOUSE' | OCR missed other: 'BLNK CNVS' | year not printed"
+web_92c477177d.jpg,9f5b454d118b23d5f06b3422e180e6c109b6fc47e4e477cbf069f91759fdf5a6.jpg,ok,,
+web_a127d7da3a.jpg,9ff0e475a2ff5ba03564cfa7acbdadbb40b34b9bd29d81146ae4edcabea62033.jpg,ok,,year not printed
+web_f619def10c.jpg,a1a2e907030a0828f53053f39933cbbfd4f90da5e1598d66b7c62fdd9e959939.jpg,flagged,OCR missed title: 'MINGLE & CREATE',"box 3: OCR read 'QAYY', model says 'OTAKU' | box 20: OCR read 'tchcid', model says 'build' | box 27: OCR read 'ZZ', model says 'X' | box 37: OCR read 'fora', model says 'a' | OCR missed description: 'creative circle.' | OCR missed description: 'A' | OCR missed description: 'women' | OCR missed description: 'turning fandom' | OCR missed description: 'creative' | OCR missed description: 'opportunities.' | year not printed | no date line found"
+web_5b64223b2d.jpg,a2352109e5336e439fff48cbc4df6c05fc0dab80f8fa8ae36fcf8321c2999a04.jpg,ok,,
+web_8168c326a6.jpg,a23f834bd2800e0b28caa8122dfcdcc92279a6a9f211321b40984b19b490aa6d.jpg,flagged,OCR missed title: 'TUCKAJAMES' | OCR missed title: 'Holiday',"box 5: OCR read 'Rco', model says 'Red' | box 10: OCR read 'Ouuat', model says 'Annual' | year not printed"
+web_42e78f4802.jpg,a3c6669e9c9f6397e133c8d40df227afde4826363a81acfc4ce44b1b1592ba19.jpg,flagged,OCR missed title: 'The Baddies Ball™',year not printed
+web_507f6cab84.jpg,a4c5c4f5c4b258c8bb497d74f58e83b9410d3537fb88d92c730551425d7b22b4.jpg,flagged,OCR missed title: 'ART & POETRY',year not printed
+web_8573e6a5c7.jpg,a5e2c41aa5953412b43b38d10a13c84c53f27f347e8c2ff49b2022a7ed62ce15.jpg,flagged,OCR missed title: 'LOVE' | OCR missed title: 'FRIDAYS',"box 16: OCR read '(D', model says 'VODKA'"
+web_ca2cedc1c0.jpg,a6680e32371d299a419d4bf6ba5da7f56b56d161e201ed9679f15cf0abeaf48f.jpg,flagged,OCR missed title: 'FREMONT STREET' | OCR missed title: 'REGGAE' | OCR missed title: 'PARTY' | no line was tagged title,"box 2: OCR read 'LLas', model says 'MUSIC FESTIVAL' | box 7: OCR read '~', model says '-' | year not printed"
+web_5ec905df6e.jpg,a77de6c6212fc9ac1fdc8cc625e511b75bc7c63a42fbfacdf0d63746ecabf9b5.jpg,flagged,OCR missed title: 'HOLLY DOLLY CHRISTMAS',year not printed
+web_b5db208641.jpg,a7cb593d1c110f667e7d9119b97725113fbbf3c2f3e24c21b30ff61ab4e83b31.jpg,ok,,"box 0: OCR read 'Icd', model says 'mood' | year not printed"
+web_96aeccb19a.jpg,a86b402790a49cba6d4b893423bcf84ad62626cd671f15a342f4165c1fe50b8a.jpg,ok,,OCR missed other: 'Northeast Florida'
+web_7896ec41f2.jpg,a8a84ff4f83cfd2933092b491fa1a2694d24bef6133c3128402c151d0a151a27.jpg,ok,,year not printed
+web_41beecc152.jpg,a9eabbd61cff732a93fe1daa847223d321976cda36829596d6e53b5f77487130.jpg,flagged,OCR missed title: 'DANDO GRACIAS Y PREFIENDO',"box 4: OCR read '71r10', model says 'TRIO' | box 12: OCR read '72', model says 'TRIO' | box 13: OCR read 'Jo', model says 'TRIO LOUNGE' | box 14: OCR read 'a', model says 'LOUNGE' | year not printed"
+web_7bb4f1001c.jpg,aa1e2c7ae20cdf0688420e5e9c0d5d4e7351ae78ef4068d83b0e40dfe095c4d0.jpg,ok,,"box 12: OCR read 'Art=', model says 'Holiday'"
+web_87747cdf4e.jpg,aa7eb3ff4bf426ede18cbc6a09966b3d36194c7202ae9075ef6bbcccd8188fd3.jpg,ok,,"box 6: OCR read 'C', model says '©' | box 10: OCR read 'Fddo', model says 'FOOD.' | year not printed"
+web_673d6fc72d.jpg,aabdef24cefbbe0d70e130077e0ba6b7614842c33aeed988e7f3e8eb120cefab.jpg,ok,,year not printed
+web_262f3aab42.jpg,aac3cb96277aad7d3c2d443991978bedf7b2b164971185402e29114fb021cdea.jpg,flagged,OCR missed title: 'BLONDISH' | OCR missed time: '8 PM',OCR missed description: 'PAT BENATAR' | year not printed
+web_f70dd01747.jpg,ac48b2a67cc35059dd033ebd4b0c8ae8495bfa1bd3c5c544a75565d2e1fa8cbb.jpg,ok,,OCR missed other: 'Las Vegas Cannabis Tours' | OCR missed other: 'x'
+web_e20253d79c.jpg,ad45f4ab6d350521e13b55326d9662f10a7f9b283973e7a48d345c41e32535c2.jpg,ok,,am/pm assumed
+web_7226a13b4c.jpg,ada43c63d70241f8fd3837149371df1bd6a58e016d115c9f177cd465a51ae224.jpg,ok,,year not printed
+web_285f73882f.jpg,af0752c2aed0d3cb2b5eac1b177c04f11c349421563007876f292c901826fb8a.jpg,flagged,OCR missed title: 'LIST',year not printed
+web_acbf31790c.jpg,b05064aec60d179cddacd60a6ea564800eecc1605b6ccf64812961e0dc2ddef1.jpg,ok,,"box 1: OCR read '(Badt', model says 'The Buck Hotel' | box 5: OCR read 'Hold35', model says 'Holiday Party' | year not printed"
+web_850f41a89f.jpg,b059c71b7add95ea59ac0df8c6ac5684bc5f91165ea17767452efca68c3705c2.jpg,ok,,year not printed
+web_0d46fa9706.jpg,b1ca841a34a8d5a5cf3c90c68e0055782a3f48aacb12cdddab342b06fd82d4d9.jpg,flagged,OCR missed title: 'OVO',"box 9: OCR read '98H', model says '10PM 2AM' | OCR missed contact: 'TICKETS ONLY AVAILABLE ON' | year not printed"
+web_20278fcfc6.jpg,b204e47dd3c0b496a75e1bcb42907e32a14310cadf93096792ca028466294976.jpg,ok,,year not printed
+web_1c086f71a2.jpg,b207f38907d84b45b6041795b15b207d4a9e4a3cdb42fa916b8446b0e51224a8.jpg,ok,,"box 6: OCR read 'P%u', model says 'PITCH Par-tee'"
+web_080293e24d.jpg,b252f2d3202dc10b9a75366df57de88402abc939ec531046f1265168d3bfaac7.jpg,ok,,
+web_838db45d51.jpg,b3c497dccac3a33f1fee1d13555da580038f9cc35d34bf3a6298c7b5c75ccb4b.jpg,ok,,
+web_fa13ebf26d.jpg,b3ccdb495c74e64624b70993266a8bba56d9e4218a345ac0ad89e0734296c13f.jpg,ok,,"box 11: OCR read '0', model says '•' | year not printed"
+web_c67df1f7e9.jpg,b541c1792bda80da00226afc8249ec989d5f5c8651503988fcaeac48f4316187.jpg,flagged,OCR missed title: 'Classes',"box 2: OCR read '@osnt', model says 'Presents' | OCR missed other: 'LAS VEGAS'"
+web_89b55f5fa1.jpg,b5a3b150e7657a9a3e766581c3fdaa7fab99196e714199561e099fead5f98d83.jpg,ok,,
+web_7e82f269ee.jpg,b64490114c7a2a86a43348541e1b0ca6b151bb9d8679bab7740a1a36e78e3695.jpg,flagged,OCR missed title: 'BIRTH-Tay' | OCR missed title: 'BASH',year not printed
+web_50ff6033cf.jpg,b648f0269c7d13c5b3a741165b7058fde67b5e61153199e59725d002f4bbd67d.jpg,flagged,"OCR missed title: 'HUNT' | OCR missed time: '8PM' | OCR missed location: 'MOOSE & OAK' | OCR missed location: 'MONTGOMERY, TX'","box 1: OCR read '0', model says 'OAK' | box 7: OCR read ""PP'"", model says 'PRESENTS' | box 12: OCR read '8', model says 'e' | box 15: OCR read '0 0 5 E', model says 'MOOSE' | box 16: OCR read 'Culd', model says 'COMEDY' | OCR missed contact: '@COMEDIANKEISHAHUNT' | OCR missed description: 'HEADLINER' | OCR missed contact: 'HERE' | year not printed"
+web_fd39a7a184.jpg,b73f7c3191114e89b80e23d81c2c97bbf85e72f6ddb5bfd0a14076235aa214a2.jpg,ok,,"box 15: OCR read 'V', model says '♡' | box 21: OCR read '1', model says '|' | box 28: OCR read '1', model says '|' | OCR missed description: 'Learn, Dad!' | year not printed"
+web_644b88ce25.jpg,b76b9ee2689c75aab1b9a21cac7579d27617a5120a33f143c1f1d596906e6619.jpg,flagged,model text differs a lot from the OCR text on 4 of 13 boxes (OCR may be poor on this flyer),"box 3: OCR read '5', model says '-' | box 5: OCR read 'ONL@WE', model says 'ONLOVE XPERIENCES' | box 7: OCR read 'ONL@WE', model says 'ONLOVE XPERIENCES' | box 10: OCR read '0', model says '@' | year not printed"
+web_49b9c9cf3e.jpg,b96d9b17c3fdedbdee246625747b3f4927dc23de321d05c62944849c761a4e5a.jpg,ok,,year not printed
+web_c7e7a10b52.jpg,b997ca4031a97b89765cd68629e430b3fbbe06c7b8f52235f57838c90fef57fb.jpg,ok,,"box 0: OCR read '8', model says 'B' | OCR missed other: 'BREWHOUND' | OCR missed other: 'NEPTUNE' | year not printed"
+web_2172ba25b5.jpg,bab6320e7e2b0a200cb6aa24aa851d36e8037bd606017978d0b6d5cda8b1e913.jpg,flagged,"OCR missed title: 'BFWS' | OCR missed title: 'FRIDAY' | OCR missed title: 'WEALTH' | OCR missed day: 'NOVEMBER 27, 2026' | OCR missed time: '10AM -'",
+web_a70cc778c3.jpg,bae1ddeac0a75c31f4393efb91abbeabac8daa5b76d056db6fb0df6d4d8001ae.jpg,flagged,"OCR missed location: ""Community College of Philadelphia's Black Box Theatre""",year not printed
+web_52cca1404b.jpg,bb57ef8dd20f374fc5f1cfa613a9144e136388b106f58e737051347b02cf518f.jpg,ok,,year not printed
+web_1c71f3da78.jpg,bbd7f79b9dd730e52dec93330274581a527db63711117dc0621903249bca661a.jpg,ok,,"box 9: OCR read 'Ghocdate', model says 'DIPPED\nIN\nChocolate' | year not printed"
+web_97336f1677.jpg,bbe1787e86b7e48520fae738b897cf44bc8c7fd96f7ceff068b0be28061a47e7.jpg,ok,,year not printed
+web_2e64a5e706.jpg,bc05fbf1b8861e5beeabdb7715213ac688b65352cb0aefbc008207f80aa7634e.jpg,ok,,"box 2: OCR read 'DAEOGGEUAL', model says 'INTELLECTUAL DIALOGUE' | year not printed"
+web_a803b6ae63.jpg,bc29c6a733d42a982e69dad42bcba76d29e052aa3773fa0a6d419e186e1fee78.jpg,ok,,
+web_1f3768117b.jpg,bc56cabc0d864800011f1b6634801a3ff1a717bdb4705588fca0ef089a009a2c.jpg,flagged,OCR missed title: 'LAUGH OR TRASH',"box 21: OCR read 'S81', model says 'GOLD SPIKE' | OCR missed other: ""MAKE 'EM LAUGH"" | year not printed"
+web_83fab03b8c.jpg,bc763a9af57f724609d5d3aad40d587e9bae8d761e506e6ddca44633953b0007.jpg,ok,,"box 6: OCR read 'HOHEY', model says 'HOLIDAY GALA' | year not printed"
+web_492971764d.jpg,bd496d4b0221ddc3cb7b5d13a60c9a4cbcbdfcff937109c34b20e705334f5f29.jpg,flagged,OCR missed title: 'SPEED DATING' | OCR missed title: 'Before' | OCR missed title: 'Holidays!',"box 0: OCR read 'N', model says '♡' | box 2: OCR read 'V', model says '♡' | OCR missed description: '$30.00 CASH AT THE DOOR' | year not printed"
+web_095cde7e5d.jpg,bf56360b48e089b02358fb3c7e28ca288f7ad6064f23b8bd5f370c504177e545.jpg,ok,,"box 4: OCR read 'E', model says 'DRESS\nFOR\nSUCCESS' | box 12: OCR read 'ktld', model says 'benefiting' | year not printed"
+web_80b42994ee.jpg,c0a9c0152e3e010a007b6e97e4a48b45c8978f9de003fc62b948417fa2bec76e.jpg,ok,,"box 0: OCR read 'ALUMN', model says 'BLACKSHEAR ALUMNI' | box 1: OCR read '38', model says 'PRE-SALE TICKETS $40' | box 7: OCR read '1', model says '|' | box 10: OCR read '0', model says '📍' | box 14: OCR read '0', model says '▶' | OCR missed other: 'ASSOCIATION PRESENTS' | OCR missed description: 'DOOR PRICE $50' | year not printed"
+web_ad5c5b8956.jpg,c0ce15428fc666f27092405c2742f4c383b187e43f203fff411c824509fb29b6.jpg,ok,,year not printed
+web_44ac2daaa1.jpg,c1a51762be18b1b0a275a4a76240c18a2318fe31da84298b71e24fe3363e0101.jpg,ok,,OCR missed other: '×' | OCR missed other: '@'
+web_69f2d1192d.jpg,c21e5eed1a695f10be3932a4f2472c9ef75b8cc154ea36647e87051a5ccd3c32.jpg,ok,,year not printed
+web_15fb1c7cb7.jpg,c30b3fcb6c9531a524b61010354f5ec9386f097887623c523d51006be770d1fc.jpg,ok,,"box 0: OCR read 'ohloit', model says 'Darley' | year not printed"
+web_31285ab08b.jpg,c46b062f3cef398616c49ecf7b15f0c57273e1030220984d46cff00a1bdcafba.jpg,flagged,OCR missed title: 'CHRISTMAS JAWN' | no line was tagged title,"box 10: OCR read '128', model says '12 2026'"
+web_dbe638f0af.jpg,c57ac9060d95ad9479644c6cb1d8501132bf443de9fb4fc933225c40d7d8388a.jpg,ok,,"box 0: OCR read '7', model says 'Ten' | box 6: OCR read '9', model says '•' | OCR missed other: 'SCHOOL' | OCR missed other: 'HP' | OCR missed other: '11'"
+web_fa397e3d6c.jpg,c62cf2e753ecd1f19452b9785e0a266850ec0ca0b8328fddf56d6bcc61151aaf.jpg,ok,,year not printed
+web_0c7b0cdd06.jpg,c635558101ffa51ef3a2440daad61734371bda3d5b5984732e7f88a9f87c8f89.jpg,ok,,year not printed
+web_c633eff65e.jpg,c84479630cb72d4f0d6e049d358802800c0bc9976a9c68411b825953f907a9d2.jpg,ok,,"box 8: OCR read '0', model says '•' | box 11: OCR read 'Nh', model says 'Kulture' | year not printed"
+web_8204559440.jpg,c89f52cb674ff32a8e5346d389d39963e3db05f80aced3bcd7b528dddfc34510.jpg,ok,,"box 11: OCR read '98t', model says 'New York Times bestselling author' | year not printed"
+web_3515ee4aea.jpg,c925f51f415dfc6de4b27ba7d9ed672b5cf63a5f190c3646ee5434c3e4d0a330.jpg,flagged,OCR missed title: 'NO Billionaires',year not printed
+web_31f31c7c71.jpg,c951700b8d6d111393443aba7eb0c89c105ef70982afca9ec6f7f12973ae3f11.jpg,ok,,year not printed
+web_b544b4f7d0.jpg,c9edb1ed9b2bfc67ea1604b2ec7cafca39a002b9f6124b51d4af581697456ead.jpg,ok,,year not printed
+web_f119399e72.jpg,c9ef869f503e51ff71a6101d38b33169bb5ccb6d8b2a8be4c5e4a070bebccae0.jpg,ok,,"box 4: OCR read 'Lae', model says 'K.I.O.S'"
+web_a0ae029dc2.jpg,cad002a6c8157896487f74663510bbc35032b964f2526a40688db65499eafbe4.jpg,ok,,"box 1: OCR read 'I', model says '|'"
+web_ba702bb093.jpg,cb4def3af8cdade49a3ab3ec6fc2b18510fd5db62a94f0a8c5d1fac8753cecd1.jpg,ok,,"box 4: OCR read '8', model says 'BLNK CNVS' | year not printed"
+web_0590139641.jpg,cc8304116fcfa64382d920b84beffacad7f32066b11263c48d6cf6718c4d3788.jpg,ok,,"box 1: OCR read 'Dr', model says ""Dr. Seuss's"" | year not printed"
+web_4c1671928d.jpg,cc8b8f61b3bc5d123aab240f75d7eb4f1d4725dfe915ab818463958efde6e18d.jpg,flagged,OCR missed title: 'SILENT PARTY',year not printed
+web_e57a71d076.jpg,ccc6ff1a4c061fa2d4bb87c62798fdcd999165ad53c9cbeb89ce332097c595f8.jpg,ok,,year not printed
+web_02ea9e1201.jpg,cd7611263425394db7c7f1de5ce89a1ee81c134064e5e282703497bdc58be522.jpg,flagged,OCR missed title: 'XO THURSDAYS' | OCR missed title: 'Unplugged' | flyer prints weekday 'THURSDAY' but 2038-10-08 is a Friday,"box 9: OCR read '0', model says '•' | box 11: OCR read '""', model says '•' | box 16: OCR read '{=', model says '$1' | box 20: OCR read '{158', model says '$7' | year not printed"
+web_0590afb3b6.jpg,cd9dcb0b77aea831886359e180bf0b70a5e6dbf40564c940ef4d6956f25400a5.jpg,ok,,"box 0: OCR read 'Iquation', model says 'Wings of\nTransformation' | box 4: OCR read '~onoly', model says 'MAGNOLIA' | box 10: OCR read '45', model says 'HEALING ARTS COLLABORATIVE'"
+web_bc058d24f7.jpg,cddc2aca3132a21adaf84641cf1350af5973245db6f751be0c2062ed5eb8f470.jpg,ok,,"box 12: OCR read 'QUp', model says 'OUR' | box 13: OCR read '0', model says 'TROOPS' | box 14: OCR read '@', model says 'BOOTS' | box 16: OCR read '1', model says 'HONOR'"
+web_97774de875.jpg,ce6d21b0e75ef466369d52b617af0320e84dbb0a27fa5e827ae42ca8e13efb26.jpg,ok,,"box 8: OCR read '""taks', model says 'THE GOOKS' | OCR missed other: ""FATTY'S"" | OCR missed other: 'PRESENTED BY' | year not printed"
+web_707c7d12d8.jpg,ceb924cf5b78cc2f1f4678423b08d0acbb902851aa10bf4c5ce73bcf6473e760.jpg,ok,,year not printed
+web_4a9afc871f.jpg,ceedef9e6597f02b273ef1ee69076e4a8f65287bf5a3472f5bb712dea24bbc35.jpg,ok,,year not printed
+web_2f3fe0cb6b.jpg,cf0e3a595eb991181d510b52dbc59c4d8a585ea08c155ea270fc957e0ff6e2ea.jpg,ok,,"box 0: OCR read '66', model says '“' | year not printed"
+web_3c345543f3.jpg,cf396fd64e3be860783a289c9f60b2b00eb4312217b4415ed8dab7c44783c202.jpg,ok,,"box 5: OCR read '5', model says '-' | box 12: OCR read '_', model says '-' | year not printed"
+web_8bf7fa0b46.jpg,d02c1646aee43384e90293e330cd793b16b13e980c6524684e04991ec2d28eaf.jpg,flagged,"OCR missed title: 'FOR THE COMMUNITY, BY THE COMMUNITY'","box 2: OCR read 'Lss', model says 'THE BASS' | box 3: OCR read 'WiStoic', model says 'THAT STOLE CHRISTMAS' | box 4: OCR read '@BuECOMWUMTL:ELTIECOMWUMTZ', model says 'BLOCK PARTY' | box 9: OCR read 'JouR3', model says 'SLOPPY JOE' | box 21: OCR read 'CqO LBL', model says 'WHO-VILLE HIDEOUT STAGE:' | box 22: OCR read 'CrS)', model says '(AFTER HRS)' | OCR missed description: 'FEATURING:'"
+web_ee14a4cd8d.jpg,d07aae873ae46033b93dd647c785e812e84d3377e2deec4d04c7e091e77825c9.jpg,flagged,"OCR missed title: ""Meet Houston's Top Single Professionals"" | no line was tagged title",
+web_f024e97b86.jpg,d0c150d60259f162e38eb4dafc9684733b8b5db961bb580b7e70d3b6caa03dec.jpg,ok,,"box 1: OCR read 'Rz', model says 'RE+' | box 25: OCR read 'Z3', model says 'Solar Energy Industries Association' | year not printed"
+web_62019460ef.jpg,d0d531913b3bfa7b94a938b749d8834e348c8f29ce6edb0d80e9bc3468a8daf8.jpg,flagged,"OCR missed title: 'Noche de Reggaeton, Dembow, y más!'",
+web_d9dcfc9a1e.jpg,d0e88a2720734f05ed9c2a0e8a39b5d05a3e8e7e9cf23020bfeeece9a4e39d6f.jpg,ok,,
+web_7d9c6735be.jpg,d11fd3e14754594c8e03f82c601bc9db94f0484ef102267db70e6a69401b3cf4.jpg,flagged,OCR missed title: 'SPEED',"box 1: OCR read 'G44', model says 'GAA'"
+web_65a085aeff.jpg,d31c833180d1aa1d134a9fb17e0ee096d645f781e551dbf849ae460435e2ac3f.jpg,ok,,
+web_b9c3bd1099.jpg,d445d6a01bd8a533a4270cf44c7551a05f02168e0e2644b14a54f959be9e6c74.jpg,flagged,OCR missed title: 'PLANET' | OCR missed title: 'DESERT ROCK' | OCR missed title: 'VIII',"box 3: OCR read '0', model says '•' | box 6: OCR read '0', model says '•'"
+web_311ff14fdb.jpg,d4a19e5fa35c42936f62dc1f8cb37faa2cd2eb116ac8782347d1fad1aca0d022.jpg,ok,,year not printed
+web_00beedf5c0.jpg,d5b19550bfb581c5147eae3b770e752f786ef3010ad7b5de404247eb78dcd847.jpg,ok,,"box 1: OCR read 'BSNESSRMACE', model says 'MONTGOMERY BUSINESS ALLIANCE'"
+web_e910414916.jpg,d65640e3816e7e4911b0b96c32f6a61100ee98520325d93d7b75ae9f7e5ad7be.jpg,flagged,OCR missed day: 'SAT NOV',"box 1: OCR read '@5mdY', model says 'DJ SMOKY' | box 12: OCR read '77', model says 'The' | year not printed"
+web_63cc4ca3e4.jpg,d7176551f67180897596dd7a02df7f2a74e3689fe7daec00c23d3ec39476e840.jpg,ok,,OCR missed other: 'Badie' | year not printed
+web_2ef5187e0a.jpg,d719c0d8af94b2abcabc351d929a1d3051b6e00298d33414ab340a1204a5d85d.jpg,ok,,"box 14: OCR read 'For""', model says 'TBR'"
+web_09a94449fe.jpg,d71a790ff7cb785d1ce2e94fc9e3afc631d82bef8d4e51742356aabcd2e0caa6.jpg,ok,,"box 0: OCR read '5', model says 'SLEEK' | box 14: OCR read 'E3', model says 'COPERNICUS' | box 17: OCR read '76', model says '6:30 PM' | box 24: OCR read 'BDPM', model says '8:00 PM'"
+web_3c989f3e17.jpg,d9f06e9104836b66f19970b27af29d16524a8fbfbcba9e357f5f88f4d5d32abb.jpg,flagged,model text differs a lot from the OCR text on 5 of 16 boxes (OCR may be poor on this flyer),"box 3: OCR read 'Roy', model says 'FRIDAY NOV' | box 4: OCR read '[ori', model says '10PM' | box 5: OCR read 'ZOm', model says '20TH' | box 6: OCR read 'E', model says 'til LATE' | box 15: OCR read 'dug', model says 'QUEBRADITA DARKS' | OCR missed description: '21+' | year not printed"
+web_4c096d1c4b.jpg,da4d7c0a7adae9ae317220eddc21103fd22362442183fd9ce25e2b4cdb7b4096.jpg,ok,,OCR missed description: 'DEEJAY ALI' | year not printed
+web_a2f79a636e.jpg,dac8b87efa21b05839ba32b8a7c2c933da9dd9560ff56359490fedc937db5dfa.jpg,ok,,year not printed
+web_83a474fc57.jpg,dbc890807517ef305152ef8cad4853afb5f18f0becda81413b9b2193d93f253e.jpg,ok,,"box 2: OCR read 'Jtk', model says 'Italian' | OCR missed description: 'A CANDID CONVERSATION ABOUT ALIGNING BRAND STRATEGY WITH THE NEEDS AND AMBITIONS OF FRANCHISE OWNERS' | year not printed"
+web_052fa5bd47.jpg,dc7fe10e0fdb43a46c5de69fc195bfe000bbeb9704d6d9744b5db34585b2337a.jpg,ok,,"box 12: OCR read 'Vvrby', model says 'Drinks' | year not printed"
+web_cdd4cf44ef.jpg,dc96f2ea61d32abdabbed95466000e5044e4b5cb24aa3e0d2bf3567a54e765a1.jpg,ok,,OCR missed other: 'BLNK CNVS'
+web_26b7c6d724.jpg,dcf86497bbf9ac07d63e5d1848f96e32d012b51594ecd92239cb57991529752c.jpg,flagged,OCR missed title: 'GORILLAT' | OCR missed title: 'THE',year not printed
+web_987ad5c85c.jpg,e0457dbc69e47219c5ae295956444bc24de118c06677a1afafd9984a18484831.jpg,flagged,OCR missed title: 'RECONNECT' | no line was tagged title,OCR missed other: 'BARELY ALIVE PRESENTS' | OCR missed description: 'SUPPORT' | OCR missed contact: 'TICKETS AT BARELYALIVE.COM' | year not printed
+web_aa5e547f80.jpg,e05189608db92fd5cb9fc082d0948bcbd3bec5a7bc482ed980898ef7a491ebaa.jpg,ok,,year not printed
+web_f4de278eeb.jpg,e17caaffcb7a133b721d1ad548eb14443428578c12f29d142b6740026454b993.jpg,ok,,"box 0: OCR read 'B', model says 'PA' | box 9: OCR read 'Tteas', model says 'Ideas Grow'"
+web_9eedaa900a.jpg,e257aeeff0cf536226b9ddc5a58a40d57c97ca2beba12cf1ba7cb83b5407c80a.jpg,ok,,"box 7: OCR read '0', model says '-' | box 22: OCR read 'Bconagprtent', model says 'Economic Development' | year not printed"
+web_6f6023b407.jpg,e3f18c9da23398df8e6ef029c3d4ed42ba17bbc31021adf0c5264c175260b6db.jpg,ok,,year not printed
+web_4ffefec009.jpg,e43faa696898d74cbf5d702ef76755b9dae81fe92a9dbba388860c891189002c.jpg,flagged,OCR missed title: 'Breakfast' | OCR missed location: 'PHILMONT COUNTRY CLUB',OCR missed other: 'EST' | year not printed
+web_8ffa12f5e2.jpg,e4e90b248b18a7b49d37feae19f67addbf3fe5c076439fdcb754c5147c347190.jpg,ok,,year not printed
+web_f8c7003e3c.jpg,e4fd107ed511c22862720eb6be55384e3ccb25330d2897dc9c8efb537678633a.jpg,ok,,"box 9: OCR read '@21', model says '27' | year not printed"
+web_667c882cca.jpg,e5e2738e588c33194e173a73d10c5c73d187e474f2626cf898067f3a1a1e246c.jpg,ok,,
+web_727bcb8a8b.jpg,e69820b63e9e15b917c2764cba2c4d54eeb1983f918d2b02e882bd40b2b08b2d.jpg,ok,,"box 44: OCR read 'NyA', model says 'MYTH' | year not printed"
+web_4115302440.jpg,e6cd9b10c0daf0cdeb05911761376de2901966d4895ba05bb199a01e4973c413.jpg,flagged,"OCR missed title: 'MIKEY B.' | OCR missed title: 'COMEDY NIGHT IN HUNTSVILLE, TX' | no line was tagged title",OCR missed description: 'ADULT SHOW' | year not printed
+web_289ef8a7c3.jpg,e78252a89fb5138646e9d1d41be5ed140a23182d89f4cba3d15a0bbbec4e9b4a.jpg,flagged,model text differs a lot from the OCR text on 17 of 20 boxes (OCR may be poor on this flyer) | OCR missed title: 'Mania' | OCR missed title: 'POKE-PIT',"box 0: OCR read '8', model says 'FIGHT NIGHT' | box 1: OCR read 'JOOPM', model says '9:00PM' | box 3: OCR read '4', model says '↑ ↓' | box 4: OCR read '8', model says 'EDM' | box 5: OCR read '9', model says 'FIGHT NIGHT' | box 6: OCR read 'F', model says 'O' | box 7: OCR read 'g', model says 'FIGHT NIGHT' | box 8: OCR read 'g', model says '↓ ← →' | box 9: OCR read '9', model says 'NIGHT' | box 10: OCR read '8', model says 'WRESTLING' | box 11: OCR read 'H', model says '↑ ↓ ← →' | box 12: OCR read '8', model says '← →' | box 13: OCR read '1', model says 'POKEMON PRO-WRESTLING' | box 14: OCR read '8', model says 'WRESTLING' | box 17: OCR read '1', model says '↑ ↓' | box 18: OCR read '1', model says 'WRESTLING' | box 19: OCR read '1', model says '↑ ↓'"
+web_a3e9e72eb0.jpg,e7cae62e0d10dbe0f8c4b86d4a74c60b7241b1c1aac16052b0ff44482153c405.jpg,ok,,"box 2: OCR read 'Jaur', model says 'Dawn' | box 13: OCR read 'Datc', model says 'DGMU' | year not printed"
+web_3dc1407402.jpg,e7e722428e3fe38cb26b2976d4a0a8efd2e196878029709c30f1f8eb657ab1af.jpg,ok,,year not printed
+web_f3a1201556.jpg,e80060779456c1b94f675eb13a0cfae13b52ac6febd7b3bdaae99b9520af7ec8.jpg,ok,,"box 5: OCR read '~', model says '-' | box 19: OCR read '0', model says '•'"
+web_0c6ef00293.jpg,e9e5a7ba0b1338a8424d3fc86f40921b5c6e2b4e51fe2530c6f2e5de03a952bf.jpg,ok,,
+web_fc3e53afbd.jpg,ecb321a73d121d24ce1d0cd117aad39a1afc25bf83a217d818f7c5b3b6ed466e.jpg,flagged,model text differs a lot from the OCR text on 5 of 6 boxes (OCR may be poor on this flyer) | OCR missed location: 'sound-bar',"box 0: OCR read '8', model says 'SAT DEC 5TH' | box 1: OCR read 'JOPM', model says '10PM UNTIL' | box 3: OCR read 'B A R . € 0 H', model says 'www.sound-bar.com' | box 4: OCR read 'ts', model says 'HOUSE MUSIC IS HOME' | box 5: OCR read 'g24', model says 'DANCE MANIA TERRY HUNTER GENE HUNT STRIZ MARK ANGEL' | OCR missed other: 'I LOVE HOUSE MUSIC CHICAGO' | OCR missed contact: 'www.mixproductions.com' | year not printed"
+web_a20c5d319c.jpg,ecea0723d4ddc6b768506560bc9cedffd98ab90851e175680d92fa74070ab4ec.jpg,flagged,OCR missed title: 'cabaret' | OCR missed title: 'matinee',"box 4: OCR read 'W', model says 'camp' | year not printed"
+web_ee5ddd7c77.jpg,f002680498e6f28a143135ce3a6e4a008ba12abdfad476ee3c72c1dc07d91124.jpg,flagged,OCR missed day: 'Wednesday' | flyer prints weekday 'Wednesday' but 2027-11-11 is a Thursday,"box 5: OCR read 'ior^', model says '1 Year' | box 8: OCR read 'ReR', model says 'R&B' | box 11: OCR read '42', model says '60' | box 12: OCR read 'Tli8', model says '18' | year not printed"
+web_b74cb2310d.jpg,f032ee8afa1c540df330006a050d8b747bd6730299c8bb7b8768394345a3bd3f.jpg,ok,,OCR missed other: 'Northeast Florida'
+web_203390db41.jpg,f07e9ed0d368197c341b62d27c369d7adf0d814adc0159144796db615a07164f.jpg,ok,,year not printed
+web_23ba73b315.jpg,f1170822e8305898c863498f308f6577b22b46189c25dafed8bcab9f50b160df.jpg,flagged,OCR missed title: 'Christmas Doormat',"box 11: OCR read 'YoWv _', model says 'bring your' | box 29: OCR read '(et $ _', model says 'let’s' | box 33: OCR read 'YoWl _', model says 'your' | year not printed"
+web_413fb89e61.jpg,f3303df2803e712f928b900ad2dcee58ad26e8a68ad5b57572a516e3620b428d.jpg,ok,,"box 22: OCR read '0', model says 'O' | box 25: OCR read 'T 0', model says 'TO LIFE.' | OCR missed other: 'BRINGING' | year not printed"
+web_e0d0632da8.jpg,f3a9fc99286d5ab14393d2866010d2eef8b231548c84bb29ecb89f5710f6f92f.png,ok,,"box 2: OCR read 'DZ667', model says 'DAGGZ' | OCR missed description: 'STINK FINGER' | year not printed"
+web_2dd5f6366c.jpg,f4d9085ab062cd614aeda991120d74adcbeecdb9aa8eff6f78e068161803ee9c.jpg,ok,,"box 2: OCR read 'W', model says 'KENNEL' | box 9: OCR read '1', model says 'BULLY'"
+web_b13472219d.jpg,f5f2f2a8d80970d0122e523aef21d6ba167aa19c53aad95e8cb3bd21aa37bed5.jpg,ok,,"box 11: OCR read 'HITHHRH !', model says 'RIFTBORNE' | year not printed"
+web_e5d21259ba.jpg,f5f595e35f4a3225e07e81a360f0b88b1d1a962f64a203bbd92ccc87f9a8b251.jpg,ok,,year not printed
+web_7929a0dd71.jpg,f6191896e1083b8e3ca77bf0931d8f554373d53a462c9d9fd32645931ca91a2c.jpg,ok,,"box 20: OCR read 'Greoctloaase', model says 'Great company' | OCR missed description: 'A worthy cause' | OCR missed description: '&'"
+web_54835beb57.jpg,f7af4ba3ea87ce314705298575068eaabf56168b65456380e29a7e650b7d30fc.jpg,ok,,
+web_c73bec296e.jpg,f7e2e7040d7770f4976357d1e61986ddfa94568cfc43d78dd1c24ee662889064.jpg,ok,,"box 7: OCR read 'Zty', model says 'PSYCHY\nSELLY' | box 16: OCR read 'ZNORLY', model says 'ENTRY 21+ ONLY' | year not printed"
+web_3e6b9998df.jpg,f8a84bc5de2dfc340192921b53ed58ee9e53127bde2351639f051bdacca73034.jpg,flagged,"model text differs a lot from the OCR text on 2 of 6 boxes (OCR may be poor on this flyer) | OCR missed location: 'LAS VEGAS, NV'","box 0: OCR read 'Yrere idd +', model says ""you're invited to"" | box 5: OCR read 'T4', model says '5TH Anniversary Party'"
+web_913e2a7ee1.jpg,f9561d4ff3ca228b17d2ff8592832c9a2672f4bc2767e16f24a8ac9fefd38778.jpg,ok,,"box 6: OCR read '2', model says '-' | box 12: OCR read '8', model says 'THE BOOK' | box 13: OCR read '3', model says 'BUY'"
+web_60747d420a.jpg,fa137f95943d847b2b9e50c4f29baf3dddce63188e7d09b115902bd92ce3eaae.jpg,ok,,"box 3: OCR read 'H', model says 'A' | OCR missed other: 'funded in part' | OCR missed other: 'through Houston Arts Alliance' | year not printed"
+web_92e15bcc65.jpg,fc6b5344c23d42e145c8404e736b5ec4e0638d03927d5d02ee9f31c5d16de098.jpg,flagged,OCR missed title: 'MAGIC HUNKS' | OCR missed time: 'SHOW TIME',"box 5: OCR read 'TC', model says '®' | box 10: OCR read 'IDww', model says 'TEXAS HIDEOUT BAR AND GRILL' | box 24: OCR read 'Qul', model says 'HUNKS' | year not printed"
+web_7541f5c1cb.jpg,fd509b7d03c7f75d89347400cacec53fa5c0025377f787941b14de77ff67be1f.jpg,ok,,
+web_e5f9adb5c6.jpg,fd919dadfe013953efeb7cc702681726540a97936f4e1fc6673293ffe09062d6.jpg,flagged,OCR missed title: 'GLOW',"box 1: OCR read 'NLtr', model says 'element MYTH'"
+web_47b062a973.jpg,fe150502b5d238bfa7b764b803d46889e5f2ec69e7b8b5e2e0eb47fe5866db7f.jpg,ok,,"box 5: OCR read '5', model says '–' | box 7: OCR read '5', model says '–' | box 12: OCR read '_', model says '–' | year not printed"
+web_15d35e82fd.jpg,fe68f13125ac581a89214b5c8863745901c8cbee57506f00317785106bcacfec.jpg,ok,,"box 3: OCR read 'Iali', model says 'Table' | year not printed"
+web_efa9414af6.jpg,feef853db4b66fa14342397b6a1a6ddde59c5b9f7cc61049a9c36a8c17675b6c.jpg,ok,,"box 6: OCR read 'DATE NGHT', model says 'Your Holiday\nDATE NIGHT AWAITS'"
+web_d01939081f.jpg,ff12bf1f7e020ee27d8d1666cdb9e00262c098764e0f4ad4e0f5c99b39979f96.jpg,ok,,"box 5: OCR read 'M U $ | €', model says 'MUSIC' | year not printed"
+web_79b9261a94.jpg,ff2270aa0569d0f6eb20418548cc067a3ef5ad307765df83d64557331c7d1dac.jpg,ok,,
+web_a865c03622.jpg,ffdaebeef873440c3a2584b83e19870a990f007ce615bcae1e7da7fda2b756cf.jpg,ok,,
+web_2bb8d7f340.jpg,fffd0929393aff25fd44464dc8931075dde7170ae32b0732b254115aa796f5fc.jpg,ok,,"box 2: OCR read 'Wd@', model says 'WEEKEND' | box 4: OCR read '7', model says ',' | year not printed"

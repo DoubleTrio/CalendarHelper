@@ -29,7 +29,12 @@ from Flyer_Net import LineDetector, LineRecognizer, LineTagger
 
 # SETTINGS
 # DATA_PATH = 'flyer_dataset'
-DATA_PATH = 'C:\\Users\\katie\\Desktop\\VIZA_669\\CalendarHelper\\backend\\ImageDataset\\flyer_dataset_v3'
+# DATA_PATH = ['C:\\Users\\katie\\Desktop\\VIZA_669\\CalendarHelper\\backend\\ImageDataset\\flyer_dataset_v3', './flyer_real']
+#TODO: i probably should swap this so that it's more flexible
+DATA_PATH = ['C:\\Users\\katie\\Desktop\\VIZA_669\\CalendarHelper\\backend\\ImageDataset\\flyer_dataset_complex_large', 
+             'C:\\Users\\katie\\Desktop\\VIZA_669\\CalendarHelper\\backend\\ImageDataset\\synth-data-font-var',
+             'C:\\Users\\katie\\Desktop\\VIZA_669\\CalendarHelper\\backend\\ImageDataset\\synth-data-font-var-2',
+             'C:\\Users\\katie\\Desktop\\VIZA_669\\CalendarHelper\\backend\\ImageDataset\\synth-data-fonts-var-3']
 RESULTS_DIR = 'results'
 DET_SIZE = 768                       # flyers are shrunk to fit a 768x768 square for the detector
 DET_SETTINGS = dict(epochs=50, lr=2e-3, batch=8)
@@ -40,7 +45,7 @@ SEED = 1
 # junk filter used when reading a flyer: detections that do not look like real text are dropped
 MIN_LINE_CONFIDENCE = 0.60          # average recognizer confidence over the characters it read
 MIN_ALNUM_CHARS = 2                 # a line needs at least 2 letters/digits
-MIN_ALNUM_RATIO = 0.60              # ... and most of its characters must be letters/digits
+MIN_ALNUM_RATIO = 0.60              # and most of its characters must be letters/digits
 DEVICE = 'cuda' if torch.cuda.is_available() else 'cpu'
 
 
