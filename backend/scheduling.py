@@ -19,7 +19,7 @@ load_dotenv(BACKEND_DIR / ".env")
 SYSTEM_PROMPT = (BACKEND_DIR / "prompts" / "scheduling.txt").read_text()
 INPUT_SAFETY_PROMPT = (BACKEND_DIR / "prompts" / "input_safety.txt").read_text()
 NO_CLARIFICATIONS_PROMPT = (BACKEND_DIR / "prompts" / "no_clarifications.txt").read_text()
-DEFAULT_MODEL = "protected.gemini-3.1-flash-lite"
+DEFAULT_MODEL = "protected.gpt-5.6-luna"
 
 
 def send_request(path: str, payload=None):

@@ -10,12 +10,12 @@ export function getAuthMessage(snapshot, pending) {
     if (status?.pending || status?.message === "Google Calendar connected.") {
         return "Please reconnect Google Calendar.";
     }
-    return status?.message || "Connect Google Calendar to add a testing event.";
+    return status?.message || "Connect Google Calendar to create events.";
 }
 
-export function getEventMessage(snapshot, pending) {
-    if (pending === MESSAGE_TYPES.ADD_TESTING_EVENT || snapshot?.connection.eventPending) {
-        return "Adding testing event...";
+export function getEventMessage(snapshot) {
+    if (snapshot?.connection.eventPending) {
+        return "Calendar request in progress. Check your review tab.";
     }
     if (snapshot?.eventStatus?.pending) {
         return "Previous event request was interrupted. Check your calendar before trying again.";
@@ -24,7 +24,7 @@ export function getEventMessage(snapshot, pending) {
 }
 
 export function getImageMessage(snapshot, pending) {
-    if (pending) return "Sending image to backend...";
+    if (pending) return "Uploading image...";
     if (snapshot?.imageStatus?.pending && !snapshot?.imageState.pending) {
         return "Previous upload was interrupted. Please try again.";
     }

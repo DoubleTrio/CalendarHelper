@@ -24,11 +24,11 @@ function getEventContext() {
  * @typedef {{status: typeof SCHEDULING_STATUS[keyof typeof SCHEDULING_STATUS], events: CalendarEventInput[], clarifications: string[], assumptions?: string[]}} SchedulingResponse
  */
 /** @param {string} text @returns {Promise<SchedulingResponse>} */
-async function postTextToBackend(text) {
+async function postTextToBackend(text, context = getEventContext()) {
     if (typeof text !== "string" || !text.trim()) throw new Error("Enter text.");
     if (text.length > 20000) throw new Error("Use at most 20,000 characters.");
     try {
-        const response = await backendApi.post("/text", { text, ...getEventContext() }, { timeout: 70000 });
+        const response = await backendApi.post("/text", { text, ...context }, { timeout: 70000 });
         return response.data;
     } catch (error) {
         if (error.response) {

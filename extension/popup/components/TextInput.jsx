@@ -29,12 +29,12 @@ export function TextInput({ status, connected }) {
             placeholder="Paste or type event details here..."
             className="w-full rounded-lg border border-slate-400 bg-white p-3 pl-4 text-sm"
             onChange={event => { setText(event.target.value); setResult(null); }} />
-        <p className="text-xs text-slate-500">{connected ? "Creates events in your connected Google Calendar." : "Connect Google Calendar to add events."}</p>
+        <p className="text-xs text-slate-500">{connected ? "Review and confirm the details before anything is added." : "Connect Google Calendar to review events."}</p>
         <Button id="send-text-btn" type="submit" disabled={busy || !connected || !text.trim()}>
-            {busy ? "Creating events..." : "Add to calendar"}
+            {busy ? "Preparing review..." : "Review events"}
         </Button>
         <p id="text-status" role={message?.ok === false ? "alert" : "status"} className="text-xs text-slate-500">
-            {busy ? "Creating calendar events..." : message?.message || ""}
+            {busy ? "Preparing your event review..." : message?.message || ""}
         </p>
     </form>;
 }

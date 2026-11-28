@@ -10,13 +10,12 @@ export function CalendarControls({ snapshot, refresh }) {
     const connection = snapshot?.connection;
     const busy = !snapshot || !!pending || connection.authPending || connection.eventPending;
     const authMessage = getAuthMessage(snapshot, pending);
-    const eventMessage = getEventMessage(snapshot, pending);
+    const eventMessage = getEventMessage(snapshot);
 
     async function run(type) {
         setPending(type);
         setError("");
         try {
-            console.log("[React popup] Requesting:", type);
             await browser.runtime.sendMessage({ type });
         } catch (error) {
             setError(error.message);
@@ -27,16 +26,15 @@ export function CalendarControls({ snapshot, refresh }) {
     }
     return <>
         <Button id="connect-btn" disabled={busy} onClick={() => run(MESSAGE_TYPES.CONNECT_GOOGLE)}>
-            Connect Google Calendar
+            {connection?.connected ? "Reconnect Google Calendar" : "Connect Google Calendar"}
         </Button>
-        <Button id="audio-btn" disabled={busy} onClick={() => run(MESSAGE_TYPES.CONNECT_GOOGLE)}>
+        {/* Audio support is not implemented yet.
+        <Button id="audio-btn" disabled={busy}>
             Send Audio Test Btn Placeholder
         </Button>
-        {connection?.connected && <Button id="test-event-btn" disabled={busy} onClick={() => run(MESSAGE_TYPES.ADD_TESTING_EVENT)}>
-            Add Testing Calendar — tomorrow at 2 p.m.
-        </Button>}
-        {eventMessage && <p id="event-status" role="status" className="text-xs text-slate-500">{eventMessage}</p>}
+        */}
         <p id="status" role="status" className="text-xs text-slate-500">{authMessage}</p>
+        {eventMessage && <p id="event-status" role="status" className="text-xs text-slate-500">{eventMessage}</p>}
         {error && <p role="alert" className="text-xs text-slate-500">{error}</p>}
     </>;
 }

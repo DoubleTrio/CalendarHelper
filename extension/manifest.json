@@ -7,10 +7,12 @@
     "scripts": [
       "shared/messageTypes.js",
       "shared/schedulingStatus.js",
+      "shared/calendarEvents.js",
       "build/axios.min.js",
       "api/backend.js",
       "api/googleCalendar.js",
       "background/image-upload.js",
+      "background/event-review.js",
       "background/background.js"
     ]
   },
@@ -22,6 +24,7 @@
   },
   "permissions": [
     "menus",
+    "notifications",
     "identity",
     "storage"
   ],

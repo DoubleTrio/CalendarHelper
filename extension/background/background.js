@@ -86,22 +86,6 @@ async function connectGoogle() {
     }
 }
 
-// Send a random event!
-/** @param {Date} [now] @param {number} [hour] @param {string} [title] @returns {{summary: string, start: {dateTime: string}, end: {dateTime: string}}} */
-function buildTestingEvent(now = new Date(), hour = 14, title = "Testing Calendar") {
-    const start = new Date(now);
-    start.setDate(start.getDate() + 1);
-    start.setHours(hour, 0, 0, 0);
-    const end = new Date(start);
-    end.setHours(hour + 1, 0, 0, 0);
-    return {
-        summary: title,
-        // ISO UTC timestamps represent the local times above without ambiguity.
-        start: { dateTime: start.toISOString() },
-        end: { dateTime: end.toISOString() }
-    };
-}
-
 // Recheck the session for every event: parsing can outlive the original token.
 async function insertCalendarEvent(event) {
     const session = await getSession();
@@ -116,91 +100,51 @@ async function insertCalendarEvent(event) {
     }
 }
 
-async function createEventsFromText(text) {
-    if (!await getSession()) throw new Error("Please connect Google Calendar first.");
-    const schedule = await postTextToBackend(text);
-    if (schedule?.status === SCHEDULING_STATUS.NO_EVENT) {
-        return "No scheduling event found. Nothing was added to your calendar.";
-    }
-    if (schedule?.status === SCHEDULING_STATUS.NEEDS_CLARIFICATION) {
-        throw new Error(schedule.clarifications?.join(" ") || "Please provide more scheduling details.");
-    }
-    if (schedule?.status !== SCHEDULING_STATUS.READY || !Array.isArray(schedule.events) || !schedule.events.length) {
-        throw new Error("The backend did not return any calendar events.");
-    }
-
-    // Multiple events from one text prompt is possible!
-    const events = schedule.events.map(event => {
-        if (!event?.summary || !event.start || !event.end ||
-            !(event.start.dateTime || event.start.date) || !(event.end.dateTime || event.end.date)) {
-            throw new Error("The backend returned an incomplete calendar event.");
-        }
-        const { summary, start, end, description, location, recurrence, reminders } = event;
-        return { summary, start, end, ...(description ? { description } : {}),
-            ...(location ? { location } : {}), ...(recurrence ? { recurrence } : {}),
-            ...(reminders ? { reminders } : {}) };
-    });
-    let added = 0;
-    try {
-        for (const event of events) {
-            await insertCalendarEvent(event);
-            added++;
-        }
-    } catch (error) {
-        // Never retry the batch automatically: earlier events may already exist.
-        throw new Error(`${added} of ${events.length} events added. ${error.message}`);
-    }
-    return events.length === 1
-        ? `Added “${events[0].summary}” to Google Calendar.`
-        : `Added ${events.length} events to Google Calendar.`;
-}
-
 async function sendTypedText(text) {
+    await browser.storage.local.set({ textStatus: { pending: true, message: "Preparing your review..." } });
     let result;
-    await browser.storage.local.set({ textStatus: { pending: true, message: "Creating calendar events..." } });
-    try {
-        result = { ok: true, pending: false, message: await createEventsFromText(text) };
-    } catch (error) {
-        result = { ok: false, pending: false, message: error.message };
-    }
-    await browser.storage.local.set({ textStatus: result });
+    try { result = await prepareReview(text); }
+    catch (error) { result = { ok: false, message: error.message }; }
+    await browser.storage.local.set({ textStatus: { ...result, pending: false } });
     return result;
 }
 
 async function addSelectedText(text) {
-    await browser.storage.local.set({ eventStatus: { pending: true, message: "Creating calendar events..." } });
-    try {
-        const message = await createEventsFromText(text);
-        await browser.storage.local.set({ eventStatus: { pending: false, message } });
-    } catch (error) {
-        await browser.storage.local.set({ eventStatus: { pending: false, message: `Could not add event: ${error.message}` } });
-    }
-}
-
-// Keep the explicit testing button separate from text scheduling.
-async function addTestingEvent() {
-    try {
-        await browser.storage.local.set({ eventStatus: { pending: true, message: "Adding testing event..." } });
-        const event = buildTestingEvent();
-        await insertCalendarEvent(event);
-        const when = new Date(event.start.dateTime).toLocaleString();
-        await browser.storage.local.set({
-            eventStatus: { pending: false, message: `Added “${event.summary}” for ${when} (one hour).` }
-        });
-    } catch (error) {
-        await browser.storage.local.set({ eventStatus: { pending: false, message: `Could not add event: ${error.message}` } });
-    }
+    const result = await sendTypedText(text);
+    await browser.storage.local.set({ eventStatus: { pending: false, message: result.message } });
 }
 
 // Example: sendMessage({ type: MESSAGE_TYPES.CONNECT_GOOGLE }) starts or joins one sign-in.
 // Share each in-progress Promise to prevent duplicate windows or simultaneous POSTs.
 browser.runtime.onMessage.addListener(
     /** @param {{type: string}} message */
-    message => {
+    (message, sender) => {
+        const reviewTypes = [MESSAGE_TYPES.GET_REVIEW, MESSAGE_TYPES.ANSWER_CLARIFICATION,
+            MESSAGE_TYPES.CONFIRM_EVENTS, MESSAGE_TYPES.CANCEL_REVIEW];
+        if (reviewTypes.includes(message.type)) {
+            // Only our extension pages may read drafts or confirm them.
+            if (!sender?.url?.startsWith(browser.runtime.getURL("popup/"))) {
+                return Promise.resolve({ ok: false, message: "Open this review from the extension." });
+            }
+            if (message.type === MESSAGE_TYPES.GET_REVIEW) {
+                return getReview(message.id).then(draft => ({ ok: true, draft }))
+                    .catch(error => ({ ok: false, message: error.message }));
+            }
+            if (activeText || activeEvent || activeAuth) return Promise.resolve({ ok: false, message: "Another calendar request is running. Please wait." });
+            const action = message.type === MESSAGE_TYPES.CONFIRM_EVENTS ? confirmReview
+                : message.type === MESSAGE_TYPES.CANCEL_REVIEW ? cancelReview : answerClarification;
+            activeText = action(message).then(draft => ({ ok: true, draft }))
+                .catch(error => ({ ok: false, message: error.message }))
+                .finally(async () => { activeText = null; await updateSelectionMenu(); });
+            return activeText;
+        }
         console.log("[Background] Message type:", message.type);
         if (message.type === MESSAGE_TYPES.SEND_TEXT) {
             if (activeText || activeEvent || activeAuth) return Promise.resolve({ ok: false, message: "A calendar request is already running." });
-            activeText = sendTypedText(message.text).finally(() => { activeText = null; });
+            activeText = sendTypedText(message.text).finally(async () => {
+                activeText = null;
+                await updateSelectionMenu();
+            });
             return activeText;
         }
         if (message.type === MESSAGE_TYPES.GET_CONNECTION) {
@@ -213,20 +157,19 @@ browser.runtime.onMessage.addListener(
         }
         if (message.type === MESSAGE_TYPES.CONNECT_GOOGLE) {
             if (activeEvent || activeText) return activeEvent || activeText;
-            if (!activeAuth) activeAuth = connectGoogle().finally(() => { activeAuth = null; });
+            if (!activeAuth) activeAuth = connectGoogle().finally(async () => {
+                activeAuth = null;
+                await updateSelectionMenu();
+            });
             return activeAuth;
         }
-        if (message.type === MESSAGE_TYPES.ADD_TESTING_EVENT) {
-            if (activeAuth || activeText) return activeAuth || activeText;
-            if (!activeEvent) activeEvent = addTestingEvent().finally(() => { activeEvent = null; });
-            return activeEvent;
-        }
+
     }
 );
 
 
 // Add to the context menu
-browser.runtime.onInstalled.addListener(async () => {
+async function initializeMenus() {
     // Updates/reloads can retain an existing menu with this ID.
     await browser.menus.removeAll();
     browser.menus.create({
@@ -238,25 +181,41 @@ browser.runtime.onInstalled.addListener(async () => {
         id: SELECTION_MENU_ID,
         title: "Add text to calendar",
         contexts: ["selection"],
-        visible: false
+        visible: true,
+        enabled: !!await getSession()
     });
-});
+}
 
-browser.menus.onShown.addListener(async () => {
+// Background pages can restart without firing onInstalled.
+const menusReady = initializeMenus().catch(error => {
+    console.log("[Calendar background] Could not create context menus:", error.message);
+});
+browser.runtime.onInstalled.addListener(() => menusReady);
+
+async function updateSelectionMenu() {
     try {
+        await menusReady;
         const connected = !!await getSession();
         await browser.menus.update(SELECTION_MENU_ID, {
-            visible: connected,
+            visible: true,
+            title: connected ? "Add text to calendar" : "Add text to calendar (connect Google first)",
             enabled: connected && !activeAuth && !activeEvent && !activeText
         });
-        await browser.menus.refresh();
     } catch (error) {
         console.log("[Calendar background] Could not update the selection menu:", error.message);
     }
+}
+
+browser.menus.onShown.addListener(async () => {
+    await updateSelectionMenu();
+    await browser.menus.refresh();
 });
 
 browser.menus.onClicked.addListener(info => {
     if (info.menuItemId !== SELECTION_MENU_ID || activeAuth || activeEvent || activeText) return;
-    activeEvent = addSelectedText(info.selectionText || "").finally(() => { activeEvent = null; });
+    activeEvent = addSelectedText(info.selectionText || "").finally(async () => {
+        activeEvent = null;
+        await updateSelectionMenu();
+    });
     return activeEvent;
 });
