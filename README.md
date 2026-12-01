@@ -9,6 +9,8 @@ npm ci
 npm run build
 ```
 
+To run the backend, see instructions in [the backend README](backend/README.md).
+
 After building:
 
 - Open Firefox and enter `about:debugging` in the address bar.
