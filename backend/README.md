@@ -24,12 +24,10 @@ python -m uvicorn main:app --reload
 Server: [http://127.0.0.1:8000](http://127.0.0.1:8000)  
 API docs: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
-`backend/.env` is loaded automatically (existing environment variables take precedence):
+[Create a TAMUS API key](https://docs.tamus.ai/docs/prod/api-tool/create-and-test-api-key/), then save it in `backend/.env`
 
 ```text
 TAMUS_AI_CHAT_API_KEY=your_key_here
 ```
 
-Optional settings: `TAMUS_AI_CHAT_API_ENDPOINT` and `TAMUS_AI_CHAT_MODEL` (default `protected.gemini-3.1-flash-lite`). Keep `.env` out of Git.
-
-`POST /text` accepts `text`, `referenceTime` (UTC ISO datetime from JavaScript), and `timeZone` (IANA name). It returns scheduling JSON with `status`, `events`, `assumptions`, `clarifications`, and optional `temporalWindow`. It does not create calendar events. 
+Optional settings: `TAMUS_AI_CHAT_API_ENDPOINT` and `TAMUS_AI_CHAT_MODEL` (default `protected.gemini-3.1-flash-lite`).
