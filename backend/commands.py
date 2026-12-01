@@ -1,4 +1,5 @@
 import io
+import logging
 import os
 import warnings
 
@@ -8,6 +9,7 @@ from PIL import Image, UnidentifiedImageError
 from starlette.concurrency import run_in_threadpool
 
 from context import EventContext
+from flyer_service import extract_event
 from scheduling import DEFAULT_MODEL, schedule
 
 
@@ -37,7 +39,7 @@ def inspect_image(data: bytes) -> dict:
         raise HTTPException(415, "The uploaded file is not a valid supported image.")
 
 
-async def handle_image(image: UploadFile, context: EventContext) -> dict:
+async def handle_image(image: UploadFile, context: EventContext, extractor=None) -> dict:
     try:
         data = await image.read(MAX_IMAGE_BYTES + 1)
         if len(data) > MAX_IMAGE_BYTES:
@@ -50,7 +52,16 @@ async def handle_image(image: UploadFile, context: EventContext) -> dict:
             "reference time:", context.referenceTime.isoformat(),
             "timezone:", context.timeZone, flush=True,
         )
-        return {"status": "received", "bytes": len(data), **details}
+        response = {"status": "received", "bytes": len(data), **details}
+        if extractor is not None:
+            # the flyer models are slow and blocking: keep them off the event loop
+            try:
+                response["event"] = await run_in_threadpool(extract_event, extractor, data, context)
+                print("[ClipCal] Event:", response["event"], flush=True)      # debug: remove before deployment (logs flyer contents)
+            except Exception:
+                logging.getLogger("clipcal").exception("Flyer extraction failed")
+                raise HTTPException(500, "Could not read the flyer image.")
+        return response
     finally:
         await image.close()
 

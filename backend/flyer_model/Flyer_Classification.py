@@ -16,15 +16,16 @@ import re
 import sys
 import time
 
+import numpy as np
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
 import torch.optim as optim
 
-from backend.experiments.ImageDataset.flyer_extractor.Flyer_DataLoader import (FlyerDataLoader, Charset, MAX_CHARS, OUTPUT_FIELDS, TAGS, assemble, cer, crop_quad, crop_to_tensor,
+from Flyer_DataLoader import (FlyerDataLoader, Charset, MAX_CHARS, OUTPUT_FIELDS, TAGS, assemble, cer, crop_quad, crop_to_tensor,
                               geo_features, letterbox, mask_to_lines, order_lines, pad_crops, read_rgb)
-from backend.experiments.ImageDataset.flyer_extractor.Flyer_Calendar import build_ics, normalize_calendar      # date/time -> calendar values, ICS file (no torch needed)
-from backend.experiments.ImageDataset.flyer_extractor.Flyer_Net import LineDetector, LineRecognizer, LineTagger
+from Flyer_Calendar import build_ics, normalize_calendar      # date/time -> calendar values, ICS file (no torch needed)
+from Flyer_Net import LineDetector, LineRecognizer, LineTagger
 
 # SETTINGS
 DATA_PATH = 'flyer_dataset'
@@ -287,8 +288,9 @@ class FlyerExtractor:
             m.eval()
 
     @torch.no_grad()
-    def __call__(self, path):
-        img = read_rgb(path)
+    def __call__(self, path_or_image):
+        # a file path, or an RGB uint8 numpy array (height, width, 3) that is already in memory (what the backend passes in)
+        img = path_or_image if isinstance(path_or_image, np.ndarray) else read_rgb(path_or_image)
         H, W = img.shape[:2]
         # step 1: find the text lines
         canvas, s = letterbox(img, self.det_size)
