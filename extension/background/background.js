@@ -168,16 +168,26 @@ browser.runtime.onMessage.addListener(
 );
 
 
-// Add to the context menu
+function createMenu(options) {
+    return new Promise((resolve, reject) => {
+        browser.menus.create(options, () => {
+            const error = browser.runtime.lastError;
+            if (error) reject(new Error(error.message));
+            else resolve();
+        });
+    });
+}
+
+
 async function initializeMenus() {
     // Updates/reloads can retain an existing menu with this ID.
     await browser.menus.removeAll();
-    browser.menus.create({
+    await createMenu({
         id: IMAGE_MENU_ID,
         title: "Send image to backend",
         contexts: ["image"]
     });
-    browser.menus.create({
+    await createMenu({
         id: SELECTION_MENU_ID,
         title: "Add text to calendar",
         contexts: ["selection"],
@@ -186,11 +196,14 @@ async function initializeMenus() {
     });
 }
 
-// Background pages can restart without firing onInstalled.
-const menusReady = initializeMenus().catch(error => {
-    console.log("[Calendar background] Could not create context menus:", error.message);
+let menusReady = Promise.resolve();
+browser.runtime.onInstalled.addListener(() => {
+    // Serialize repeated lifecycle events so remove/create operations cannot race.
+    menusReady = menusReady.then(initializeMenus).catch(error => {
+        console.log("[Calendar background] Could not create context menus:", error.message);
+    });
+    return menusReady;
 });
-browser.runtime.onInstalled.addListener(() => menusReady);
 
 async function updateSelectionMenu() {
     try {

@@ -58,6 +58,9 @@ agenda, preparation instructions, items to bring, registration requirements,
 and explicitly supplied joining/registration links when relevant. Summarize long
 emails or flyers instead of copying them wholesale. Keep each description tied
 to its own event when extracting multiple events. Use at most 5000 characters.
+Never use the entire multi-event input as every event's description. Attach a
+note only to the event it clearly refers to. Shared notes belong to multiple
+events only when the source explicitly says they apply to all of them.
 Omit description when there are no meaningful additional details; do not invent
 details or repeat the title just to fill the field. Exclude email headers,
 recipient lists, signatures, tracking images, empty tables, formatting clutter,

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import MESSAGE_TYPES from "../../shared/messageTypes.js";
 import { Button } from "./Button.jsx";
+import { LoadingBar } from "./LoadingBar.jsx";
 
 export function TextInput({ status, connected }) {
     const [text, setText] = useState("");
@@ -24,17 +25,18 @@ export function TextInput({ status, connected }) {
     }
 
     return <form onSubmit={send} className="space-y-3">
+        <LoadingBar active={busy} />
         <label htmlFor="backend-text" className="text-sm font-semibold">Add events from text</label>
         <textarea id="backend-text" rows={4} maxLength={20000} value={text} disabled={busy}
             placeholder="Paste or type event details here..."
             className="w-full rounded-lg border border-slate-400 bg-white p-3 pl-4 text-sm"
             onChange={event => { setText(event.target.value); setResult(null); }} />
-        <p className="text-xs text-slate-500">{connected ? "Review and confirm the details before anything is added." : "Connect Google Calendar to review events."}</p>
+        {!connected && <p className="text-xs text-slate-500">Connect Google Calendar to review events.</p>}
         <Button id="send-text-btn" type="submit" disabled={busy || !connected || !text.trim()}>
             {busy ? "Preparing review..." : "Review events"}
         </Button>
         <p id="text-status" role={message?.ok === false ? "alert" : "status"} className="text-xs text-slate-500">
-            {busy ? "Preparing your event review..." : message?.message || ""}
+            {!busy && message?.ok === false ? message.message : ""}
         </p>
     </form>;
 }

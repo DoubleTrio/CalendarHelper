@@ -3,3 +3,10 @@
 html, body, #root { min-width: 0; max-width: 100%; }
 body { overflow-x: hidden; }
 input, textarea, select { box-sizing: border-box; max-width: 100%; }
+
+.loading-bar { position: fixed; inset: 0 0 auto; height: 3px; overflow: hidden; background: #dbeafe; z-index: 50; }
+.loading-bar span { display: block; height: 100%; width: 35%; background: #2563eb; animation: loading-slide 1.2s ease-in-out infinite; }
+@keyframes loading-slide { from { transform: translateX(-100%); } to { transform: translateX(386%); } }
+@media (prefers-reduced-motion: reduce) {
+    .loading-bar span { animation: none; width: 100%; }
+}

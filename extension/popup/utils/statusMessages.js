@@ -15,12 +15,14 @@ export function getAuthMessage(snapshot, pending) {
 
 export function getEventMessage(snapshot) {
     if (snapshot?.connection.eventPending) {
-        return "Calendar request in progress. Check your review tab.";
+        return "";
     }
     if (snapshot?.eventStatus?.pending) {
         return "Previous event request was interrupted. Check your calendar before trying again.";
     }
-    return snapshot?.eventStatus?.message || "";
+    const message = snapshot?.eventStatus?.message || "";
+    // Older extension versions saved this helper text in local storage.
+    return message.startsWith("Review your event details in the opened tab.") ? "" : message;
 }
 
 export function getImageMessage(snapshot, pending) {
@@ -28,5 +30,5 @@ export function getImageMessage(snapshot, pending) {
     if (snapshot?.imageStatus?.pending && !snapshot?.imageState.pending) {
         return "Previous upload was interrupted. Please try again.";
     }
-    return snapshot?.imageStatus?.message || "Save an email attachment, select it above, then upload.";
+    return snapshot?.imageStatus?.message || "";
 }

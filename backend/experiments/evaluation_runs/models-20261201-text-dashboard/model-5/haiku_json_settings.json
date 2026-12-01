@@ -1,0 +1,263 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "\nOUTPUT REQUIREMENT: Return exactly one JSON object with an \"expected\" key. Start with { and end with }. No Markdown, code fences, explanations, or text outside JSON. The entire response must parse directly with json.loads. Follow the supplied JSON schema.\n"
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "scheduling_response",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "expected": {
+            "additionalProperties": false,
+            "properties": {
+              "status": {
+                "$ref": "#/$defs/SchedulingStatus"
+              },
+              "events": {
+                "items": {
+                  "$ref": "#/$defs/CalendarEvent"
+                },
+                "title": "Events",
+                "type": "array"
+              },
+              "assumptions": {
+                "items": {
+                  "type": "string"
+                },
+                "title": "Assumptions",
+                "type": "array"
+              },
+              "clarifications": {
+                "items": {
+                  "type": "string"
+                },
+                "title": "Clarifications",
+                "type": "array"
+              },
+              "temporalWindow": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/TemporalWindow"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "status",
+              "events",
+              "assumptions",
+              "clarifications",
+              "temporalWindow"
+            ],
+            "title": "SchedulingResult",
+            "type": "object"
+          }
+        },
+        "$defs": {
+          "CalendarEvent": {
+            "additionalProperties": false,
+            "properties": {
+              "summary": {
+                "title": "Summary",
+                "type": "string"
+              },
+              "start": {
+                "$ref": "#/$defs/EventBoundary"
+              },
+              "end": {
+                "$ref": "#/$defs/EventBoundary"
+              },
+              "location": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Location"
+              },
+              "description": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Description"
+              },
+              "recurrence": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Recurrence"
+              },
+              "reminders": {
+                "$ref": "#/$defs/EventReminders"
+              }
+            },
+            "required": [
+              "summary",
+              "start",
+              "end",
+              "location",
+              "description",
+              "recurrence",
+              "reminders"
+            ],
+            "title": "CalendarEvent",
+            "type": "object"
+          },
+          "EventBoundary": {
+            "additionalProperties": false,
+            "properties": {
+              "date": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Date"
+              },
+              "dateTime": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Datetime"
+              },
+              "timeZone": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "title": "Timezone"
+              }
+            },
+            "title": "EventBoundary",
+            "type": "object",
+            "required": [
+              "date",
+              "dateTime",
+              "timeZone"
+            ]
+          },
+          "EventReminders": {
+            "additionalProperties": false,
+            "properties": {
+              "useDefault": {
+                "const": false,
+                "title": "Usedefault",
+                "type": "boolean"
+              },
+              "overrides": {
+                "items": {
+                  "$ref": "#/$defs/ReminderOverride"
+                },
+                "title": "Overrides",
+                "type": "array"
+              }
+            },
+            "required": [
+              "useDefault",
+              "overrides"
+            ],
+            "title": "EventReminders",
+            "type": "object"
+          },
+          "ReminderOverride": {
+            "additionalProperties": false,
+            "properties": {
+              "method": {
+                "enum": [
+                  "popup",
+                  "email"
+                ],
+                "title": "Method",
+                "type": "string"
+              },
+              "minutes": {
+                "title": "Minutes",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "method",
+              "minutes"
+            ],
+            "title": "ReminderOverride",
+            "type": "object"
+          },
+          "SchedulingStatus": {
+            "enum": [
+              "ready",
+              "needs_clarification",
+              "no_event"
+            ],
+            "title": "SchedulingStatus",
+            "type": "string"
+          },
+          "TemporalWindow": {
+            "additionalProperties": false,
+            "properties": {
+              "start": {
+                "title": "Start",
+                "type": "string"
+              },
+              "end": {
+                "title": "End",
+                "type": "string"
+              },
+              "timeZone": {
+                "title": "Timezone",
+                "type": "string"
+              }
+            },
+            "required": [
+              "start",
+              "end",
+              "timeZone"
+            ],
+            "title": "TemporalWindow",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "expected"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+﻿model,input_price_usd_per_million,output_price_usd_per_million,field,occurrences
+Gemini 3.1 Flash-Lite,0.275,1.65,events[0].start,2
+Gemini 3.1 Flash-Lite,0.275,1.65,events[0].end,4
+Gemini 3.1 Flash-Lite,0.275,1.65,events[0].recurrence,4
+Gemini 3.1 Flash-Lite,0.275,1.65,events.length,2
+Gemini 3.1 Flash-Lite,0.275,1.65,status,3
+Gemini 3.1 Flash-Lite,0.275,1.65,has_clarifications,3

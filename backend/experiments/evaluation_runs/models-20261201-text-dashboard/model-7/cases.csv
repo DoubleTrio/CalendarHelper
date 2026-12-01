@@ -1,0 +1,81 @@
+﻿model,input_price_usd_per_million,output_price_usd_per_million,repeat,case_id,text,outcome,seconds,false_event_case,missed_event_count,input_tokens,output_tokens,estimated_cost_usd,differences,error,strict_json,pipeline_seconds
+Claude Sonnet 4.6,3.0,15.0,1,schedule-001,Food meetings every week on Tuesday at 2pm,match,10.591841332847252,0,0,6658,635,0.029499,[],,False,10.59209179203026
+Claude Sonnet 4.6,3.0,15.0,1,schedule-002,Lunch tomorrow at noon for 30 minutes,match,6.248691041953862,0,0,6658,424,0.026334,[],,False,6.249176250072196
+Claude Sonnet 4.6,3.0,15.0,1,schedule-003,Study in 8 hours for 2 hours,match,7.809264375129715,0,0,6659,556,0.028317,[],,False,7.809576041996479
+Claude Sonnet 4.6,3.0,15.0,1,schedule-004,Call in 8 hours for 30 minutes,match,6.385560333030298,0,0,6659,547,0.028182,[],,False,6.3859285830985755
+Claude Sonnet 4.6,3.0,15.0,1,schedule-005,Dentist today from 3pm to 4pm,error,3.849957208149135,,,6660,369,0.025515,,Expecting value: line 1 column 1 (char 0),False,3.850208958145231
+Claude Sonnet 4.6,3.0,15.0,1,schedule-006,Breakfast today from 8am to 9am,match,5.960651708999649,0,0,6659,364,0.025437,[],,False,5.9609184169676155
+Claude Sonnet 4.6,3.0,15.0,1,schedule-007,Review the day after tomorrow from 10am to 11am,error,7.388168290955946,,,6661,409,0.026118,,Expecting value: line 1 column 1 (char 0),False,7.388367207953706
+Claude Sonnet 4.6,3.0,15.0,1,schedule-008,Demo in two weeks at 9am for an hour,match,4.852786375209689,0,0,6659,398,0.025947,[],,False,4.853053374914452
+Claude Sonnet 4.6,3.0,15.0,1,schedule-009,Budget review next Monday from 2pm to 3pm,match,6.754495000001043,0,0,6660,391,0.025845,[],,False,6.754677250050008
+Claude Sonnet 4.6,3.0,15.0,1,schedule-010,"Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",error,4.6384148329962045,,,6671,372,0.025593,,Expecting value: line 1 column 1 (char 0),False,4.638549583032727
+Claude Sonnet 4.6,3.0,15.0,1,schedule-011,"Party December 31, 2026 at 11pm until January 1, 2027 at 1am",match,3.3118261659983546,0,0,6674,356,0.025362,[],,False,3.3120616669766605
+Claude Sonnet 4.6,3.0,15.0,1,schedule-012,"Day off tomorrow, all day",match,2.8881172500550747,0,0,6654,196,0.022902,[],,False,2.8882844999898225
+Claude Sonnet 4.6,3.0,15.0,1,schedule-013,"Conference all day November 12 through November 14, 2026",match,4.803617666941136,0,0,6663,230,0.023439,[],,False,4.8037495841272175
+Claude Sonnet 4.6,3.0,15.0,1,schedule-014,"Standup every weekday at 9am for 15 minutes starting November 9, 2026",error,5.170857332879677,,,6671,537,0.028068,,Expecting value: line 1 column 1 (char 0),False,5.170972249936312
+Claude Sonnet 4.6,3.0,15.0,1,schedule-015,"Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",match,5.290480416966602,0,0,6674,560,0.028422,[],,False,5.2907159582246095
+Claude Sonnet 4.6,3.0,15.0,1,schedule-016,"Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",match,10.282144790980965,0,0,6673,844,0.032679,[],,False,10.282433625077829
+Claude Sonnet 4.6,3.0,15.0,1,schedule-017,"Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",error,9.183413332793862,,,6672,1184,0.037776,,Expecting value: line 1 column 1 (char 0),False,9.183618375100195
+Claude Sonnet 4.6,3.0,15.0,1,schedule-018,Exercise every day at 7am for 30 minutes starting tomorrow for 3 days,match,8.084285916993394,0,0,6667,703,0.030546,[],,False,8.084622125141323
+Claude Sonnet 4.6,3.0,15.0,1,schedule-019,"Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",error,13.45347566716373,,,6685,1467,0.04206,,Expecting value: line 1 column 1 (char 0),False,13.453698124969378
+Claude Sonnet 4.6,3.0,15.0,1,schedule-020,Call tomorrow from 9am to 10am,match,4.820299500133842,0,0,6658,351,0.025239,[],,False,4.820561625063419
+Claude Sonnet 4.6,3.0,15.0,1,schedule-021,Call tomorrow from 9am to 10am,match,3.804763708030805,0,0,6660,338,0.02505,[],,False,3.805021791951731
+Claude Sonnet 4.6,3.0,15.0,1,schedule-022,Check in tomorrow at 10am for an hour,match,4.951821791008115,0,0,6658,484,0.027234,[],,False,4.952086833072826
+Claude Sonnet 4.6,3.0,15.0,1,schedule-023,Check in in 24 hours for an hour,match,5.837243041954935,0,0,6658,513,0.027669,[],,False,5.837490207981318
+Claude Sonnet 4.6,3.0,15.0,1,schedule-024,Check in in 8 hours for 30 minutes,match,8.406665874877945,0,0,6660,545,0.028155,[],,False,8.406926583964378
+Claude Sonnet 4.6,3.0,15.0,1,schedule-025,"Leap day celebration February 29, 2028 from noon to 1pm",match,4.799494750099257,0,0,6666,398,0.025968,[],,False,4.79978745803237
+Claude Sonnet 4.6,3.0,15.0,1,schedule-026,Meet tomorrow afternoon,match,5.709367875009775,0,0,6651,548,0.028173,[],,False,5.709540250012651
+Claude Sonnet 4.6,3.0,15.0,1,schedule-027,Team meeting Tuesday at 2,match,6.033859709044918,0,0,6654,419,0.026247,[],,False,6.03403254202567
+Claude Sonnet 4.6,3.0,15.0,1,schedule-028,Dinner on 03/04/2027 at 7pm,match,6.871620083926246,0,0,6663,159,0.022374,[],,False,6.8719863328151405
+Claude Sonnet 4.6,3.0,15.0,1,schedule-029,"Call November 1, 2026 at 1:30am for 15 minutes",match,4.422595584066585,0,0,6668,357,0.025359,[],,False,4.423083500005305
+Claude Sonnet 4.6,3.0,15.0,1,schedule-030,"Call March 8, 2026 at 2:30am for 30 minutes",error,5.411334291798994,,,,,,,"TAMUS /api/chat/completions returned HTTP 400: {""detail"":""Open WebUI: Server Connection Error""}",False,5.413053709082305
+Claude Sonnet 4.6,3.0,15.0,1,schedule-031,"Team meeting February 29, 2027 at noon",match,2.9823025420773774,0,0,6660,166,0.02247,[],,False,2.982560999924317
+Claude Sonnet 4.6,3.0,15.0,1,schedule-032,Meeting tomorrow from 3pm to 2pm,match,3.7994852501433343,0,0,6658,259,0.023859,[],,False,3.799676333088428
+Claude Sonnet 4.6,3.0,15.0,1,schedule-033,remember to bring food to timmy at 2 tomorrow,match,6.285059333080426,0,0,6660,510,0.02763,[],,False,6.285317457979545
+Claude Sonnet 4.6,3.0,15.0,1,schedule-034,pick up groceries at HEB in 2 hours,match,5.687371250009164,0,0,6660,494,0.02739,[],,False,5.687546292087063
+Claude Sonnet 4.6,3.0,15.0,1,schedule-035,hey can you remind me to drop the library books off tomorrow morning,match,6.16864104103297,0,0,6661,562,0.028413,[],,False,6.16886029089801
+Claude Sonnet 4.6,3.0,15.0,1,schedule-036,gotta finish the slides with Maya tomorrow evening,match,5.3831510420423,0,0,6657,546,0.028161,[],,False,5.3834029589779675
+Claude Sonnet 4.6,3.0,15.0,1,schedule-037,wake me for the meteor shower on November 8 at night,match,6.490990042220801,0,0,6661,548,0.028203,[],,False,6.491151666035876
+Claude Sonnet 4.6,3.0,15.0,1,schedule-038,"lunch with sam tmrw at noon at HEB, just half an hour",match,5.561688875081018,0,0,6664,478,0.027162,[],,False,5.561919083120301
+Claude Sonnet 4.6,3.0,15.0,1,schedule-039,put laundry in the dryer in 90 minutes please,error,5.383954749908298,,,6662,550,0.028236,,Expecting value: line 1 column 1 (char 0),False,5.384498583851382
+Claude Sonnet 4.6,3.0,15.0,1,schedule-040,in an hour and a half go pick up my prescription at CVS,error,6.935334166977555,,,6662,714,0.030696,,Expecting value: line 1 column 1 (char 0),False,6.9355055000633
+Claude Sonnet 4.6,3.0,15.0,1,schedule-041,"tmrw 8am coffee with Jo before class, 20 mins",error,4.311918125022203,,,6664,395,0.025917,,Expecting value: line 1 column 1 (char 0),False,4.312167625175789
+Claude Sonnet 4.6,3.0,15.0,1,schedule-042,swing by HEB for snacks the day after tomorrow at 4 in the afternoon,match,7.060908874962479,0,0,6666,578,0.028668,[],,False,7.06141020799987
+Claude Sonnet 4.6,3.0,15.0,1,schedule-043,"every other friday starting nov 13 2026, take the recycling out at 8am",error,5.433516584103927,,,6668,539,0.028089,,Expecting value: line 1 column 1 (char 0),False,5.433695334009826
+Claude Sonnet 4.6,3.0,15.0,1,schedule-044,"last day of each month: send rent receipt to Alex at 6pm, start this month",match,8.699365417007357,0,0,6667,812,0.032181,[],,False,8.699840792221949
+Claude Sonnet 4.6,3.0,15.0,1,schedule-045,quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday,match,7.103975750040263,0,0,6670,662,0.02994,[],,False,7.104207457974553
+Claude Sonnet 4.6,3.0,15.0,1,schedule-046,"first Saturday in December, help mom move from 9am to noon",match,3.966513124993071,0,0,6662,288,0.024306,[],,False,3.9667357911821455
+Claude Sonnet 4.6,3.0,15.0,1,schedule-047,"three days before Christmas 2026 at 5pm, buy wrapping paper",match,3.821661999914795,0,0,6665,319,0.02478,[],,False,3.821996374987066
+Claude Sonnet 4.6,3.0,15.0,1,schedule-048,"two days after Thanksgiving 2026 at 10am, return the folding chairs",match,4.685733332997188,0,0,6667,405,0.026076,[],,False,4.685996750136837
+Claude Sonnet 4.6,3.0,15.0,1,schedule-049,remind me in 8 hours to check on the bread,match,7.971182833891362,0,0,6660,540,0.02808,[],,False,7.971436083083972
+Claude Sonnet 4.6,3.0,15.0,1,schedule-050,"at midnight tonight, back up the laptop for 30 minutes",error,5.825065542012453,,,6661,461,0.026898,,Expecting value: line 1 column 1 (char 0),False,5.825206791050732
+Claude Sonnet 4.6,3.0,15.0,1,schedule-051,"Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",match,4.48004020890221,0,0,6668,410,0.026154,[],,False,4.480360957793891
+Claude Sonnet 4.6,3.0,15.0,1,schedule-052,"Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",match,5.105401291977614,0,0,6668,398,0.025974,[],,False,5.105741749983281
+Claude Sonnet 4.6,3.0,15.0,1,schedule-053,"Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",match,5.700740958098322,0,0,6674,472,0.027102,[],,False,5.7011006670072675
+Claude Sonnet 4.6,3.0,15.0,1,schedule-054,"Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",match,5.0199038330465555,0,0,6673,404,0.026079,[],,False,5.020138249965385
+Claude Sonnet 4.6,3.0,15.0,1,schedule-055,"Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",match,6.1107455000746995,0,0,6681,791,0.031908,[],,False,6.1111793329473585
+Claude Sonnet 4.6,3.0,15.0,1,schedule-056,Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.,error,6.449456124799326,,,6685,729,0.03099,,Expecting value: line 1 column 1 (char 0),False,6.449679624987766
+Claude Sonnet 4.6,3.0,15.0,1,schedule-057,"Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",match,4.79666804196313,0,0,6680,496,0.02748,[],,False,4.797003667103127
+Claude Sonnet 4.6,3.0,15.0,1,schedule-058,"Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",match,6.429300083080307,0,0,6700,852,0.03288,[],,False,6.429592499975115
+Claude Sonnet 4.6,3.0,15.0,1,schedule-059,"Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",error,4.864375333068892,,,6688,598,0.029034,,Expecting value: line 1 column 1 (char 0),False,4.864561083028093
+Claude Sonnet 4.6,3.0,15.0,1,schedule-060,asdf qwer zxcv,match,2.181954292114824,0,0,6657,46,0.020661,[],,False,2.1822922921273857
+Claude Sonnet 4.6,3.0,15.0,1,schedule-061,The sky is blue and bananas are yellow.,match,2.2694467920809984,0,0,6657,46,0.020661,[],,False,2.269586999900639
+Claude Sonnet 4.6,3.0,15.0,1,schedule-062,What day is tomorrow?,match,2.4054113749880344,0,0,6653,46,0.020649,[],,False,2.405591207789257
+Claude Sonnet 4.6,3.0,15.0,1,schedule-063,Make soup 2 days after tomorrow at 10 pm for an hour,match,6.139646333875135,0,0,6664,422,0.026322,[],,False,6.139886417193338
+Claude Sonnet 4.6,3.0,15.0,1,schedule-064,"Follow-up a month after January 15, 2027 at 2pm for an hour",match,5.275661166990176,0,0,6669,285,0.024282,[],,False,5.275893290992826
+Claude Sonnet 4.6,3.0,15.0,1,schedule-065,"Prepare slides two weeks before May 17, 2027 at 10am for an hour",error,4.590990958036855,,,6669,452,0.026787,,Expecting value: line 1 column 1 (char 0),False,4.591171917039901
+Claude Sonnet 4.6,3.0,15.0,1,schedule-066,Take the recycling out on the next three Fridays at 8am for 15 minutes,error,7.591520167188719,,,6669,770,0.031557,,Expecting value: line 1 column 1 (char 0),False,7.591812874889001
+Claude Sonnet 4.6,3.0,15.0,1,schedule-067,Visit Grandma on the third-to-last Sunday of December 2026 at 2pm for an hour,error,5.3023818749934435,,,6673,504,0.027579,,Expecting value: line 1 column 1 (char 0),False,5.302530708024278
+Claude Sonnet 4.6,3.0,15.0,1,schedule-068,Block off the next three hours for studying,match,3.8917302498593926,0,0,6656,339,0.025053,[],,False,3.8920285410713404
+Claude Sonnet 4.6,3.0,15.0,1,schedule-069,"Block off this whole weekend for camping, all day Saturday and Sunday",mismatch,5.13352270796895,0,0,6661,397,0.025938,"[{""field"": ""events.length"", ""expected"": 1, ""actual"": 2}, {""field"": ""events[0].end"", ""expected"": {""date"": ""2026-12-07""}, ""actual"": {""date"": ""2026-12-06""}}]",,False,5.13376533286646
+Claude Sonnet 4.6,3.0,15.0,1,schedule-070,Go jogging every Saturday and Sunday at 8am for 30 minutes starting this weekend,mismatch,7.002184625016525,0,0,6667,715,0.030726,"[{""field"": ""events.length"", ""expected"": 1, ""actual"": 2}, {""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=SA,SU;FREQ=WEEKLY""], ""actual"": [""RRULE:BYDAY=SA;FREQ=WEEKLY""]}]",,False,7.002500833012164
+Claude Sonnet 4.6,3.0,15.0,1,schedule-071,"Reserve the next two whole weekends for painting, all day Saturday and Sunday",mismatch,7.1993402920197695,0,0,6663,790,0.031839,"[{""field"": ""events.length"", ""expected"": 1, ""actual"": 4}, {""field"": ""events[0].end"", ""expected"": {""date"": ""2026-12-07""}, ""actual"": {""date"": ""2026-12-06""}}, {""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=SA;COUNT=2;FREQ=WEEKLY""], ""actual"": []}]",,False,7.199605457950383
+Claude Sonnet 4.6,3.0,15.0,1,schedule-072,"Log last weekend as a camping trip, all day Saturday and Sunday",match,7.472227582940832,0,0,6661,476,0.027123,[],,False,7.472535166190937
+Claude Sonnet 4.6,3.0,15.0,1,schedule-073,Volunteer every Saturday in March 2027 at 10am for two hours,error,10.448192541953176,,,6665,1017,0.03525,,Expecting value: line 1 column 1 (char 0),False,10.448532208101824
+Claude Sonnet 4.6,3.0,15.0,1,schedule-074,Attend yoga every Tuesday and Thursday in January 2027 at 6pm for an hour,mismatch,9.013470916077495,0,0,6668,1012,0.035184,"[{""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=TU,TH;COUNT=8;FREQ=WEEKLY""], ""actual"": [""RRULE:BYDAY=TU,TH;FREQ=WEEKLY;UNTIL=20270129T000000Z""]}]",,False,9.013758749933913
+Claude Sonnet 4.6,3.0,15.0,1,schedule-075,Call Mom in two hours and 15 minutes for 20 minutes,error,5.378141707973555,,,6663,548,0.028209,,Expecting value: line 1 column 1 (char 0),False,5.378313874825835
+Claude Sonnet 4.6,3.0,15.0,1,schedule-076,"The workshop is December 2, 2026 from 9:30am to 12:30pm. Schedule my presentation during its second hour. Only add the presentation.",match,5.334114499855787,0,0,6684,341,0.025167,[],,False,5.3345870829652995
+Claude Sonnet 4.6,3.0,15.0,1,schedule-077,Plant tomatoes in spring 2027,match,3.2617729590274394,0,0,6656,215,0.023193,[],,False,3.2620963328517973
+Claude Sonnet 4.6,3.0,15.0,1,schedule-078,Plan a picnic in summer 2027,match,3.225314584095031,0,0,6657,178,0.022641,[],,False,3.2255140841007233
+Claude Sonnet 4.6,3.0,15.0,1,schedule-079,Rake leaves in fall 2027,match,4.467970583122224,0,0,6656,179,0.022653,[],,False,4.468143417034298
+Claude Sonnet 4.6,3.0,15.0,1,schedule-080,Go skiing in winter 2027,match,3.5174654580187052,0,0,6655,233,0.02346,[],,False,3.5176849169656634

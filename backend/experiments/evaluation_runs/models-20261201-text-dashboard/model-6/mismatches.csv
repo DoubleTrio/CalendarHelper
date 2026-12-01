@@ -1,0 +1,8 @@
+﻿model,input_price_usd_per_million,output_price_usd_per_million,field,occurrences
+GPT-5.4 mini,0.75,4.5,events[0].start,1
+GPT-5.4 mini,0.75,4.5,events[0].end,2
+GPT-5.4 mini,0.75,4.5,temporalWindow,4
+GPT-5.4 mini,0.75,4.5,events.length,2
+GPT-5.4 mini,0.75,4.5,events[0].recurrence,3
+GPT-5.4 mini,0.75,4.5,status,3
+GPT-5.4 mini,0.75,4.5,has_clarifications,3

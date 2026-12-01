@@ -2446,5 +2446,650 @@
       "assumptions": [],
       "clarifications": []
     }
+  },
+  {
+    "id": "schedule-063",
+    "text": "Make soup 2 days after tomorrow at 10 pm for an hour",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "relative_date",
+      "tomorrow",
+      "composed_relative_date"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Make soup",
+          "start": {
+            "dateTime": "2026-12-03T22:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-12-03T23:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-064",
+    "text": "Follow-up a month after January 15, 2027 at 2pm for an hour",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "calendar_month_shift"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Follow-up",
+          "start": {
+            "dateTime": "2027-02-15T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2027-02-15T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-065",
+    "text": "Prepare slides two weeks before May 17, 2027 at 10am for an hour",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "before_date"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Prepare slides",
+          "start": {
+            "dateTime": "2027-05-03T10:00:00-05:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2027-05-03T11:00:00-05:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-066",
+    "text": "Take the recycling out on the next three Fridays at 8am for 15 minutes",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "next_n"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Take the recycling out",
+          "start": {
+            "dateTime": "2026-12-04T08:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-12-04T08:15:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=FR;COUNT=3"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-067",
+    "text": "Visit Grandma on the third-to-last Sunday of December 2026 at 2pm for an hour",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "nth_from_end"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Visit Grandma",
+          "start": {
+            "dateTime": "2026-12-13T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-12-13T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-068",
+    "text": "Block off the next three hours for studying",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "following_interval"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Studying",
+          "start": {
+            "dateTime": "2026-11-30T10:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-30T13:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-069",
+    "text": "Block off this whole weekend for camping, all day Saturday and Sunday",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "weekend",
+      "this",
+      "all_day"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Camping",
+          "start": {
+            "date": "2026-12-05"
+          },
+          "end": {
+            "date": "2026-12-07"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-070",
+    "text": "Go jogging every Saturday and Sunday at 8am for 30 minutes starting this weekend",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "weekend",
+      "recurrence",
+      "shift_union"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Go jogging",
+          "start": {
+            "dateTime": "2026-12-05T08:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-12-05T08:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=SA,SU"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-071",
+    "text": "Reserve the next two whole weekends for painting, all day Saturday and Sunday",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "weekend",
+      "next_n",
+      "all_day",
+      "recurrence"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Painting",
+          "start": {
+            "date": "2026-12-05"
+          },
+          "end": {
+            "date": "2026-12-07"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=2"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-072",
+    "text": "Log last weekend as a camping trip, all day Saturday and Sunday",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "weekend",
+      "last",
+      "past_date",
+      "all_day"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Camping trip",
+          "start": {
+            "date": "2026-11-28"
+          },
+          "end": {
+            "date": "2026-11-30"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-073",
+    "text": "Volunteer every Saturday in March 2027 at 10am for two hours",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "repeating_intersection",
+      "month_scope",
+      "recurrence"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Volunteer",
+          "start": {
+            "dateTime": "2027-03-06T10:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2027-03-06T12:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=SA;COUNT=4"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-074",
+    "text": "Attend yoga every Tuesday and Thursday in January 2027 at 6pm for an hour",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "these",
+      "shift_union",
+      "month_scope",
+      "recurrence"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Yoga",
+          "start": {
+            "dateTime": "2027-01-05T18:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2027-01-05T19:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=TU,TH;COUNT=8"
+          ]
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-075",
+    "text": "Call Mom in two hours and 15 minutes for 20 minutes",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "period_sum",
+      "elapsed_time"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Call Mom",
+          "start": {
+            "dateTime": "2026-11-30T12:15:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-30T12:35:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-076",
+    "text": "The workshop is December 2, 2026 from 9:30am to 12:30pm. Schedule my presentation during its second hour. Only add the presentation.",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "nth",
+      "event_relative",
+      "contextual_anchor"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Presentation",
+          "start": {
+            "dateTime": "2026-12-02T10:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-12-02T11:30:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  },
+  {
+    "id": "schedule-077",
+    "text": "Plant tomatoes in spring 2027",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "season",
+      "spring",
+      "ambiguous_date"
+    ],
+    "expected": {
+      "status": "needs_clarification",
+      "events": [],
+      "assumptions": [],
+      "clarifications": [
+        "What date and time in spring 2027 should I schedule this for?"
+      ]
+    }
+  },
+  {
+    "id": "schedule-078",
+    "text": "Plan a picnic in summer 2027",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "season",
+      "summer",
+      "ambiguous_date"
+    ],
+    "expected": {
+      "status": "needs_clarification",
+      "events": [],
+      "assumptions": [],
+      "clarifications": [
+        "What date and time in summer 2027 should I schedule this for?"
+      ]
+    }
+  },
+  {
+    "id": "schedule-079",
+    "text": "Rake leaves in fall 2027",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "season",
+      "fall",
+      "ambiguous_date"
+    ],
+    "expected": {
+      "status": "needs_clarification",
+      "events": [],
+      "assumptions": [],
+      "clarifications": [
+        "What date and time in fall 2027 should I schedule this for?"
+      ]
+    }
+  },
+  {
+    "id": "schedule-080",
+    "text": "Go skiing in winter 2027",
+    "context": {
+      "referenceTime": "2026-11-30T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "season",
+      "winter",
+      "ambiguous_date"
+    ],
+    "expected": {
+      "status": "needs_clarification",
+      "events": [],
+      "assumptions": [],
+      "clarifications": [
+        "What date and time in winter 2027 should I schedule this for?"
+      ]
+    }
   }
 ]

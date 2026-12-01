@@ -1,0 +1,8 @@
+﻿model,input_price_usd_per_million,output_price_usd_per_million,field,occurrences
+Claude Haiku 4.5,1.0,5.0,status,5
+Claude Haiku 4.5,1.0,5.0,events.length,10
+Claude Haiku 4.5,1.0,5.0,has_clarifications,4
+Claude Haiku 4.5,1.0,5.0,events[0].start,10
+Claude Haiku 4.5,1.0,5.0,events[0].end,11
+Claude Haiku 4.5,1.0,5.0,events[0].recurrence,4
+Claude Haiku 4.5,1.0,5.0,temporalWindow,1

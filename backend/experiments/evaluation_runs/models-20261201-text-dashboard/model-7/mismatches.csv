@@ -1,0 +1,4 @@
+﻿model,input_price_usd_per_million,output_price_usd_per_million,field,occurrences
+Claude Sonnet 4.6,3.0,15.0,events.length,3
+Claude Sonnet 4.6,3.0,15.0,events[0].end,2
+Claude Sonnet 4.6,3.0,15.0,events[0].recurrence,3

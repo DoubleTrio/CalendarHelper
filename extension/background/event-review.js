@@ -65,7 +65,7 @@ async function prepareReview(text) {
     await saveReview(draft);
     await browser.tabs.create({ url: browser.runtime.getURL(`popup/index.html?review=${draft.id}`) });
     await parseReview(draft);
-    return { ok: true, message: "Review your event details in the opened tab. Nothing has been added yet." };
+    return { ok: true, message: "" };
 }
 
 async function answerClarification(message) {

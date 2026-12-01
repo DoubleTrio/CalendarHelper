@@ -1,0 +1,44 @@
+[
+  {
+    "id": "schedule-001",
+    "text": "Food meetings every week on Tuesday at 2pm",
+    "context": {
+      "referenceTime": "2026-11-06T16:00:00Z",
+      "timeZone": "America/Chicago"
+    },
+    "tags": [
+      "weekly",
+      "missing_duration"
+    ],
+    "expected": {
+      "status": "ready",
+      "events": [
+        {
+          "summary": "Food meetings",
+          "start": {
+            "dateTime": "2026-11-10T14:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "end": {
+            "dateTime": "2026-11-10T15:00:00-06:00",
+            "timeZone": "America/Chicago"
+          },
+          "recurrence": [
+            "RRULE:FREQ=WEEKLY;BYDAY=TU"
+          ],
+          "reminders": {
+            "useDefault": false,
+            "overrides": [
+              {
+                "method": "popup",
+                "minutes": 30
+              }
+            ]
+          }
+        }
+      ],
+      "assumptions": [],
+      "clarifications": []
+    }
+  }
+]

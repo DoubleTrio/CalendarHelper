@@ -9,7 +9,6 @@ export function App() {
     return <main className="min-w-0 p-5 space-y-5">
         <header className="space-y-1">
             <h1 className="text-xl font-bold tracking-tight">Calendar Assistant</h1>
-            <p className="text-sm text-slate-500">Create Google Calendar events from your browser.</p>
         </header>
         {!snapshot && !error && <p role="status">Loading connection status...</p>}
         {error && <p role="alert">Could not load extension status: {error}</p>}

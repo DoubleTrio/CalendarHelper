@@ -1,0 +1,28 @@
+﻿model,input_price_usd_per_million,output_price_usd_per_million,field,occurrences
+GPT-5.6 Luna,0.2,1.2,events.length,1
+GPT-5.6 Luna,0.2,1.2,events[0].recurrence,3
+Claude Opus 4.8,5.0,25.0,events.length,1
+Claude Opus 4.8,5.0,25.0,events[0].recurrence,3
+Gemini 3.1 Flash-Lite,0.275,1.65,events[0].start,2
+Gemini 3.1 Flash-Lite,0.275,1.65,events[0].end,4
+Gemini 3.1 Flash-Lite,0.275,1.65,events[0].recurrence,4
+Gemini 3.1 Flash-Lite,0.275,1.65,events.length,2
+Gemini 3.1 Flash-Lite,0.275,1.65,status,3
+Gemini 3.1 Flash-Lite,0.275,1.65,has_clarifications,3
+Claude Haiku 4.5,1.0,5.0,status,5
+Claude Haiku 4.5,1.0,5.0,events.length,10
+Claude Haiku 4.5,1.0,5.0,has_clarifications,4
+Claude Haiku 4.5,1.0,5.0,events[0].start,10
+Claude Haiku 4.5,1.0,5.0,events[0].end,11
+Claude Haiku 4.5,1.0,5.0,events[0].recurrence,4
+Claude Haiku 4.5,1.0,5.0,temporalWindow,1
+GPT-5.4 mini,0.75,4.5,events[0].start,1
+GPT-5.4 mini,0.75,4.5,events[0].end,2
+GPT-5.4 mini,0.75,4.5,temporalWindow,4
+GPT-5.4 mini,0.75,4.5,events.length,2
+GPT-5.4 mini,0.75,4.5,events[0].recurrence,3
+GPT-5.4 mini,0.75,4.5,status,3
+GPT-5.4 mini,0.75,4.5,has_clarifications,3
+Claude Sonnet 4.6,3.0,15.0,events.length,3
+Claude Sonnet 4.6,3.0,15.0,events[0].end,2
+Claude Sonnet 4.6,3.0,15.0,events[0].recurrence,3

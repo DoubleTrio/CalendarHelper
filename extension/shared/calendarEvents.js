@@ -80,7 +80,7 @@ const CalendarEvents = (() => {
     function validateEvents(events) {
         if (!Array.isArray(events) || !events.length || events.length > 10) throw new Error("Review between 1 and 10 events.");
         return events.map(event => {
-            const summary = text(event?.summary, "Title", 200, true);
+            const summary = text(event?.summary, "Title", 200).trim();
             const start = boundary(event.start), end = boundary(event.end);
             if (!!start.date !== !!end.date || (start.date ? end.date <= start.date : Date.parse(end.dateTime) <= Date.parse(start.dateTime))) {
                 throw new Error("The event must end after it starts, using matching date/time fields.");

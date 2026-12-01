@@ -1,0 +1,2 @@
+﻿model,input_price_usd_per_million,output_price_usd_per_million,repeat,case_id,text,outcome,seconds,false_event_case,missed_event_count,input_tokens,output_tokens,estimated_cost_usd,differences,error,strict_json,pipeline_seconds
+Claude Haiku 4.5,1.0,5.0,1,schedule-001,Food meetings every week on Tuesday at 2pm,match,5.985574749996886,0,0,8253,166,0.009083,[],,True,5.988137583015487

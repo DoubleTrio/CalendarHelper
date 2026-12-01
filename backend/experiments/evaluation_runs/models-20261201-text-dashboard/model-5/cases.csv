@@ -1,0 +1,141 @@
+﻿model,input_price_usd_per_million,output_price_usd_per_million,repeat,case_id,text,outcome,seconds,false_event_case,missed_event_count,input_tokens,output_tokens,estimated_cost_usd,differences,error,strict_json,pipeline_seconds
+Claude Haiku 4.5,1.0,5.0,1,schedule-001,Food meetings every week on Tuesday at 2pm,match,1.4176209999714047,0,0,8253,166,0.009083,[],,True,1.4190263750497252
+Claude Haiku 4.5,1.0,5.0,1,schedule-002,Lunch tomorrow at noon for 30 minutes,match,3.526976084103808,0,0,8253,146,0.008983,[],,True,3.528538999846205
+Claude Haiku 4.5,1.0,5.0,1,schedule-003,Study in 8 hours for 2 hours,match,2.53020833292976,0,0,8254,145,0.008979,[],,True,2.5319358750712126
+Claude Haiku 4.5,1.0,5.0,1,schedule-004,Call in 8 hours for 30 minutes,match,2.4440693338401616,0,0,8254,145,0.008979,[],,True,2.4475575829856098
+Claude Haiku 4.5,1.0,5.0,1,schedule-005,Dentist today from 3pm to 4pm,error,2.7908642501570284,,,8255,148,0.008995,,"2 validation errors for SchedulingResult
+events.0.start.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value=' ', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing
+events.0.end.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing",True,2.7941204998642206
+Claude Haiku 4.5,1.0,5.0,1,schedule-006,Breakfast today from 8am to 9am,match,2.8632749170064926,0,0,8254,148,0.008994,[],,True,2.864891791017726
+Claude Haiku 4.5,1.0,5.0,1,schedule-007,Review the day after tomorrow from 10am to 11am,mismatch,2.469137707957998,0,1,8256,55,0.008531,"[{""field"": ""status"", ""expected"": ""ready"", ""actual"": ""needs_clarification""}, {""field"": ""events.length"", ""expected"": 1, ""actual"": 0}, {""field"": ""has_clarifications"", ""expected"": false, ""actual"": true}]",,True,2.470751791028306
+Claude Haiku 4.5,1.0,5.0,1,schedule-008,Demo in two weeks at 9am for an hour,error,2.814915166934952,,,8254,127,0.008889,,"1 validation error for SchedulingResult
+events.0
+  Value error, Event end must be after start [type=value_error, input_value={'summary': 'Demo', 'star...opup', 'minutes': 30}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error",True,2.819036749890074
+Claude Haiku 4.5,1.0,5.0,1,schedule-009,Budget review next Monday from 2pm to 3pm,match,3.030735499924049,0,0,8255,146,0.008985,[],,True,3.033830292057246
+Claude Haiku 4.5,1.0,5.0,1,schedule-010,"Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",match,4.818244541995227,0,0,8266,149,0.009011,[],,True,4.819746707798913
+Claude Haiku 4.5,1.0,5.0,1,schedule-011,"Party December 31, 2026 at 11pm until January 1, 2027 at 1am",match,3.0699179999064654,0,0,8269,145,0.008994,[],,True,3.0714223340619355
+Claude Haiku 4.5,1.0,5.0,1,schedule-012,"Day off tomorrow, all day",mismatch,32.56426716595888,0,0,8249,126,0.008879,"[{""field"": ""events[0].start"", ""expected"": {""date"": ""2026-11-07""}, ""actual"": {""date"": ""2026-11-07"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""date"": ""2026-11-08""}, ""actual"": {""date"": ""2026-11-08"", ""timeZone"": ""America/Chicago""}}]",,True,32.56581091717817
+Claude Haiku 4.5,1.0,5.0,1,schedule-013,"Conference all day November 12 through November 14, 2026",mismatch,3.0561393750831485,0,0,8258,125,0.008883,"[{""field"": ""events[0].start"", ""expected"": {""date"": ""2026-11-12""}, ""actual"": {""date"": ""2026-11-12"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""date"": ""2026-11-15""}, ""actual"": {""date"": ""2026-11-15"", ""timeZone"": ""America/Chicago""}}]",,True,3.0588795421645045
+Claude Haiku 4.5,1.0,5.0,1,schedule-014,"Standup every weekday at 9am for 15 minutes starting November 9, 2026",error,4.1820502078626305,,,8266,158,0.009056,,"1 validation error for SchedulingResult
+events.0
+  Value error, Event end must be after start [type=value_error, input_value={'summary': 'Standup', 's...opup', 'minutes': 30}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error",True,4.183587874984369
+Claude Haiku 4.5,1.0,5.0,1,schedule-015,"Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",match,3.3614518330432475,0,0,8269,172,0.009129,[],,True,3.3632162921130657
+Claude Haiku 4.5,1.0,5.0,1,schedule-016,"Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",mismatch,3.4219658749643713,0,0,8268,174,0.009138,"[{""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=1MO;FREQ=MONTHLY""], ""actual"": [""RRULE:BYDAY=1MO;BYMONTHDAY=1;FREQ=MONTHLY""]}]",,True,3.425086040981114
+Claude Haiku 4.5,1.0,5.0,1,schedule-017,"Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",mismatch,3.1643685419112444,0,0,8267,171,0.009122,"[{""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=-1FR;FREQ=MONTHLY""], ""actual"": [""RRULE:BYDAY=FR;BYMONTHDAY=-1;FREQ=MONTHLY""]}]",,True,3.1669345418922603
+Claude Haiku 4.5,1.0,5.0,1,schedule-018,Exercise every day at 7am for 30 minutes starting tomorrow for 3 days,mismatch,5.287438542116433,0,0,8262,394,0.010232,"[{""field"": ""events.length"", ""expected"": 1, ""actual"": 3}]",,True,5.288995875045657
+Claude Haiku 4.5,1.0,5.0,1,schedule-019,"Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",mismatch,5.315967875067145,0,0,8280,299,0.009775,"[{""field"": ""events.length"", ""expected"": 1, ""actual"": 2}, {""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=TU,TH;FREQ=WEEKLY;UNTIL=20261119T200000Z""], ""actual"": [""RRULE:BYDAY=TU,TH;FREQ=WEEKLY;UNTIL=2026-11-19T20:00:00Z""]}]",,True,5.317763000028208
+Claude Haiku 4.5,1.0,5.0,1,schedule-020,Call tomorrow from 9am to 10am,error,3.4386930000036955,,,8253,145,0.008978,,"2 validation errors for SchedulingResult
+events.0.start.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing
+events.0.end.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing",True,3.4435071661137044
+Claude Haiku 4.5,1.0,5.0,1,schedule-021,Call tomorrow from 9am to 10am,match,3.8783918749541044,0,0,8255,151,0.00901,[],,True,3.881337541854009
+Claude Haiku 4.5,1.0,5.0,1,schedule-022,Check in tomorrow at 10am for an hour,mismatch,2.463069165823981,0,1,8253,88,0.008693,"[{""field"": ""status"", ""expected"": ""ready"", ""actual"": ""needs_clarification""}, {""field"": ""events.length"", ""expected"": 1, ""actual"": 0}, {""field"": ""has_clarifications"", ""expected"": false, ""actual"": true}]",,True,2.46466691698879
+Claude Haiku 4.5,1.0,5.0,1,schedule-023,Check in in 24 hours for an hour,mismatch,5.00128912483342,0,0,8253,148,0.008993,"[{""field"": ""events[0].start"", ""expected"": {""dateTime"": ""2026-03-08T16:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-03-08T06:00:00+00:00"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-03-08T17:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-03-08T07:00:00+00:00"", ""timeZone"": ""America/Chicago""}}]",,True,5.0048516660463065
+Claude Haiku 4.5,1.0,5.0,1,schedule-024,Check in in 8 hours for 30 minutes,mismatch,3.8550778329372406,0,0,8255,146,0.008985,"[{""field"": ""events[0].start"", ""expected"": {""dateTime"": ""2026-11-01T12:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-01T18:00:00+00:00"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-11-01T12:30:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-01T18:30:00+00:00"", ""timeZone"": ""America/Chicago""}}]",,True,3.858855291036889
+Claude Haiku 4.5,1.0,5.0,1,schedule-025,"Leap day celebration February 29, 2028 from noon to 1pm",match,4.38044900004752,0,0,8261,148,0.009001,[],,True,4.384465541923419
+Claude Haiku 4.5,1.0,5.0,1,schedule-026,Meet tomorrow afternoon,mismatch,4.186727708904073,0,1,8246,53,0.008511,"[{""field"": ""status"", ""expected"": ""ready"", ""actual"": ""needs_clarification""}, {""field"": ""events.length"", ""expected"": 1, ""actual"": 0}, {""field"": ""temporalWindow"", ""expected"": {""start"": ""2026-11-07T18:00:00+00:00"", ""end"": ""2026-11-08T00:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": null}, {""field"": ""has_clarifications"", ""expected"": false, ""actual"": true}]",,True,4.1892734579741955
+Claude Haiku 4.5,1.0,5.0,1,schedule-027,Team meeting Tuesday at 2,match,3.8892719158902764,0,0,8249,148,0.008989,[],,True,3.8926020418293774
+Claude Haiku 4.5,1.0,5.0,1,schedule-028,Dinner on 03/04/2027 at 7pm,match,3.1310723749920726,0,0,8258,68,0.008598,[],,True,3.133935125079006
+Claude Haiku 4.5,1.0,5.0,1,schedule-029,"Call November 1, 2026 at 1:30am for 15 minutes",match,2.5452095000073314,0,0,8263,109,0.008808,[],,True,2.548231750028208
+Claude Haiku 4.5,1.0,5.0,1,schedule-030,"Call March 8, 2026 at 2:30am for 30 minutes",match,2.5107296670321375,0,0,8263,167,0.009098,[],,True,2.5144754590000957
+Claude Haiku 4.5,1.0,5.0,1,schedule-031,"Team meeting February 29, 2027 at noon",match,32.106115584028885,0,0,8255,65,0.00858,[],,True,32.1076953751035
+Claude Haiku 4.5,1.0,5.0,1,schedule-032,Meeting tomorrow from 3pm to 2pm,match,2.181804707972333,0,0,8253,65,0.008578,[],,True,2.1833590001333505
+Claude Haiku 4.5,1.0,5.0,1,schedule-033,remember to bring food to timmy at 2 tomorrow,match,2.4876891248859465,0,0,8255,151,0.00901,[],,True,2.4895537078846246
+Claude Haiku 4.5,1.0,5.0,1,schedule-034,pick up groceries at HEB in 2 hours,mismatch,3.4096292920876294,0,0,8255,152,0.009015,"[{""field"": ""events[0].start"", ""expected"": {""dateTime"": ""2026-11-06T18:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-07T00:00:00+00:00"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-11-06T19:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-07T01:00:00+00:00"", ""timeZone"": ""America/Chicago""}}]",,True,3.4153764999937266
+Claude Haiku 4.5,1.0,5.0,1,schedule-035,hey can you remind me to drop the library books off tomorrow morning,match,2.49703083303757,0,0,8256,194,0.009226,[],,True,2.500464583048597
+Claude Haiku 4.5,1.0,5.0,1,schedule-036,gotta finish the slides with Maya tomorrow evening,match,3.0979151248466223,0,0,8252,195,0.009227,[],,True,3.099510957952589
+Claude Haiku 4.5,1.0,5.0,1,schedule-037,wake me for the meteor shower on November 8 at night,mismatch,3.0612613749690354,0,0,8256,193,0.009221,"[{""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-11-09T04:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-09T06:00:00+00:00"", ""timeZone"": ""America/Chicago""}}]",,True,3.064908124972135
+Claude Haiku 4.5,1.0,5.0,1,schedule-038,"lunch with sam tmrw at noon at HEB, just half an hour",match,3.8650804578792304,0,0,8259,149,0.009004,[],,True,3.867854041978717
+Claude Haiku 4.5,1.0,5.0,1,schedule-039,put laundry in the dryer in 90 minutes please,match,2.945568332914263,0,0,8257,154,0.009027,[],,True,2.947136583039537
+Claude Haiku 4.5,1.0,5.0,1,schedule-040,in an hour and a half go pick up my prescription at CVS,error,3.5012327500153333,,,8257,152,0.009017,,"1 validation error for SchedulingResult
+events.0.end.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value=' null', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing",True,3.502838458865881
+Claude Haiku 4.5,1.0,5.0,1,schedule-041,"tmrw 8am coffee with Jo before class, 20 mins",match,2.323466792004183,0,0,8259,149,0.009004,[],,True,2.325088541023433
+Claude Haiku 4.5,1.0,5.0,1,schedule-042,swing by HEB for snacks the day after tomorrow at 4 in the afternoon,match,2.8510337499901652,0,0,8261,150,0.009011,[],,True,2.8543803750071675
+Claude Haiku 4.5,1.0,5.0,1,schedule-043,"every other friday starting nov 13 2026, take the recycling out at 8am",match,3.5262562080752105,0,0,8263,171,0.009118,[],,True,3.5280398330651224
+Claude Haiku 4.5,1.0,5.0,1,schedule-044,"last day of each month: send rent receipt to Alex at 6pm, start this month",match,2.4233369999565184,0,0,8262,168,0.009102,[],,True,2.424951500026509
+Claude Haiku 4.5,1.0,5.0,1,schedule-045,quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday,match,3.340532457921654,0,0,8265,172,0.009125,[],,True,3.343687833053991
+Claude Haiku 4.5,1.0,5.0,1,schedule-046,"first Saturday in December, help mom move from 9am to noon",match,2.8154694999102503,0,0,8257,147,0.008992,[],,True,2.81712295813486
+Claude Haiku 4.5,1.0,5.0,1,schedule-047,"three days before Christmas 2026 at 5pm, buy wrapping paper",match,2.4689887079875916,0,0,8260,150,0.00901,[],,True,2.473310584202409
+Claude Haiku 4.5,1.0,5.0,1,schedule-048,"two days after Thanksgiving 2026 at 10am, return the folding chairs",error,2.324176332913339,,,8262,151,0.009017,,"2 validation errors for SchedulingResult
+events.0.start.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value=' ', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing
+events.0.end.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value='null', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing",True,2.3258150417823344
+Claude Haiku 4.5,1.0,5.0,1,schedule-049,remind me in 8 hours to check on the bread,mismatch,2.400306874886155,0,0,8255,148,0.008995,"[{""field"": ""events[0].start"", ""expected"": {""dateTime"": ""2026-11-07T00:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-07T06:00:00+00:00"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-11-07T01:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-07T07:00:00+00:00"", ""timeZone"": ""America/Chicago""}}]",,True,2.4036230840720236
+Claude Haiku 4.5,1.0,5.0,1,schedule-050,"at midnight tonight, back up the laptop for 30 minutes",match,4.132357625057921,0,0,8256,148,0.008996,[],,True,4.136928457999602
+Claude Haiku 4.5,1.0,5.0,1,schedule-051,"Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",match,2.446919957874343,0,0,8263,168,0.009103,[],,True,2.450592332985252
+Claude Haiku 4.5,1.0,5.0,1,schedule-052,"Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",match,2.929163334192708,0,0,8263,149,0.009008,[],,True,2.932569707976654
+Claude Haiku 4.5,1.0,5.0,1,schedule-053,"Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",error,2.555527709191665,,,8269,159,0.009064,,"2 validation errors for SchedulingResult
+events.0.start.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value=' ', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing
+events.0.end.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value=' ', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing",True,2.5585767079610378
+Claude Haiku 4.5,1.0,5.0,1,schedule-054,"Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",match,3.9740398339927197,0,0,8268,262,0.009578,[],,True,3.977422625059262
+Claude Haiku 4.5,1.0,5.0,1,schedule-055,"Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",match,8.187412166967988,0,0,8276,377,0.010161,[],,True,8.19077279092744
+Claude Haiku 4.5,1.0,5.0,1,schedule-056,Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.,mismatch,3.6616289170924574,0,0,8280,263,0.009595,"[{""field"": ""events[0].start"", ""expected"": {""dateTime"": ""2026-11-16T18:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-17T00:00:00+00:00"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-11-16T18:30:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-11-17T00:30:00+00:00"", ""timeZone"": ""America/Chicago""}}]",,True,3.664583999896422
+Claude Haiku 4.5,1.0,5.0,1,schedule-057,"Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",error,2.6395302079617977,,,8275,246,0.009505,,"1 validation error for SchedulingResult
+events.0.start
+  Value error, Use either date or dateTime [type=value_error, input_value={'date': '2026-11-20', 'd...one': 'America/Chicago'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error",True,2.644161625066772
+Claude Haiku 4.5,1.0,5.0,1,schedule-058,"Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",match,3.0766175840981305,0,0,8295,286,0.009725,[],,True,3.078531750012189
+Claude Haiku 4.5,1.0,5.0,1,schedule-059,"Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",error,3.586475000018254,,,8283,258,0.009573,,"4 validation errors for SchedulingResult
+events.0.start.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value=' ', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing
+events.0.end.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value=' ', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing
+events.1.start.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value=' ', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing
+events.1.end.date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value=' ', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/date_from_datetime_parsing",True,3.5896539168898016
+Claude Haiku 4.5,1.0,5.0,1,schedule-060,asdf qwer zxcv,match,1.6987595001701266,0,0,8252,32,0.008412,[],,True,1.7025815001688898
+Claude Haiku 4.5,1.0,5.0,1,schedule-061,The sky is blue and bananas are yellow.,match,3.185304749989882,0,0,8252,32,0.008412,[],,True,3.1871826658025384
+Claude Haiku 4.5,1.0,5.0,1,schedule-062,What day is tomorrow?,match,2.261959332972765,0,0,8248,32,0.008408,[],,True,2.2657045000232756
+Claude Haiku 4.5,1.0,5.0,1,schedule-063,Make soup 2 days after tomorrow at 10 pm for an hour,mismatch,3.0388255410362035,0,0,8259,147,0.008994,"[{""field"": ""events[0].start"", ""expected"": {""dateTime"": ""2026-12-04T04:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-12-03T04:00:00+00:00"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-12-04T05:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-12-03T05:00:00+00:00"", ""timeZone"": ""America/Chicago""}}]",,True,3.0441149580292404
+Claude Haiku 4.5,1.0,5.0,1,schedule-064,"Follow-up a month after January 15, 2027 at 2pm for an hour",match,2.0211229999549687,0,0,8264,147,0.008999,[],,True,2.0227167909033597
+Claude Haiku 4.5,1.0,5.0,1,schedule-065,"Prepare slides two weeks before May 17, 2027 at 10am for an hour",match,2.849858667002991,0,0,8264,147,0.008999,[],,True,2.851551332976669
+Claude Haiku 4.5,1.0,5.0,1,schedule-066,Take the recycling out on the next three Fridays at 8am for 15 minutes,mismatch,2.7427497080061585,0,0,8264,406,0.010294,"[{""field"": ""events.length"", ""expected"": 1, ""actual"": 3}, {""field"": ""events[0].start"", ""expected"": {""dateTime"": ""2026-12-04T14:00:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-12-05T14:00:00+00:00"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""dateTime"": ""2026-12-04T14:15:00+00:00"", ""timeZone"": ""America/Chicago""}, ""actual"": {""dateTime"": ""2026-12-05T14:15:00+00:00"", ""timeZone"": ""America/Chicago""}}]",,True,2.7462924590799958
+Claude Haiku 4.5,1.0,5.0,1,schedule-067,Visit Grandma on the third-to-last Sunday of December 2026 at 2pm for an hour,match,30.697105458937585,0,0,8268,148,0.009008,[],,True,30.700684082927182
+Claude Haiku 4.5,1.0,5.0,1,schedule-068,Block off the next three hours for studying,error,3.431506540859118,,,8251,158,0.009041,,"2 validation errors for SchedulingResult
+events.0.start
+  Value error, Use either date or dateTime [type=value_error, input_value={'date': '2026-11-30', 'd...one': 'America/Chicago'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+events.0.end
+  Value error, Use either date or dateTime [type=value_error, input_value={'date': '2026-11-30', 'd...one': 'America/Chicago'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error",True,3.4331912910565734
+Claude Haiku 4.5,1.0,5.0,1,schedule-069,"Block off this whole weekend for camping, all day Saturday and Sunday",mismatch,2.4173564161174,0,0,8256,221,0.009361,"[{""field"": ""events.length"", ""expected"": 1, ""actual"": 2}, {""field"": ""events[0].start"", ""expected"": {""date"": ""2026-12-05""}, ""actual"": {""date"": ""2026-12-05"", ""timeZone"": ""America/Chicago""}}, {""field"": ""events[0].end"", ""expected"": {""date"": ""2026-12-07""}, ""actual"": {""date"": ""2026-12-07"", ""timeZone"": ""America/Chicago""}}]",,True,2.418961290968582
+Claude Haiku 4.5,1.0,5.0,1,schedule-070,Go jogging every Saturday and Sunday at 8am for 30 minutes starting this weekend,error,12.304775999858975,,,8262,149,0.009007,,"1 validation error for SchedulingResult
+events.0
+  Value error, Event end must be after start [type=value_error, input_value={'summary': 'Go jogging',...opup', 'minutes': 30}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error",True,12.307835042010993
+Claude Haiku 4.5,1.0,5.0,1,schedule-071,"Reserve the next two whole weekends for painting, all day Saturday and Sunday",mismatch,2.6483968750108033,0,1,8258,92,0.008718,"[{""field"": ""status"", ""expected"": ""ready"", ""actual"": ""needs_clarification""}, {""field"": ""events.length"", ""expected"": 1, ""actual"": 0}, {""field"": ""has_clarifications"", ""expected"": false, ""actual"": true}]",,True,2.652064499910921
+Claude Haiku 4.5,1.0,5.0,1,schedule-072,"Log last weekend as a camping trip, all day Saturday and Sunday",mismatch,2.747139082988724,0,1,8256,32,0.008416,"[{""field"": ""status"", ""expected"": ""ready"", ""actual"": ""no_event""}, {""field"": ""events.length"", ""expected"": 1, ""actual"": 0}]",,True,2.7505472500342876
+Claude Haiku 4.5,1.0,5.0,1,schedule-073,Volunteer every Saturday in March 2027 at 10am for two hours,error,2.2758304171729833,,,8260,149,0.009005,,"1 validation error for SchedulingResult
+events.0
+  Value error, Event end must be after start [type=value_error, input_value={'summary': 'Volunteer', ...opup', 'minutes': 30}]}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error",True,2.2778522500302643
+Claude Haiku 4.5,1.0,5.0,1,schedule-074,Attend yoga every Tuesday and Thursday in January 2027 at 6pm for an hour,mismatch,2.773737292038277,0,0,8263,303,0.009778,"[{""field"": ""events.length"", ""expected"": 1, ""actual"": 2}, {""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=TU,TH;COUNT=8;FREQ=WEEKLY""], ""actual"": [""RRULE:BYDAY=TU,TH;FREQ=WEEKLY;UNTIL=2027-01-28T19:00:00Z""]}]",,True,2.778220540843904
+Claude Haiku 4.5,1.0,5.0,1,schedule-075,Call Mom in two hours and 15 minutes for 20 minutes,match,3.0863038329407573,0,0,8258,146,0.008988,[],,True,3.0880678750108927
+Claude Haiku 4.5,1.0,5.0,1,schedule-076,"The workshop is December 2, 2026 from 9:30am to 12:30pm. Schedule my presentation during its second hour. Only add the presentation.",match,4.106666167033836,0,0,8279,170,0.009129,[],,True,4.110389999812469
+Claude Haiku 4.5,1.0,5.0,1,schedule-077,Plant tomatoes in spring 2027,match,2.898479250026867,0,0,8251,68,0.008591,[],,True,2.900091166840866
+Claude Haiku 4.5,1.0,5.0,1,schedule-078,Plan a picnic in summer 2027,match,2.264341208152473,0,0,8252,63,0.008567,[],,True,2.267514041857794
+Claude Haiku 4.5,1.0,5.0,1,schedule-079,Rake leaves in fall 2027,match,2.5644624999258667,0,0,8251,69,0.008596,[],,True,2.5680050828959793
+Claude Haiku 4.5,1.0,5.0,1,schedule-080,Go skiing in winter 2027,match,4.192846042104065,0,0,8250,69,0.008595,[],,True,4.197168041951954

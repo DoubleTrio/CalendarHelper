@@ -1,0 +1,81 @@
+﻿model,input_price_usd_per_million,output_price_usd_per_million,repeat,case_id,text,outcome,seconds,false_event_case,missed_event_count,input_tokens,output_tokens,estimated_cost_usd,differences,error,pipeline_seconds,strict_json
+GPT-5.6 Luna,0.2,1.2,1,schedule-001,Food meetings every week on Tuesday at 2pm,match,3.2493586249183863,0,0,5919,213,0.0014394,[],,3.2519733340013772,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-002,Lunch tomorrow at noon for 30 minutes,match,2.619281666819006,0,0,5917,166,0.0013826,[],,2.6196280419826508,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-003,Study in 8 hours for 2 hours,match,3.912755166180432,0,0,5918,186,0.0014068000000000002,[],,3.913026250200346,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-004,Call in 8 hours for 30 minutes,match,2.712895791977644,0,0,5918,185,0.0014056000000000001,[],,2.713178750127554,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-005,Dentist today from 3pm to 4pm,match,2.726138750091195,0,0,5920,164,0.0013808,[],,2.7265454169828445,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-006,Breakfast today from 8am to 9am,match,2.5956436251290143,0,0,5919,161,0.001377,[],,2.595913124969229,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-007,Review the day after tomorrow from 10am to 11am,match,3.209177166922018,0,0,5922,157,0.0013728000000000002,[],,3.209311041980982,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-008,Demo in two weeks at 9am for an hour,match,3.2751772080082446,0,0,5920,157,0.0013724000000000002,[],,3.275301916990429,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-009,Budget review next Monday from 2pm to 3pm,match,2.7699347080197185,0,0,5921,154,0.001369,[],,2.7701077919919044,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-010,"Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4",match,2.323899250011891,0,0,5932,174,0.0013952,[],,2.3240601669531316,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-011,"Party December 31, 2026 at 11pm until January 1, 2027 at 1am",match,2.9149557498749346,0,0,5933,165,0.0013846000000000002,[],,2.9151492919772863,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-012,"Day off tomorrow, all day",match,2.6714215001557022,0,0,5915,153,0.0013666,[],,2.6719487078953534,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-013,"Conference all day November 12 through November 14, 2026",match,3.5953700409736484,0,0,5923,143,0.0013562000000000001,[],,3.5957847079262137,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-014,"Standup every weekday at 9am for 15 minutes starting November 9, 2026",match,3.5571899588685483,0,0,5929,256,0.001493,[],,3.557650958187878,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-015,"Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions",match,2.732532792026177,0,0,5934,217,0.0014471999999999998,[],,2.7327367500402033,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-016,"Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026",match,2.8762893341481686,0,0,5934,229,0.0014616,[],,2.8763947910629213,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-017,"Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026",match,3.1094857919961214,0,0,5932,211,0.0014396,[],,3.1096500831190497,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-018,Exercise every day at 7am for 30 minutes starting tomorrow for 3 days,match,3.02095541683957,0,0,5926,216,0.0014444000000000002,[],,3.0211690000724047,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-019,"Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive",match,3.3145550000481308,0,0,5939,282,0.0015262,[],,3.3147935830056667,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-020,Call tomorrow from 9am to 10am,match,2.500934707932174,0,0,5920,160,0.001376,[],,2.502129042055458,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-021,Call tomorrow from 9am to 10am,match,2.8695503750350326,0,0,5921,164,0.001381,[],,2.8704742919653654,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-022,Check in tomorrow at 10am for an hour,match,2.462242499925196,0,0,5919,168,0.0013854,[],,2.4624470830895007,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-023,Check in in 24 hours for an hour,match,3.3529254170134664,0,0,5918,189,0.0014104,[],,3.353189832996577,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-024,Check in in 8 hours for 30 minutes,match,3.5703356249723583,0,0,5919,185,0.0014058,[],,3.5704993749968708,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-025,"Leap day celebration February 29, 2028 from noon to 1pm",match,2.7975774169899523,0,0,5925,181,0.0014022000000000001,[],,2.797986041987315,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-026,Meet tomorrow afternoon,match,3.4793476660270244,0,0,5912,220,0.0014464,[],,3.4797675830777735,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-027,Team meeting Tuesday at 2,match,2.6545612909831107,0,0,5915,179,0.0013978,[],,2.6548377501312643,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-028,Dinner on 03/04/2027 at 7pm,match,1.9485824580769986,0,0,5922,87,0.0012888,[],,1.9486890418920666,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-029,"Call November 1, 2026 at 1:30am for 15 minutes",match,2.818532875040546,0,0,5927,123,0.001333,[],,2.8187535831239074,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-030,"Call March 8, 2026 at 2:30am for 30 minutes",match,5.118998666992411,0,0,5927,104,0.0013102,[],,5.1192559998016804,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-031,"Team meeting February 29, 2027 at noon",match,2.136434332933277,0,0,5920,96,0.0012992000000000001,[],,2.1366058338899165,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-032,Meeting tomorrow from 3pm to 2pm,match,2.2385034170001745,0,0,5919,99,0.0013026,[],,2.238674124935642,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-033,remember to bring food to timmy at 2 tomorrow,match,3.7637155828997493,0,0,5920,209,0.0014348,[],,3.7638593749143183,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-034,pick up groceries at HEB in 2 hours,match,2.8673367919400334,0,0,5919,190,0.0014118,[],,2.8675447499845177,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-035,hey can you remind me to drop the library books off tomorrow morning,match,2.833093540975824,0,0,5922,251,0.0014856000000000001,[],,2.8332951250486076,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-036,gotta finish the slides with Maya tomorrow evening,match,3.207132166950032,0,0,5918,270,0.0015076000000000002,[],,3.2073777499608696,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-037,wake me for the meteor shower on November 8 at night,match,3.2276344171259552,0,0,5921,329,0.001579,[],,3.2278024579863995,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-038,"lunch with sam tmrw at noon at HEB, just half an hour",match,2.4342603750992566,0,0,5926,200,0.0014252,[],,2.4345808748621494,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-039,put laundry in the dryer in 90 minutes please,match,14.130273916991428,0,0,5919,191,0.001413,[],,14.13063070899807,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-040,in an hour and a half go pick up my prescription at CVS,match,2.7070169169455767,0,0,5922,187,0.0014088000000000002,[],,2.707160542020574,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-041,"tmrw 8am coffee with Jo before class, 20 mins",match,3.8638260420411825,0,0,5923,213,0.0014402,[],,3.8640277090016752,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-042,swing by HEB for snacks the day after tomorrow at 4 in the afternoon,match,2.8910360001027584,0,0,5926,213,0.0014408,[],,2.8912054579705,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-043,"every other friday starting nov 13 2026, take the recycling out at 8am",match,3.56031437497586,0,0,5928,241,0.0014748000000000003,[],,3.5605337501037866,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-044,"last day of each month: send rent receipt to Alex at 6pm, start this month",match,3.1041736658662558,0,0,5928,263,0.0015012,[],,3.104367084102705,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-045,quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday,match,4.68254308309406,0,0,5928,250,0.0014856000000000001,[],,4.682709624990821,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-046,"first Saturday in December, help mom move from 9am to noon",match,4.287497125100344,0,0,5923,181,0.0014018000000000001,[],,4.287712083896622,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-047,"three days before Christmas 2026 at 5pm, buy wrapping paper",match,3.3413375827949494,0,0,5924,174,0.0013935999999999998,[],,3.341571625089273,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-048,"two days after Thanksgiving 2026 at 10am, return the folding chairs",match,3.315079249907285,0,0,5925,194,0.0014177999999999999,[],,3.3152653749566525,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-049,remind me in 8 hours to check on the bread,match,0.9339003751520067,0,0,5921,183,0.0014038,[],,0.9344375000800937,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-050,"at midnight tonight, back up the laptop for 30 minutes",match,3.305138499941677,0,0,5921,215,0.0014422,[],,3.3057137089781463,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-051,"Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before",match,2.418043457902968,0,0,5927,177,0.0013978000000000003,[],,2.418225249974057,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-052,"Dentist tomorrow from 2pm to 3pm, remind me 2 hours before",match,2.1718639580067247,0,0,5927,152,0.0013678000000000002,[],,2.1720021669752896,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-053,"Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before",match,2.4738005839753896,0,0,5933,206,0.0014338000000000003,[],,2.474157749908045,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-054,"Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.",match,3.561894458020106,0,0,5932,238,0.001472,[],,3.5622742499690503,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-055,"Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.",match,3.7051365000661463,0,0,5940,337,0.0015924000000000001,[],,3.7053218339569867,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-056,Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.,match,3.7292850001249462,0,0,5941,307,0.0015566,[],,3.729446749901399,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-057,"Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.",match,2.8243407499976456,0,0,5940,256,0.0014952000000000001,[],,2.8245723750442266,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-058,"Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.",match,4.348432291997597,0,0,5956,327,0.0015836,[],,4.348670667037368,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-059,"Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.",match,2.6130312078166753,0,0,5944,250,0.0014888,[],,2.613229874987155,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-060,asdf qwer zxcv,match,2.1069791251793504,0,0,5915,29,0.0012178,[],,2.1071624159812927,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-061,The sky is blue and bananas are yellow.,match,1.9855139581486583,0,0,5917,29,0.0012182,[],,1.9856456250417978,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-062,What day is tomorrow?,match,2.669751957990229,0,0,5913,29,0.0012174,[],,2.6698937921319157,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-063,Make soup 2 days after tomorrow at 10 pm for an hour,match,2.7239040839485824,0,0,5923,163,0.0013802,[],,2.724144499981776,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-064,"Follow-up a month after January 15, 2027 at 2pm for an hour",match,3.294926666188985,0,0,5928,197,0.001422,[],,3.2951860001776367,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-065,"Prepare slides two weeks before May 17, 2027 at 10am for an hour",match,2.6951536668930203,0,0,5928,176,0.0013968000000000001,[],,2.6953227079939097,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-066,Take the recycling out on the next three Fridays at 8am for 15 minutes,match,2.9016324589028955,0,0,5926,224,0.001454,[],,2.901934582972899,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-067,Visit Grandma on the third-to-last Sunday of December 2026 at 2pm for an hour,match,3.939424374839291,0,0,5929,201,0.001427,[],,3.9397059590555727,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-068,Block off the next three hours for studying,match,2.5038189170882106,0,0,5917,170,0.0013874,[],,2.504087457899004,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-069,"Block off this whole weekend for camping, all day Saturday and Sunday",match,3.7792364999186248,0,0,5922,201,0.0014256000000000002,[],,3.7794407920446247,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-070,Go jogging every Saturday and Sunday at 8am for 30 minutes starting this weekend,match,3.372458958067,0,0,5926,271,0.0015104,[],,3.3726688330061734,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-071,"Reserve the next two whole weekends for painting, all day Saturday and Sunday",mismatch,5.3662806251086295,0,0,5923,480,0.0017606000000000002,"[{""field"": ""events.length"", ""expected"": 1, ""actual"": 2}, {""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=SA;COUNT=2;FREQ=WEEKLY""], ""actual"": []}]",,5.366534792119637,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-072,"Log last weekend as a camping trip, all day Saturday and Sunday",match,2.935839250218123,0,0,5922,196,0.0014196,[],,2.9362934581004083,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-073,Volunteer every Saturday in March 2027 at 10am for two hours,mismatch,3.872052334016189,0,0,5924,319,0.0015676,"[{""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=SA;COUNT=4;FREQ=WEEKLY""], ""actual"": [""RRULE:BYDAY=SA;FREQ=WEEKLY;UNTIL=20270327T150000Z""]}]",,3.8724420841317624,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-074,Attend yoga every Tuesday and Thursday in January 2027 at 6pm for an hour,mismatch,4.466340041952208,0,0,5927,486,0.0017686,"[{""field"": ""events[0].recurrence"", ""expected"": [""RRULE:BYDAY=TU,TH;COUNT=8;FREQ=WEEKLY""], ""actual"": [""RRULE:BYDAY=TU,TH;FREQ=WEEKLY;UNTIL=20270129T000000Z""]}]",,4.466647624969482,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-075,Call Mom in two hours and 15 minutes for 20 minutes,match,2.995729166083038,0,0,5922,188,0.00141,[],,2.9960370410699397,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-076,"The workshop is December 2, 2026 from 9:30am to 12:30pm. Schedule my presentation during its second hour. Only add the presentation.",match,3.1520213750191033,0,0,5944,203,0.0014324,[],,3.1521983749698848,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-077,Plant tomatoes in spring 2027,match,2.8162954580038786,0,0,5916,124,0.001332,[],,2.8164186670910567,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-078,Plan a picnic in summer 2027,match,2.502470875158906,0,0,5917,92,0.0012938000000000001,[],,2.5026633329689503,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-079,Rake leaves in fall 2027,match,2.6201206669211388,0,0,5917,112,0.0013178000000000003,[],,2.620319082867354,False
+GPT-5.6 Luna,0.2,1.2,1,schedule-080,Go skiing in winter 2027,match,3.317008291138336,0,0,5916,100,0.0013032,[],,3.317254667170346,False
