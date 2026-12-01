@@ -8,6 +8,8 @@ export function TextInput({ status, connected }) {
     const [result, setResult] = useState(null);
     const message = result || status;
     const busy = pending || !!status?.pending;
+    const statusText = busy ? "Creating calendar events..." : message?.message || "";
+    const showStatus = statusText && !statusText.includes("Cannot reach the backend. Check that the server is running.");
 
     async function send(event) {
         event.preventDefault();
@@ -29,12 +31,12 @@ export function TextInput({ status, connected }) {
             placeholder="Paste or type event details here..."
             className="w-full rounded-lg border border-slate-400 bg-white p-3 pl-4 text-sm"
             onChange={event => { setText(event.target.value); setResult(null); }} />
-        <p className="text-xs text-slate-500">{connected ? "Creates events in your connected Google Calendar." : "Connect Google Calendar to add events."}</p>
+        {!connected && <p className="text-xs text-slate-500">Connect Google Calendar to add events.</p>}
         <Button id="send-text-btn" type="submit" disabled={busy || !connected || !text.trim()}>
             {busy ? "Creating events..." : "Add to calendar"}
         </Button>
-        <p id="text-status" role={message?.ok === false ? "alert" : "status"} className="text-xs text-slate-500">
-            {busy ? "Creating calendar events..." : message?.message || ""}
-        </p>
+        {showStatus && <p id="text-status" role={message?.ok === false ? "alert" : "status"} className="text-xs text-slate-500">
+            {statusText}
+        </p>}
     </form>;
 }

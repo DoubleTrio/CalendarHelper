@@ -1,0 +1,80 @@
+- Food meetings every week on Tuesday at 2pm
+- Lunch tomorrow at noon for 30 minutes
+- Study in 8 hours for 2 hours
+- Call in 8 hours for 30 minutes
+- Dentist today from 3pm to 4pm
+- Breakfast today from 8am to 9am
+- Review the day after tomorrow from 10am to 11am
+- Demo in two weeks at 9am for an hour
+- Budget review next Monday from 2pm to 3pm
+- Workshop on November 20, 2026, from 1pm to 3pm at Library Room 4
+- Party December 31, 2026 at 11pm until January 1, 2027 at 1am
+- Day off tomorrow, all day
+- Conference all day November 12 through November 14, 2026
+- Standup every weekday at 9am for 15 minutes starting November 9, 2026
+- Training every other Tuesday at 2pm for an hour, starting November 10, 2026, for 4 sessions
+- Planning on the first Monday of every month from 10am to 11am, starting December 7, 2026
+- Report review on the last Friday of each month at noon for 30 minutes starting November 27, 2026
+- Exercise every day at 7am for 30 minutes starting tomorrow for 3 days
+- Office hours Tuesdays and Thursdays from 2pm to 3pm starting November 10, 2026 through November 19, 2026 inclusive
+- Call tomorrow from 9am to 10am
+- Call tomorrow from 9am to 10am
+- Check in tomorrow at 10am for an hour
+- Check in in 24 hours for an hour
+- Check in in 8 hours for 30 minutes
+- Leap day celebration February 29, 2028 from noon to 1pm
+- Meet tomorrow afternoon
+- Team meeting Tuesday at 2
+- Dinner on 03/04/2027 at 7pm
+- Call November 1, 2026 at 1:30am for 15 minutes
+- Call March 8, 2026 at 2:30am for 30 minutes
+- Team meeting February 29, 2027 at noon
+- Meeting tomorrow from 3pm to 2pm
+- remember to bring food to timmy at 2 tomorrow
+- pick up groceries at HEB in 2 hours
+- hey can you remind me to drop the library books off tomorrow morning
+- gotta finish the slides with Maya tomorrow evening
+- wake me for the meteor shower on November 8 at night
+- lunch with sam tmrw at noon at HEB, just half an hour
+- put laundry in the dryer in 90 minutes please
+- in an hour and a half go pick up my prescription at CVS
+- tmrw 8am coffee with Jo before class, 20 mins
+- swing by HEB for snacks the day after tomorrow at 4 in the afternoon
+- every other friday starting nov 13 2026, take the recycling out at 8am
+- last day of each month: send rent receipt to Alex at 6pm, start this month
+- quick 15 minute check-in with Alex every Tue and Thu at 10am starting next Tuesday
+- first Saturday in December, help mom move from 9am to noon
+- three days before Christmas 2026 at 5pm, buy wrapping paper
+- two days after Thanksgiving 2026 at 10am, return the folding chairs
+- remind me in 8 hours to check on the bread
+- at midnight tonight, back up the laptop for 30 minutes
+- Dentist tomorrow from 2pm to 3pm, remind me 30 minutes before
+- Dentist tomorrow from 2pm to 3pm, remind me 2 hours before
+- Dentist tomorrow from 2pm to 3pm, email me a day before and notify me 10 minutes before
+- Dentist tomorrow at 2pm, then dinner at 7pm. Remind me an hour before the dentist.
+- Tomorrow, coffee with Jo at 9am for 20 minutes, lunch at noon for 30 minutes, and dinner at 7pm for an hour.
+- Pick up groceries in 2 hours for 30 minutes. Call Mom tomorrow at 6pm for 20 minutes and notify me 10 minutes before the call.
+- Workshop on November 20, 2026 from 1pm to 3pm. Day off on November 21, 2026, all day.
+- Standup every Tuesday at 9am for 15 minutes, starting November 17, 2026; remind me 10 minutes before standup. Lunch with Maya on November 18, 2026 at noon for an hour.
+- Dentist tomorrow at 2pm for 30 minutes, no notifications for the dentist. Dinner tomorrow at 7pm for 90 minutes; email me a day before dinner.
+- asdf qwer zxcv
+- The sky is blue and bananas are yellow.
+- What day is tomorrow?
+- Make soup 2 days after tomorrow at 10 pm for an hour
+- Follow-up a month after January 15, 2027 at 2pm for an hour
+- Prepare slides two weeks before May 17, 2027 at 10am for an hour
+- Take the recycling out on the next three Fridays at 8am for 15 minutes
+- Visit Grandma on the third-to-last Sunday of December 2026 at 2pm for an hour
+- Block off the next three hours for studying
+- Block off this whole weekend for camping, all day Saturday and Sunday
+- Go jogging every Saturday and Sunday at 8am for 30 minutes starting this weekend
+- Reserve the next two whole weekends for painting, all day Saturday and Sunday
+- Log last weekend as a camping trip, all day Saturday and Sunday
+- Volunteer every Saturday in March 2027 at 10am for two hours
+- Attend yoga every Tuesday and Thursday in January 2027 at 6pm for an hour
+- Call Mom in two hours and 15 minutes for 20 minutes
+- The workshop is December 2, 2026 from 9:30am to 12:30pm. Schedule my presentation during its second hour. Only add the presentation.
+- Plant tomatoes in spring 2027
+- Plan a picnic in summer 2027
+- Rake leaves in fall 2027
+- Go skiing in winter 2027

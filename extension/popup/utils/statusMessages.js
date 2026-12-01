@@ -10,17 +10,18 @@ export function getAuthMessage(snapshot, pending) {
     if (status?.pending || status?.message === "Google Calendar connected.") {
         return "Please reconnect Google Calendar.";
     }
-    return status?.message || "Connect Google Calendar to add a testing event.";
+    return status?.message || "Connect Google Calendar to add events.";
 }
 
 export function getEventMessage(snapshot, pending) {
     if (pending === MESSAGE_TYPES.ADD_TESTING_EVENT || snapshot?.connection.eventPending) {
-        return "Adding testing event...";
+        return "Creating calendar events...";
     }
     if (snapshot?.eventStatus?.pending) {
         return "Previous event request was interrupted. Check your calendar before trying again.";
     }
-    return snapshot?.eventStatus?.message || "";
+    const message = snapshot?.eventStatus?.message || "";
+    return message.includes("Cannot reach the backend. Check that the server is running.") ? "" : message;
 }
 
 export function getImageMessage(snapshot, pending) {

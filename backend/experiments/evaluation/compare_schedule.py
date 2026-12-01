@@ -1,13 +1,14 @@
 """Compare scheduling fields, ignoring metadata and explanation wording."""
 
 from datetime import datetime, timezone
+from .schedule_equivalence import schedules_equivalent
 
 
 def compare_results(actual: dict, expected: dict, *, compare_titles: bool = False) -> dict:
     """Accept full dataset records or their `expected` objects.
 
-    Events are compared in input order. RRULE component order is ignored, but
-    logically equivalent recurrence rules written differently may still differ.
+    Equivalent calendar coverage/settings pass despite different recurrence
+    rules or event grouping. Otherwise, report the original field differences.
     Titles are optional because harmless paraphrases should not fail time checks.
     """
     actual = actual.get("expected", actual)
@@ -44,6 +45,8 @@ def compare_results(actual: dict, expected: dict, *, compare_titles: bool = Fals
     check("status", actual.get("status"), expected.get("status"))
     got_events = actual.get("events", [])
     wanted_events = expected.get("events", [])
+    if schedules_equivalent(got_events, wanted_events, compare_titles=compare_titles):
+        got_events = wanted_events
     check("events.length", len(got_events), len(wanted_events))
     for index, (got, wanted) in enumerate(zip(got_events, wanted_events)):
         fields = ["start", "end", "location", "reminders"]
