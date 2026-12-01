@@ -20,14 +20,22 @@ function getEventContext() {
 }
 
 // Text that is sent by the context menu or the popup textbox
-/** @param {string} text @returns {Promise<void>} */
+/**
+ * @typedef {{status: typeof SCHEDULING_STATUS[keyof typeof SCHEDULING_STATUS], events: CalendarEventInput[], clarifications: string[], assumptions?: string[]}} SchedulingResponse
+ */
+/** @param {string} text @returns {Promise<SchedulingResponse>} */
 async function postTextToBackend(text) {
     if (typeof text !== "string" || !text.trim()) throw new Error("Enter text.");
     if (text.length > 20000) throw new Error("Use at most 20,000 characters.");
     try {
-        await backendApi.post("/text", { text, ...getEventContext() });
+        const response = await backendApi.post("/text", { text, ...getEventContext() }, { timeout: 70000 });
+        return response.data;
     } catch (error) {
-        throw new Error("Cannot reach the backendn.");
+        if (error.response) {
+            const detail = error.response.data?.detail;
+            throw new Error(typeof detail === "string" ? detail : `Text scheduling failed (${error.response.status}).`);
+        }
+        throw new Error("Cannot reach the backend. Check that the server is running.");
     }
 }
 

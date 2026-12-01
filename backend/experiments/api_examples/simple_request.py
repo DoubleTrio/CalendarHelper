@@ -16,12 +16,9 @@ start = time.time()
 try:
     response = client.models.generate_content(
         model="gemini-3.1-flash-lite", # Using this model is fine for testing for now...
-        contents="9 + 10",
-        config=types.GenerateContentConfig(
-            thinking_config=types.ThinkingConfig(
-                thinking_level="low"
-            )
-        )
+        # Omit thinking_level: older SDK versions reject it before sending a request.
+        # The model will use its default thinking settings.
+        contents="what is quadradic formula for solving x",
     )
 
     print(f"Response received in {time.time() - start:.2f}s")

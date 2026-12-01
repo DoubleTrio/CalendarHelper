@@ -21,10 +21,10 @@ import torch.nn as nn
 import torch.nn.functional as F
 import torch.optim as optim
 
-from backend.ImageDataset.flyer_extractor.Flyer_DataLoader import (FlyerDataLoader, Charset, MAX_CHARS, OUTPUT_FIELDS, TAGS, assemble, cer, crop_quad, crop_to_tensor,
+from backend.experiments.ImageDataset.flyer_extractor.Flyer_DataLoader import (FlyerDataLoader, Charset, MAX_CHARS, OUTPUT_FIELDS, TAGS, assemble, cer, crop_quad, crop_to_tensor,
                               geo_features, letterbox, mask_to_lines, order_lines, pad_crops, read_rgb)
-from backend.ImageDataset.flyer_extractor.Flyer_Calendar import build_ics, normalize_calendar      # date/time -> calendar values, ICS file (no torch needed)
-from backend.ImageDataset.flyer_extractor.Flyer_Net import LineDetector, LineRecognizer, LineTagger
+from backend.experiments.ImageDataset.flyer_extractor.Flyer_Calendar import build_ics, normalize_calendar      # date/time -> calendar values, ICS file (no torch needed)
+from backend.experiments.ImageDataset.flyer_extractor.Flyer_Net import LineDetector, LineRecognizer, LineTagger
 
 # SETTINGS
 DATA_PATH = 'flyer_dataset'

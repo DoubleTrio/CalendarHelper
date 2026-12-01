@@ -9,9 +9,9 @@ from collections import Counter
 import cv2
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import backend.ImageDataset.flyer_dataset_complex_large.generator.content as C
-import backend.ImageDataset.flyer_dataset_complex_large.generator.engine as E
-import backend.ImageDataset.flyer_dataset_complex_large.generator.templates2 as T
+import backend.experiments.ImageDataset.flyer_dataset_complex_large.generator.content as C
+import backend.experiments.ImageDataset.flyer_dataset_complex_large.generator.engine as E
+import backend.experiments.ImageDataset.flyer_dataset_complex_large.generator.templates2 as T
 from PIL import Image, ImageDraw
 
 FIELDS = ["title", "description", "location", "day", "time"]

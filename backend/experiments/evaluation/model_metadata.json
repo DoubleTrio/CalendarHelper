@@ -1,0 +1,65 @@
+{
+  "protected.gpt-5.6-luna": {
+    "provider": "OpenAI",
+    "model_family": "GPT-5.6",
+    "release_date": "2026-07-09",
+    "release_source": "https://developers.openai.com/api/docs/changelog",
+    "display_name": "GPT-5.6 Luna",
+    "input_per_million": 0.2,
+    "output_per_million": 1.2
+  },
+  "protected.Claude Opus 4.8": {
+    "provider": "Anthropic",
+    "model_family": "Claude Opus",
+    "release_date": "2026-05-28",
+    "release_source": "https://www.anthropic.com/news/claude-opus-4-8",
+    "display_name": "Claude Opus 4.8",
+    "input_per_million": 5.0,
+    "output_per_million": 25.0
+  },
+  "protected.llama3.2": {
+    "provider": "Meta",
+    "model_family": "Llama 3.2",
+    "release_date": "2024-09-25",
+    "release_source": "https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/",
+    "display_name": "Llama 3.2",
+    "input_per_million": 1.0,
+    "output_per_million": 3.0
+  },
+  "protected.gemini-3.1-flash-lite": {
+    "provider": "Google",
+    "model_family": "Gemini Flash-Lite",
+    "release_date": "2026-03-03",
+    "release_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite/",
+    "display_name": "Gemini 3.1 Flash-Lite",
+    "input_per_million": 0.275,
+    "output_per_million": 1.65
+  },
+  "protected.Claude-Haiku-4.5": {
+    "provider": "Anthropic",
+    "model_family": "Claude Haiku",
+    "release_date": "2025-10-15",
+    "release_source": "https://www.anthropic.com/news/claude-haiku-4-5",
+    "display_name": "Claude Haiku 4.5",
+    "input_per_million": 1.0,
+    "output_per_million": 5.0
+  },
+  "protected.gpt-5.4-mini": {
+    "provider": "OpenAI",
+    "model_family": "GPT-5.4",
+    "release_date": "2026-03-17",
+    "release_source": "https://developers.openai.com/api/docs/changelog",
+    "display_name": "GPT-5.4 mini",
+    "input_per_million": 0.75,
+    "output_per_million": 4.5
+  },
+  "protected.Claude Sonnet 4.6": {
+    "provider": "Anthropic",
+    "model_family": "Claude Sonnet",
+    "release_date": "2026-02-17",
+    "release_source": "https://www.anthropic.com/news/claude-sonnet-4-6",
+    "display_name": "Claude Sonnet 4.6",
+    "input_per_million": 3.0,
+    "output_per_million": 15.0
+  }
+}

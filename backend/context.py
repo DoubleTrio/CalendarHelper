@@ -16,7 +16,7 @@ class EventContext(BaseModel):
             ZoneInfo(value)
 
         except (ZoneInfoNotFoundError, ValueError):
-            # IANA timezone is indeed the global standard!
+            # IANA timezone is indeed the global standard
             raise ValueError("Use a valid IANA timezone")
         return value
 

@@ -1,6 +1,6 @@
-// Loaded before the background scripts; also imported by the React bundle.
+// Loaded before the background scripts
 const MESSAGE_TYPES = Object.freeze({
-    SEND_TEXT: "send-text", // Send typed text to FastAPI for printing
+    SEND_TEXT: "send-text", // Parse typed text with FastAPI and create Google Calendar events
     SEND_AUDIO: "send-audio", // Send audio to FastAPI for printing
     GET_CONNECTION: "get-connection", // Check Google connection, token expiry, and pending auth/event work
     CONNECT_GOOGLE: "connect-google", // Start Google sign-in and save the access token in background session storage.

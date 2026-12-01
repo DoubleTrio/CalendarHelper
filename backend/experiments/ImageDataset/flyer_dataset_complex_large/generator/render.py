@@ -6,7 +6,7 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-import backend.ImageDataset.flyer_dataset_complex_large.generator.content as C
+import backend.experiments.ImageDataset.flyer_dataset_complex_large.generator.content as C
 
 FD = "/usr/share/fonts/truetype/"
 FAMILIES = {

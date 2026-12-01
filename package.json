@@ -18,8 +18,7 @@
     "build:css": "tailwindcss -i ./extension/popup/styles.css -o ./extension/build/style.css",
     "build:popup": "node scripts/build-popup.mjs",
     "dev": "node scripts/build-popup.mjs --watch",
-    "dev:css": "npm run build:css -- --watch",
-    "test": "node --test tests/*.test.cjs"
+    "dev:css": "npm run build:css -- --watch"
   },
   "repository": {
     "type": "git",

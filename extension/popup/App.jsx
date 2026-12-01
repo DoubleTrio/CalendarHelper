@@ -15,7 +15,7 @@ export function App() {
         {!snapshot && !error && <p role="status">Loading connection status...</p>}
         {error && <p role="alert">Could not load extension status: {error}</p>}
         <CalendarControls snapshot={snapshot} refresh={refresh} />
-        <TextInput status={snapshot?.textStatus} />
+        <TextInput status={snapshot?.textStatus} connected={!!snapshot?.connection.connected} />
         <ImageUpload snapshot={snapshot} refresh={refresh} browseInTab />
         <p id="redirect-url" className="break-all rounded-lg bg-slate-100 p-2 font-mono text-xs text-slate-600">
             {`http://127.0.0.1/mozoauth2/${subdomain}`}

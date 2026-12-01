@@ -6,6 +6,7 @@
   "background": {
     "scripts": [
       "shared/messageTypes.js",
+      "shared/schedulingStatus.js",
       "build/axios.min.js",
       "api/backend.js",
       "api/googleCalendar.js",

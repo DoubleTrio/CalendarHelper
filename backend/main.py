@@ -1,12 +1,20 @@
-from fastapi import Depends, FastAPI, UploadFile
+from fastapi import Depends, FastAPI, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
+from slowapi import Limiter, _rate_limit_exceeded_handler
+from slowapi.errors import RateLimitExceeded
+from slowapi.util import get_remote_address
 
 from context import EventContext, image_context
-from models import TextRequest
+from models import SchedulingResult, TextRequest
 from commands import handle_image, handle_text
 
-# TODO: Add authentication and rate limiting before deployment.
+# TODO: Add authentication before deployment?
 app = FastAPI(title="ClipCal Backend")
+
+TEXT_REQUEST_RATE = "10/minute"
+limiter = Limiter(key_func=get_remote_address, storage_uri="memory://")
+app.state.limiter = limiter
+app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 
 # Firefox extension origins use a per-install UUID, not the manifest's add-on ID.
 # Example: moz-extension://11111111-2222-4333-8444-555555555555
@@ -19,9 +27,10 @@ app.add_middleware(
 )
 
 
-@app.post("/text")
-async def receive_text(request: TextRequest):
-    return await handle_text(request.text, request)
+@app.post("/text", response_model=SchedulingResult, response_model_exclude_none=True)
+@limiter.limit(TEXT_REQUEST_RATE)
+async def receive_text(request: Request, payload: TextRequest) -> dict:
+    return await handle_text(payload.text, payload)
 
 
 @app.post("/image")

@@ -1,0 +1,17 @@
+- Make offline application if possible (phone use)
+  - If offline phone app... find a way to sync back to the calendar apps once 
+- In the extension, allow the user to make corrections to the AI
+
+
+TODOs:
+
+- Test the LLM (Gemini, Claude, ChatGPT) to see if they can extract / interpet the text/flyers?
+- It would be nice to make an AI backend with FastAPI maybe and see if we can make a request...
+- Then test out the semantic and see how that works github.com/clulab/normit
+- Create (or dare I say generate) some text examples for difficult/ambiguous test cases
+- UI flow/mockup for extensions
+
+
+
+
+

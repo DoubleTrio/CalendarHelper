@@ -6,4 +6,11 @@ tzdata
 google-genai
 torch>=2.0
 numpy
+pandas
+seaborn
+matplotlib
 opencv-python
+requests
+python-dotenv
+python-dateutil>=2.9,<3
+slowapi>=0.1.9,<0.2
